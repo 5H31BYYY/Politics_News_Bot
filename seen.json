@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "fr",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-raphael-glucksmann-cherche-a-tisser-un-reseau-d-elus-locaux_6815814_823448.html",
-"src": "Le Monde Politique",
-"title": "Présidentielle 2027 : Raphaël Glucksmann cherche à tisser un réseau d’élus locaux",
-"ts": 1795765399.0
-},
-{
 "lang": "en",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX1AxaFV1YTZ1VFB6MmVETG5iUmpxLWNEbjVDejhPZjJIVml6ZExzVGdxdGlmQUtfbkJ6ZUVWMzd6TDVVb1BsT1UtVXdXa3llbjFKbkFyQUJRdjJiUFdhVmxKdXpIemxhcDlLN1JpTDdHX3dhUzBQUmZRMGR6ZzZEOXNwWUFmVjU2ckRNcUI4TVVxT2ZHQWQ0RFdyZDBxajRrM3N2N0RhYw?oc=5",
 "src": "Reuters",
@@ -559,27 +552,6 @@
 "src": "CNN",
 "title": "'Britain had James Bond, America had Jackie Kennedy': Author Azadeh Moaveni on the soft power of the First Lady",
 "ts": 1795778932.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNFM0YzdvT25icGFkdENJU3FsY0ZmUG1YN2ZwWlplTjE1bmYyaG1FNzF6SUl5U3RPVkFnRFQyMDlDR1NZUThVOHJPa29LVkctWjB0MzM0RVdERXFkMXVLMXpKZ2FFdURMcWRaX2VPd290LTEwZTVnSGJOVjRfV2JPTUhqTXJZUG1kM1B1UHYtVVVleENiRVI5RDFwT3AxUm9EOGVoUDhqeHlRWWxOREx6emRlVjR2RWhLRF9BcUlTVQ?oc=5",
-"src": "Reuters",
-"title": "Gavi set to restore malaria vaccine funding for countries",
-"ts": 1795764720.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
-"src": "Reuters",
-"title": "Nasdaq futures surge as investors pile back into battered AI stocks",
-"ts": 1795764840.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5",
-"src": "Reuters",
-"title": "Norse Atlantic lessors demand jets back as airline seeks urgent funding",
-"ts": 1795765140.0
 },
 {
 "lang": "en",
@@ -3714,6 +3686,7 @@
 "CNN|CBMikAFBVV95cUxNNGl5LWlTaFBaT0dLWmp1ekh2SzhUQm1zemYwOEUxS2Q4M0dfQ0Z6aUJmTHJYV1dEbXp6NzVtSEllbGNEbUJVREstdDI4RkdzTlcyd1hpbHV1YVNuemRQZUtIRHB4S3lseDdnT0Y2T1k4d1BsYmdMcDd5RmZURjRXYjJwUDVhWVhXQ2FLZnBsZ1g": 1795497327.0035882,
 "CNN|CBMikAFBVV95cUxNaVUteWdoMjFrbXV1NXZUYjVrMG9UN3FzWTY4cDdTVjJUZW1oOFJER011bncxZUh3dmsyd2NYWWNXTWRzT3c3Nm4tMEo0UWNHNDY2Um1IX3RkQWZOdUxyX3NhZ0VsazBrWGRpcHNJVlFialNOUkR2M0VfekJlWjRjWEd5TnNCNVh3anpQSzdfYWU": 1795612530.4870193,
 "CNN|CBMikAFBVV95cUxNcC1fWHFpVVhWbF9mN0lra3dYVmQ5Y0I3QXd4Ui1xQzc2azVUUzgycFVWOTFhRnFCYkFMaVpZMXZVaTZ0WDBoQlRnb3pUd3NySHhQUHdEWl9GbHhHS1RCZDgzSzZyNF83cmlzblRfN2JGZDl2dkFjTURnRWUxZDYzMEFwQ2JiRDRBSk9SU0hkTHQ": 1795549525.9885542,
+"CNN|CBMikAFBVV95cUxNd3pSSGVSemNQMmFYdno1aTBPdVI3UThYQlBVYVV2MDNMdnlzQ1NxQUZTekN1VDFMWFUxNE5HSmhCYk5RU3ZtakYxeTFDSl90djIzTklMRW90ZDc5a3ZOb2dibVZKZjdKRTNUZUFQblRqSi1iVThJNk5BdTJhY0YyWlE3cFYxMkxfd3ZRM2cxYnc": 1795895130.6760848,
 "CNN|CBMikAFBVV95cUxOLUdsYThLREVhYnUzWTlIRmI3RE5MdmxUejlfcXJlVHI5c1FCVkU2MmhBT3pNUl9MVlFiX201UElyb2d6WUNVcEx5UFVFelNqMGpLd0JSWWJLNmVZU3FDdWYwdzlacXlfYVF0UEtJMUM1VVZrd0ZUbGRNdUpwc1NmU1pZR2RmeThIcjFMSDVrZzA": 1795629654.5090516,
 "CNN|CBMikAFBVV95cUxORENGalRvZWFGdzhCM1B4MzhyMkJ2UmZSRnpZd0tlN1VYcmZfVEQ3TkJpMjVGcDBiZTBtdFlTU0F1T25PaXpHOXNka2s2bUpVYVRteklYT3FhOWRmenFjZm5sZXlpclhNRDRhb3lHRkN5WFNOWEM0Z2NBbU5MalRFUFlNNWdqVC1zaFpLVmxyOEM": 1795568444.245266,
 "CNN|CBMikAFBVV95cUxOSnBOUlJZUTF5cnNnYzhrcm5hcm5NX1lUQWFrOGFKamtueXItbjZISVFEZnRfMkJnd1FIUmZqS1hBanNRbG5femZqZG1OZ0RWUkNOMVNUNUdLdmxsQzhUTzNwWU5aQWlJMTJKMVFIRjRXWENkVmdHb0JMZ3ZYUXBBbHprMU4zel91c2p1WElyd18": 1795632326.5335104,
