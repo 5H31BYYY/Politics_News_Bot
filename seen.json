@@ -8,25 +8,11 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmNCNlRJNEl1MXNtUFJYX3NBQjhqdFdYTnlwX0t1OUtaV051cF9BM0J3akdyN2ZBWENOQnFGWk9CTGxPcjlGYnEyWGxFem9lQkQteVNUOXRwaW45NHF5YVpDZmpPZWR0ZDVnTDlwT1NQbzZzbzdaRVVGVEU2aUZST05KNTZIRnlqM3o1ZzF4Z1ZWT19hSkRGc2JUdWwycTZrSDhjVFhPdHZ3aTlXR2w2LU1jRWtqTzluaklBMg?oc=5",
-"src": "Reuters",
-"title": "Christopher Luxon favoured for second term as New Zealand Prime Minister",
-"ts": 1795752720.0
-},
-{
 "lang": "fr",
 "link": "https://www.france24.com/fr/sports/20261127-ligue-europa-violences-supporters-turcs-besiktas-georgie-palestine-israel-turquie-erdogan-palestine-banderole-diplomatie",
 "src": "France 24",
 "title": "Banderole pro-palestinienne et heurts : un match vire à l’incident diplomatique entre la Turquie et la Géorgie",
 "ts": 1795753257.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMmRhRGlxYVliQUxYLXQ0Q3FGX1dvVDdONGFMY0xLUmpaTk9QalZackFHMW5rRjVCZGVCODJTQzlLc3JxcDZNMkhNMzlEN3c3c2o1QW1TYVVrNS1TeHJVbHBGNkRpUUJTS2VhcnZlSWN1WENKQ1I5ci1ROFhsMVZHUlVOZWRPTG5BVm9ocnVFaTBYbjItODVkZThFN2JreFEzV2xVNnNWdw?oc=5",
-"src": "Reuters",
-"title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
-"ts": 1795752673.0
 },
 {
 "lang": "en",
@@ -195,13 +181,6 @@
 "src": "France 24",
 "title": "Présidentielle américaine 2028 : le Parti démocrate lance l'offensive contre le \"Big money\"",
 "ts": 1795760695.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYkJYVXltRUJwUW4yVkJNTk9GVmtRX29zQXpMa2xnaGFEOENSQlV4MmRneXh5Y2s5bkM0a2ZMdDdQSGtoZzU4VVZ4SUw4SkM2dFYxdld1cjBkTVRfVmtFcnhyc2pRQVN5MXAzc0JSV0ZRNWZlRWZLeUZMRFQ4S2dlRXlEVTFfUTgzNTVIUGFobGlBNmxZNlpRcEMweEpPaEZmWDNCYmRyOFBmNEFOQlpzemFMdndXcFBiUFpJRFFYQ042Mi1tN0ZOWFZB?oc=5",
-"src": "Reuters",
-"title": "Indonesian court sentences daycare foundation head to 9 years in jail, media reports",
-"ts": 1795752492.0
 },
 {
 "lang": "en",
@@ -2911,6 +2890,13 @@
 "src": "CNN",
 "title": "USC marching band benched for UCLA game after vandalism prank",
 "ts": 1795880664.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lection-%C3%A0-la-mairie-de-taipei-puma-shen-d%C3%A9%C3%A7u-apr%C3%A8s-sa-d%C3%A9faite",
+"src": "France 24",
+"title": "Élection à la mairie de Taipei : Puma Shen déçu après sa défaite",
+"ts": 1795881121.0
 }
 ],
 "seen": {
@@ -4391,6 +4377,7 @@
 "France 24|463a416e-e8fd-11f1-b5fb-8f0e4fe5e2f7": 1795640444.912453,
 "France 24|47a46830-eb10-11f1-9c25-cbac046b0dee": 1795860934.2816982,
 "France 24|47a4fb04-e801-11f1-ab2a-1f9aeb6639e1": 1795523441.478751,
+"France 24|47ab1b24-eb3a-11f1-937e-0d71e757fc16": 1795882526.0765443,
 "France 24|47ecf39e-e6f0-11f1-bbc9-ddff91b5a481": 1795407327.0083597,
 "France 24|481068f2-e9a1-11f1-bb78-7ba9f8dc1ef2": 1795706127.6812968,
 "France 24|48d9c8d4-e8a0-11f1-8de0-3bf413eb5892": 1795591836.941975,
@@ -4515,6 +4502,7 @@
 "France 24|97aa8018-e9b1-11f1-b875-87620dc1974a": 1795775441.2090704,
 "France 24|98bb85fa-e9a8-11f1-a44d-8beb7eda6568": 1795708845.5058198,
 "France 24|994a290a-e97f-11f1-b203-235d0927e587": 1795689042.2197294,
+"France 24|9a21f442-eb42-11f1-a5b6-71587aab36ff": 1795882526.0765443,
 "France 24|9a83e9e4-e9cc-11f1-aa49-7b7c1a633272": 1795721436.0730712,
 "France 24|9abbebf6-e6fb-11f1-8f97-0115e6cbaf3a": 1795411834.818295,
 "France 24|9add52ee-ea86-11f1-adf3-a1ccbad68da1": 1795806042.2802584,
@@ -4573,6 +4561,7 @@
 "France 24|bd0268c2-e744-11f1-a741-1964dd998d0e": 1795445126.9357634,
 "France 24|bd40bbae-e7f8-11f1-86cb-f913b3e14454": 1795527036.0445113,
 "France 24|bda41b88-e8cd-11f1-8b70-b79b3b08c57c": 1795611641.2302907,
+"France 24|bdccf53e-eb3a-11f1-8769-794c68617954": 1795882526.0765443,
 "France 24|be07f07a-e8c0-11f1-8900-bb33f72c56d6": 1795685441.2285962,
 "France 24|be729d20-ea83-11f1-b27a-473892326d6c": 1795806042.2802584,
 "France 24|be9d5e88-e804-11f1-8974-5fa5c9813ba7": 1795527036.0445113,
