@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWdQQ2VlOGQ0azZKTk9pLXB4YnBIMmdvWjVZS1owaE9fYVcyNFJuckdKbUh6eXhKUW54SU4tbU4yeDBUbllqV3pSYkszS0RucEtadDhoai1sX1FBQnk2ZzJBOFBUZFVxbkQyOFIwc3VvN2hfM2FvRFplOTdBc2dZZg?oc=5",
-"src": "CNN",
-"title": "Why people are swallowing freeze-dried cow organs",
-"ts": 1795791667.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/27/presidentielle-2027-marine-le-pen-prone-une-autonomie-economique-pour-les-territoires-d-outre-mer-et-insiste-sur-leur-importance-strategique_6815880_6205049.html",
-"src": "Le Monde Politique",
-"title": "Présidentielle 2027 : Marine Le Pen prône une « autonomie économique » pour les territoires d’outre-mer et insiste sur leur importance stratégique",
-"ts": 1795791898.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/%C3%A9missions/focus/20261127-irak-recul-droits-des-femmes-chiites-sous-effet-code-jaafarite-islamisme",
-"src": "France 24",
-"title": "En Irak, le recul des droits des femmes chiites sous l'effet du code jaafarite",
-"ts": 1795792283.0
-},
-{
-"lang": "en",
 "link": "https://www.bbc.co.uk/news/articles/cmwy95295835o?at_medium=RSS&at_campaign=rss",
 "src": "BBC",
 "title": "Tory candidates must sign pledge to scrap net-zero targets, says Badenoch",
@@ -307,13 +286,6 @@
 "src": "CNN",
 "title": "Princess of Wales shares new details about her cancer journey",
 "ts": 1795798827.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0tGcFA0TlV2U3Z1RWd1Y29VUHVhanJJRTdfOFFiZDVWU2t5azd5OC1lcDAtR1VLNXN4by1rakdEcmV5TDFmeE52eVRKSEJZOHhFMWhJZktYMU1WZDVlVkk2YTVlY2dobXFaaExGWWJ2SEdhV09xdGgzMzBXcXBRX0V1R21sdEU4LVhzOVE3c19DU2lvVVlmaWRaSkFrN0lLT005Sw?oc=5",
-"src": "Reuters",
-"title": "UN's Turk wants to visit US to raise human rights issues",
-"ts": 1795791836.0
 },
 {
 "lang": "en",
@@ -1917,6 +1889,13 @@
 "src": "CNN",
 "title": "Trump falsely claims flooding ‘wiped out’ golf course he’s seeking to renovate",
 "ts": 1795919940.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZE5RU2tDcGozRXlVaGlkSm1idkozQkhBNktxalFFaks0RkxsbGJ0Z3JXaVpLYVktWlptNDh2ZjItZkwwaWxnTEVUcWlnVXNHdnhjcDdlYzQwQVlJbmp6Q29zdlhHZGtTYjcwLXExQVNqU29XbnZ6NFhIZ3RjSy1LTWlVRU1rdVU3RE9DZjJXWHc?oc=5",
+"src": "CNN",
+"title": "VV: Sidner on more damage at LAX and some tips on staying safe",
+"ts": 1795902315.0
 }
 ],
 "seen": {
@@ -2816,6 +2795,7 @@
 "CNN|CBMikAFBVV95cUxPTjdScTlzLXZWS0Q1dEdTY21EcE1MV21BZjhLMkJyZ2lKbElwZFNlTF80UTFHb2JoR2NpeUN1Wk83cGNHcW9iY0UwVDQ4eFdHdTItLW5hdmhxODRxbHZtMV9oNENOSndKc1hFS3MwTUh2M3d0YkJEUmJ6X0NkWkxOSnpmX3MtLUhIU0RncjNyX3A": 1795446042.56737,
 "CNN|CBMikAFBVV95cUxPVi1INU9IX2hEMVVMOHV2UmNpc3R6VjdDRmZ0R0ZwVy1QWVJQVnhpckVIc0pFTmFBdWdkdzlkUEVtVmNSaEd5UUQwOHNlMGtEbW9RMDVXQU5CR1I3STVtRmZtYTF4NzZTUUgwUU5YTFJHWUNZQXlIV2taRFkyeEhhNmVneGdSdFFTTkp4TkFnZ1I": 1795829445.2851756,
 "CNN|CBMikAFBVV95cUxPYkotRDhaUHFHMUVCZ3VsNzVlVjE0emtkM1RSeEIzQ0V4MGIzVFVnSzc4T2p5d1lIWDVIZTVkTDlTeWJuMDk2dF9kS3BpX3lVcFdRTm04MWNXakNHU3NITExBRlRqb2YyZ2k0U0RnZ1FxeWF3Nl9pZFYzY1RxYkswWnpGRTZZa2VaYjNlX3Via2k": 1795788935.9111023,
+"CNN|CBMikAFBVV95cUxPZE5RU2tDcGozRXlVaGlkSm1idkozQkhBNktxalFFaks0RkxsbGJ0Z3JXaVpLYVktWlptNDh2ZjItZkwwaWxnTEVUcWlnVXNHdnhjcDdlYzQwQVlJbmp6Q29zdlhHZGtTYjcwLXExQVNqU29XbnZ6NFhIZ3RjSy1LTWlVRU1rdVU3RE9DZjJXWHc": 1795922128.219286,
 "CNN|CBMikAFBVV95cUxPbFRFaFZrMDZMNC1ZMDU4ZGozTkpsd0JOS2JIRENyYjBfS1RLM01TdnFFeHYtYUZNV2czRWxtVFU3S1BzcmpCSG5wZno2ajRoa0dOa1pLTHJsSVg4NU9mYlc1YlhOWUJTTTdHNy1aNlVWUDNjclFwZE9uWUpBa3ZrdUlXbmZ4a3FKSHZPbWtJV3U": 1795685441.2285962,
 "CNN|CBMikAFBVV95cUxPbjhaWG1STFhxV05VUHEtQkJSMnlYTHZuSVlIR2JqUlRfOTZrSkYxbmlraTI5Q01sVk1NZUk4NHhGeFp3ZnVnZXpRV2g4SmpxY2RMdkJ4dW9RM0luT0FuZ3Njd1prbmVHakNxT3VMaUdwX19SaThEcEQ4Y3lBUV9XbkF1Snh6Z29OVDdubXVGS0M": 1795881643.0172725,
 "CNN|CBMikAFBVV95cUxPcThabkx1aGxrT0c3ZFhjOHJMb1JDMnAwNGpnd29RTnFFUndTZmZib1dDY1Z1TGRxNTJhRVI1WndCWFVFOTQzUHY5WWhGSDBhd29BOUFELWFlbDZydnpKQTVhRW9nVTRYQkF6aEpZVnI3akMxUmRYX3c2VEd6a3JTbFZEaFNvbHg5RVBNaXpQbEE": 1795769125.2778373,
