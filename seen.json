@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWRmM1BPTTNuR0tFeVg3TFo5VzR1X1kyOXhLRUVMOVFqcHNvcFpPT3Fqc3c1NnZLVE9BR2xOaHQ2SnJjckVkNWhhRmpvbTZEb2tzVmNmVUxKellfS0d6aWVQWVBBb29BQUZJR1dESjh6ejZ2bllWcmUtVUdrR2VFQlhiMDFqbHUtVmNNUlpBbmZEajA?oc=5",
-"src": "CNN",
-"title": "What voters who backed Democrats want from the next Congress, according to the data",
-"ts": 1795860015.0
-},
-{
 "lang": "fr",
 "link": "https://www.france24.com/fr/vid%C3%A9o/20261128-espagne-l-immigration-au-c%C5%93ur-des-%C3%A9lections",
 "src": "France 24",
@@ -79,20 +72,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84Q09YU09wUmI3a0FwdnNqSUVhRjJxdzkzcjhjVFBMeFJLQTZDTHRiTTJOVVU3ckNhYkNMc1ZFeW1nYnY2aTk5VFlUOFhxWGYza1IzdU81dkNMdjBwc3ZibGNFNC15bEMySHhWM2VhLTNFdmY5czRfc1haS1Y?oc=5",
-"src": "CNN",
-"title": "The number of US airlines continues to shrink. That’s bad news for passengers",
-"ts": 1795860015.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkdPZ0V6cC05Z1czNlEyMHE1SkJ4cFpVb2pEaGdnMXk2NkJ2SUpvcFNQSWRpeGV6eDVlWmpoREpnU2RuN1dzTEF2cVJaZ2YxcEhLei1Rb096RVRaNlNFQUZUajdwZHFGTU51Mm15NjZ0WmNhejdVSGcxZVI2cDd1ZGxSdEtUM3FjOF85d2xR?oc=5",
-"src": "CNN",
-"title": "What voters who backed Democrats want from the next Congress, according to the data",
-"ts": 1795860015.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
 "src": "Reuters",
 "title": "Indian police disperse protest outside Meta offices with water cannon",
@@ -111,13 +90,6 @@
 "src": "Le Monde Politique",
 "title": "Présidentielle 2027 : Teddy Riner, un candidat hors système en quête de crédibilité",
 "ts": 1795869016.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYll2anB4MFRObmxKOEl4Mm9hVG9DLVNCSWdkazFneW9iNkRZTktkeWp5MWRQQXI1Z3hMazBCYW9pOHU1VWlUaWlaQjZZa1lDV0syUXdwYnhRMkVwNktNeHViX093YnhvQ2ZwSzRMdHFRSVR2NlQtdDI5LTVWTFpSMUZn?oc=5",
-"src": "CNN",
-"title": "The US airline industry could consolidate further. That’s bad news for the traveling public",
-"ts": 1795860015.0
 },
 {
 "lang": "en",
@@ -2029,6 +2001,13 @@
 "src": "France 24",
 "title": "🔴 Élections en Espagne en direct : la droite et l'extrême droite décrochent la majorité absolue (résultats provisoires)",
 "ts": 1795988009.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ra0lYNHBISGlKNDJkTV9FUEN3ZUFaVDd4bW5HRlhFUGhHUDkzRTdsVjFvTlBaYjV3TGgtV2dKQzRpY0pZNUZZakNEYzlXX3dabXhrTmNHVzJTc1BVZ1JfWmlpNDlla2dSZjFhcjRId2V6SkZzVm50Sg?oc=5",
+"src": "Reuters",
+"title": "Greece shelters hundreds of migrants after boat rescues and arrival surge",
+"ts": 1795985710.0
 }
 ],
 "seen": {
@@ -3851,7 +3830,6 @@
 "Le Monde Politique|https://www.lemonde.fr/les-decodeurs/article/2026/11/27/les-subtiles-oscillations-de-david-lisnard-du-vote-macron-a-la-main-tendue-au-rn_6815839_4355770.html": 1795776329.8996265,
 "Le Monde Politique|https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html": 1795928440.1752203,
 "Le Monde Politique|https://www.lemonde.fr/m-le-mag/article/2026/11/29/je-n-aurais-pas-fait-ce-livre-si-je-n-avais-pas-eu-une-forme-de-sympathie-pour-emmanuel-macron-arthur-chevallier-chroniqueur-bienveillant-du-president_6816232_4500055.html": 1795928440.1752203,
-"Le Monde Politique|https://www.lemonde.fr/outre-mer/article/2026/11/22/guadeloupe-le-chu-victime-d-une-cyberattaque-de-grande-ampleur-le-plan-blanc-declenche_6814248_1840826.html": 1795384747.298501,
 "Le Monde Politique|https://www.lemonde.fr/pixels/article/2026/11/24/guadeloupe-le-parquet-de-paris-ouvre-une-enquete-a-la-suite-de-la-cyberattaque-contre-le-chu_6814735_4408996.html": 1795514442.474455,
 "Le Monde Politique|https://www.lemonde.fr/planete/article/2026/11/26/renovation-energetique-le-gouvernement-inflexible-face-aux-maires-inquiets-des-coupes-budgetaires_6815563_3244.html": 1795710641.5710216,
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/11/23/teddy-riner-le-candidat-que-personne-n-attendait_6814307_5463015.html": 1795406441.3684838,
@@ -4260,6 +4238,7 @@
 "Reuters|CBMieEFVX3lxTE94dlgwRS1JV2ZQUGp4Z3AySVM3STB3eWxpa2ROV0ZiLVh1cVpGLV9IQUt0SlhiWXZ3YzRfQU45WGxkTFg4M2VZSzhfMGNlUnhWTW9mdE5lSUtmQ00ydVQxS0xhSm5WN183cEZvVTdnbHU3TThUdkpLSw": 1795736727.1115904,
 "Reuters|CBMieEFVX3lxTE9NSHZBUzBRUW5MbFBrS0dLb2tac3VNdjNSWHMxQWhnWTk0MkJSYVczak9rZUNYRC1xNGlTazMxWEo2cXlnWF91ZFoyN3MzV29QUGlTb0ZNVDhhTF9sd21QdW9YeEE2cXBCdlk2RkJRUl9HcFhSUGNQUQ": 1795878927.9825802,
 "Reuters|CBMieEFVX3lxTE9RMnlaZ09OdGswajFEb2RzVXkxdy1hUG1EWlhsSFRsdy1DM1pzdWxVQ09jUDlRR0VYNDBMcXowSFBlN2lwcWIwek44R1hvVGdUa20wWGx4TDhyOTRRZV9vMmVnVmtZSjczUndfV2MwS3dzZkhFcWFXYg": 1795932944.3562658,
+"Reuters|CBMieEFVX3lxTE9Ra0lYNHBISGlKNDJkTV9FUEN3ZUFaVDd4bW5HRlhFUGhHUDkzRTdsVjFvTlBaYjV3TGgtV2dKQzRpY0pZNUZZakNEYzlXX3dabXhrTmNHVzJTc1BVZ1JfWmlpNDlla2dSZjFhcjRId2V6SkZzVm50Sg": 1795989638.5730324,
 "Reuters|CBMieEFVX3lxTE9YQlpoWnRldzRIbUZyaE9SNW5BbWhlcDFLVlpDalJaNzlBNThnWHdWZzRva2FFYmFCSTBVd3E4VlMtTnVvYXdzdUZXa2ZqY21FMURaRHpQaXZtSzVjYkpsRC1rOW1ybGdYRFVuNUJLYzRoaXhKZDJTZg": 1795643127.6374114,
 "Reuters|CBMieEFVX3lxTE9xdjV0WHUwdHlkNjVteTMtc0E0WHk5d0pkTUtGcXpGdUI4VXloWXRZZXdYZmlxRzZCSWpHMHV2Z3JHVUZuRU9UYk52eHduTlhTUWJzTkVxa0JvMWcyTTlLNl9hd21PUHhVXzZ6cWVWUmpybHBTZzRnag": 1795846525.9866526,
 "Reuters|CBMieEFVX3lxTFBBWmQ4NkUwYVA2VFh0R3NPS3NwM29vbVFBNGd2RTBDMTBnVzQxcENfREVIN0JyUWZQZWhFRXF3Q0FjY3lYY0pXNmxlREJBZWZqS0xQLU8zakV0SmsyUEowYWRVMFFsYzd1WkozdGZ2VzZjT3JWLUNfbQ": 1795667434.9392898,
