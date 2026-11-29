@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
-"ts": 1795789990.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/politique/video/2026/11/27/ecrits-antisemites-jordan-bardella-et-marine-le-pen-reagissent-en-images-aux-nouvelles-revelations_6815877_823448.html",
 "src": "Le Monde Politique",
@@ -384,13 +377,6 @@
 "src": "CNN",
 "title": "Yes, people still line up overnight for Black Friday",
 "ts": 1795802996.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTENoLVpUUlhtT3oxYnhyQXhteVRhZ29Kb3BtaFc4UHc2QWtfdVNjRzJOZUxTb1VqaE8xY29STm1vV182RzBIR3JEN1QxVXVuY1hXVkpGMDQzNGIwbnBYQ2pmQVdFRDk0ckZWbGl6UE4tRU5mQ3RxaGFEZ2Zpb0VpbzE2OEJtQlFiNm5iblZpeWdXN2Zpay1vYmJsVWJObE0zRThqbFh4MGRVQUJBMlNIQzFhQTNoOW5XUjVRVXZtR0toRWc?oc=5",
-"src": "Reuters",
-"title": "Black Friday test for retailers as tight budgets meet AI-savvy shoppers",
-"ts": 1795790348.0
 },
 {
 "lang": "en",
@@ -1966,6 +1952,13 @@
 "src": "Reuters",
 "title": "Honduras bus crash kills at least 9 and injures 28 more",
 "ts": 1795910700.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUzktOU53TV9yejctV1Zmdk00M01fODhocTBYcU0xSWVPWURUWXV3UXkyV2JCZENoZ1UxaWZBTjlEdmN4elF4eEVCVjF5N3JCZ3RySC1qdkNhNmZHWFJGRjl1a3NHa1JuU2p6YWk5Znp2aGtSZFAzdEw3U2JUWDVxUXlKYVFObmtRLVlMNjhTS0pQa2tDUDJhVm5iOA?oc=5",
+"src": "CNN",
+"title": "Trump falsely claims flooding ‘wiped out’ golf course he’s seeking to renovate",
+"ts": 1795919940.0
 }
 ],
 "seen": {
@@ -3031,6 +3024,7 @@
 "CNN|CBMimwFBVV95cUxPYWlRbWp2U1hPbkNnckplcFBHNXM0UWx5d2NsRmlIMC15REo3Z2VWX29mVGo3ZnFKNTFQQ2FTTExxRlUxb1VNRnV3cy0yM3JJNDhoSy15TVBWYUZaSFRJbmFRS3drQnlxSGd4dXhxTE1xMy1IdVE4ejdBT1dTUjM2YndFcno5NnluSHNUY0dYY0R0WEdjSklPQzYtTQ": 1795619734.8505733,
 "CNN|CBMimwFBVV95cUxPa3BQNm1fRGJiaVIyemE3Z3FsdzZ6Z1d1QnJLemU5cnljNDMtRk1xMDBqc0IxS3lNOW1lSTUzRFE5bjZGdGNTMFczenp0Nnc3a3JmeGk2S29GclJuczdSdWNfOFJuUjZRaXY2RUhRMGJGb2NXdDhpZ3dHSHV2RndVZTlaS3BoMzN6aVh2SlN4b0NnZ0V4ZjgxSW5Ncw": 1795893327.1744592,
 "CNN|CBMimwFBVV95cUxPbGllWUUyNXZHaXRRalhYQTVqQ0FjbFlUVE52bUp1cVpMVDFFS01CODRMMFJIZV81V0hsdzkydEVZWWZBT2t5Wk5WR3lHZVhKQURBVm9NMF9oSC1RVU0xUjZ1eHlZcWVKeENJcWZySXE0WGJDVVdldndsZUstVkZ3WHUzb0tfWXl0OE9JTVNXQ1NPV0F0NXp3SDY2OA": 1795581933.6679065,
+"CNN|CBMimwFBVV95cUxQUzktOU53TV9yejctV1Zmdk00M01fODhocTBYcU0xSWVPWURUWXV3UXkyV2JCZENoZ1UxaWZBTjlEdmN4elF4eEVCVjF5N3JCZ3RySC1qdkNhNmZHWFJGRjl1a3NHa1JuU2p6YWk5Znp2aGtSZFAzdEw3U2JUWDVxUXlKYVFObmtRLVlMNjhTS0pQa2tDUDJhVm5iOA": 1795920327.125353,
 "CNN|CBMimwJBVV95cUxPczhvaTFFWVRqNUlVNUNzRFZkSlowQkF5RG9ZeUtQc05RS1J1cjlXOG42SkdLYlFVOS16VThONEIySHN3VHV2TFVrWEg3U0ZxNThKdVlRem1penVvemlFSl81TFI4ZU1MWWxycUE0ZEFUdTV6dHV2X0M5UGFDR01NZ0t5dC1EZ09USmRyVl85V1RwdVlfMVBLc0dxNXFJR1JOejl5ZFdSZEM2Ujhtbi1vWV9Qck1nNGF5eTNvdEl3eWhMQWlvZTNXZnZTOElYSDBIdUxaa0t3R2ctMEF2bUEydTJUSGRUUkJzOFpibnpwRldMaHp1bnlEVURvMUZmaVZ3cHVpTU0zdGtjU05QS21mUlFhNmFoTVRVRnA0": 1795863642.1954002,
 "CNN|CBMinAFBVV95cUxNczg1SkRRVEJVWU9pMFRfWDU3OUVCd3ZDYkhFUnl4TzItby1uc1lIM0Ftc0NnNlRzNjI0YzNBQUVrSkhPUGJJTTBITVo1OGM1TVFmLW1yRE1DU3o1b3pibUVuSHMzZElNeFFtdGxGMk9jRzkwdXR0N2ZYQ3N4OGNQZEpYM3I1NDZHZDA3aEk3bXozWGJ3TV9JZnlLb3k": 1795557639.5746932,
 "CNN|CBMinAFBVV95cUxOX1hNbmVDSVVJNjlMNTBOM29KaXZlSDJNNzlzN0JzOEZ0TVBsVzN5ZjVNdW1LcThTLXBFNGplZDZ2Z2pfeWNDa2p6b0dPUEl1OTg2bThqZzZtNU9qcU5tZXUwQVRmQ2FONE82d3ZlQWNtOGRybTdPVnpURTVLV3g3WWR3YlZjX1VmOTFwMnZ1dWowckN1Vl9JMFVxTzY": 1795646733.027554,
