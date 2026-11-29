@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU25Icmc5NWVaTDlFU1pVY1FpMnRzQ2UtZ3E1NGN4MzZ2Y1FjcFgxaFA5Rm44VkRDODBoSzR0XzVjQjhoRXM4S3VJLVAwd0ZKUW9TQUw2Z2diWVQtZUpPYzI4eXhIZjlSREpTNklGYzJzTk9lTmdKMUxmZmtyNml4Y0RCamRxS21fLXZubg?oc=5",
-"src": "CNN",
-"title": "Yes, people still line up overnight for Black Friday",
-"ts": 1795802996.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXNxbDZpU3UtSWUwYjhHRE1FX083U3hIYkw3SlcxdVk2cUtDdHZTREpIZkViMkdRaWo0dmdJWDR2RXplRU9xaTk0X3kyNnF4b3Iyc2FUWlp2Rno2bl9KZzJoRUZSaDBhMy1tT0RGeDF6WFNENTVIenMtZjVOT0p3WFdHanZpNlI1bFJBcTlGUXg?oc=5",
 "src": "CNN",
 "title": "The best Black Friday deals on long-lasting products worth the splurge",
@@ -34,13 +27,6 @@
 "src": "Le Monde Politique",
 "title": "Le responsable du programme présidentiel de Marine Le Pen, Ambroise de Rancourt, soupçonné d’être le principal destinataire de la fuite de documents de Beauvau vers le RN",
 "ts": 1795804549.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/vid%C3%A9o/20261127-afrique-du-sud-cyril-ramaphosa-%C3%A9vite-la-destitution-dans-l-affaire-phala-phala",
-"src": "France 24",
-"title": "Afrique du Sud : Cyril Ramaphosa évite la destitution dans \"l'affaire Phala Phala\"",
-"ts": 1795803243.0
 },
 {
 "lang": "en",
@@ -142,13 +128,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
-"src": "Reuters",
-"title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
-"ts": 1795802514.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1VPMld6aXpPTlpFc0lIdG04VldEbURyZVoybnRyOEJSc0lXb0gzczNXQ24ySFBKQWVjRk9aZHdVNVBKZmZjZEluWGtyZktYNnVLUEc2X2c4U1VMdFg1eWR2elVlMjQ1bjBFZkh4eWcwTUJMM0FzZndYRTlRZE5vVFpUV2hvNGxfVWZnVTgzeERQaUN6QlZSM0ExeF8?oc=5",
 "src": "CNN",
 "title": "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over ‘links to terrorist acts’",
@@ -195,13 +174,6 @@
 "src": "CNN",
 "title": "New York City Mayor Zohran Mamdani heads for the operation room after a soccer injury",
 "ts": 1795810254.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORERNcjV1SldVMnltcjg4N0JvdmxBcXVTLWYxUWRTVjktZVRjUW9BVFlMV0F2WmoxS0FCS1gta1JtOFlVZFZRUmp1ZkFhWVBRRnJTYWZWaU4wbUFSbTJDRmxyeXFxTDFlMkRQX2NWX3FiSmpRREN5bGQyWk45aFYzdjBuZEVrb0w5dTA3SXcxSFJwZw?oc=5",
-"src": "CNN",
-"title": "Yes, people still line up overnight for Black Friday",
-"ts": 1795802996.0
 },
 {
 "lang": "en",
@@ -1637,6 +1609,13 @@
 "src": "CNN",
 "title": "Mike Love, Beach Boys’ co-founder and singer, dies at 85",
 "ts": 1795929358.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RMnlaZ09OdGswajFEb2RzVXkxdy1hUG1EWlhsSFRsdy1DM1pzdWxVQ09jUDlRR0VYNDBMcXowSFBlN2lwcWIwek44R1hvVGdUa20wWGx4TDhyOTRRZV9vMmVnVmtZSjczUndfV2MwS3dzZkhFcWFXYg?oc=5",
+"src": "Reuters",
+"title": "イラン当局、公序良俗を乱したとして女性歌手にむち打ち刑執行 2年前の公演映像を理由に 体制強硬派の「焦り」を反映か",
+"ts": 1795928202.0
 }
 ],
 "seen": {
@@ -3221,6 +3200,7 @@
 "France 24|82b59df0-e920-11f1-875d-976b2f09e19e": 1795647638.9508464,
 "France 24|8315af5e-e742-11f1-a059-efd8b07de167": 1795442446.593954,
 "France 24|83d2526e-ea47-11f1-9f8c-6b994a0d7353": 1795775441.2090704,
+"France 24|8437015c-eb85-11f1-9838-d76895ec50d7": 1795932944.3562658,
 "France 24|84877c14-eb11-11f1-a7d8-1d3ee8d3ba56": 1795860934.2816982,
 "France 24|8500248e-ea71-11f1-aefd-61d661f567f1": 1795796128.231664,
 "France 24|8669f6fe-e8e3-11f1-85dc-07c0dd3ef3f6": 1795624235.2718632,
@@ -3883,6 +3863,7 @@
 "Reuters|CBMieEFVX3lxTE90T01BZ05HbThHbm5YMklfU08xdDgtR3BabC1KSklKWnBpYVc2Qy14b25US01DTGtCc1JQZEtydC1JOGtYVjk4RW5RdGMtR01IMUtFWDRhSEhKRjdUZ3A2dTQxcXg3c2t1MVNRQ09iei1WVTc3SzJJTA": 1795581035.494352,
 "Reuters|CBMieEFVX3lxTE94dlgwRS1JV2ZQUGp4Z3AySVM3STB3eWxpa2ROV0ZiLVh1cVpGLV9IQUt0SlhiWXZ3YzRfQU45WGxkTFg4M2VZSzhfMGNlUnhWTW9mdE5lSUtmQ00ydVQxS0xhSm5WN183cEZvVTdnbHU3TThUdkpLSw": 1795736727.1115904,
 "Reuters|CBMieEFVX3lxTE9NSHZBUzBRUW5MbFBrS0dLb2tac3VNdjNSWHMxQWhnWTk0MkJSYVczak9rZUNYRC1xNGlTazMxWEo2cXlnWF91ZFoyN3MzV29QUGlTb0ZNVDhhTF9sd21QdW9YeEE2cXBCdlk2RkJRUl9HcFhSUGNQUQ": 1795878927.9825802,
+"Reuters|CBMieEFVX3lxTE9RMnlaZ09OdGswajFEb2RzVXkxdy1hUG1EWlhsSFRsdy1DM1pzdWxVQ09jUDlRR0VYNDBMcXowSFBlN2lwcWIwek44R1hvVGdUa20wWGx4TDhyOTRRZV9vMmVnVmtZSjczUndfV2MwS3dzZkhFcWFXYg": 1795932944.3562658,
 "Reuters|CBMieEFVX3lxTE9YQlpoWnRldzRIbUZyaE9SNW5BbWhlcDFLVlpDalJaNzlBNThnWHdWZzRva2FFYmFCSTBVd3E4VlMtTnVvYXdzdUZXa2ZqY21FMURaRHpQaXZtSzVjYkpsRC1rOW1ybGdYRFVuNUJLYzRoaXhKZDJTZg": 1795643127.6374114,
 "Reuters|CBMieEFVX3lxTE9xdjV0WHUwdHlkNjVteTMtc0E0WHk5d0pkTUtGcXpGdUI4VXloWXRZZXdYZmlxRzZCSWpHMHV2Z3JHVUZuRU9UYk52eHduTlhTUWJzTkVxa0JvMWcyTTlLNl9hd21PUHhVXzZ6cWVWUmpybHBTZzRnag": 1795846525.9866526,
 "Reuters|CBMieEFVX3lxTFBBWmQ4NkUwYVA2VFh0R3NPS3NwM29vbVFBNGd2RTBDMTBnVzQxcENfREVIN0JyUWZQZWhFRXF3Q0FjY3lYY0pXNmxlREJBZWZqS0xQLU8zakV0SmsyUEowYWRVMFFsYzd1WkozdGZ2VzZjT3JWLUNfbQ": 1795667434.9392898,
