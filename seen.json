@@ -1735,6 +1735,48 @@
 "src": "France 24",
 "title": "🔴 Élections en Espagne en direct : participation record à 18h, fermeture des bureaux de vote à 20h",
 "ts": 1795972230.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xSGxzSlRET1pSWG4yUG9Wc0dJR09TX2NCQ1VjY1NoQi1kV2xMaENPTEFmQmtjSDRCejJlTkp2SmlUV1BhT2lnVFAxQXEzcTA3bE1JMi1JczBPWjlBR1N3YjhueUFhUQ?oc=5",
+"src": "Reuters",
+"title": "It's election day in Spain. The far right may be in sight of power.",
+"ts": 1795966242.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcS16dmRYYVdyay1XVUc0MkJ1ZDBMazBLZHpRcmhlUXpBR3JlNDU1UENHbGZxVTFnb2dfVkJvVVNLWndDZm53YkFsTnpFcEZfU1B4aXU5RklUS2p4WW93dlpMLWZCR05lNldlNUVHNXV4RDJRd0g3Q1NrNFp6X0JxbjYxQm9TaGZBakE?oc=5",
+"src": "CNN",
+"title": "Keep dry air at bay this winter. Here are the 9 best humidifier Cyber Monday deals",
+"ts": 1795971600.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWmtpRnlYWFpaczZRX0w0eFQxaTRWYm52QjZEcXc1bFQ4bVIxMlpfU1lqSS1NdVFuaFRweDFIbzgxMXpHNUVJaEdyUExpUFY1c3VTTjBQd2lzdTIt?oc=5",
+"src": "CNN",
+"title": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days",
+"ts": 1795972504.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmdRMW9waS0yQ1FTV2xyRnlYTUNhclRvdGdvMmM5dGpIUFJoVGJTajhhQW9QQU9VeVZHcnpxTTNpSkgyZXBKZm1RNkY4VmRFYmdyaUVfeXhGa1VITWdlV25NTk9HVWZ2eTN2M1QtTUtxUXhSSS1valpsUEtRU2VXdkUyOFppZG9UMkZTX1BCUkdRSFhSTXNNclpLUXE?oc=5",
+"src": "CNN",
+"title": "Capitol Hill Drama: Nvidia's CEO and the Bipartisan Scrutiny",
+"ts": 1795973062.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-l%C3%A9gislatives-en-espagne-ce-que-les-%C3%A9lecteurs-en-pensent",
+"src": "France 24",
+"title": "Élections législatives en Espagne : ce que les électeurs en pensent",
+"ts": 1795973219.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261129-%C3%A9lections-en-espagne-un-niveau-de-participation-record-%C3%A0-la-mi-journ%C3%A9e",
+"src": "France 24",
+"title": "Élections en Espagne : un niveau de participation record à la mi-journée",
+"ts": 1795973296.0
 }
 ],
 "seen": {
@@ -1973,6 +2015,7 @@
 "CNN|CBMiX0FVX3lxTE9ldW5kOGlUaWFHZGQyUzNWTjM2eUtSX05SeURWb1BiOXRnSkZUeWd4ZERoQXVodTlSWjFta3JseWZYbkN1bkUyaFZlYTdGbzhkWFprUkc5M2Y4X3FmUlFZ": 1795553134.3581436,
 "CNN|CBMiX0FVX3lxTFBINGpXdmNNX2pLMkphM29rVDVSMGl6S1diZF9GSUpKNGk1Z0JEYUNWTGMza2prOVRSekJTZVRRd2FaZ1JDNVJDZFVvVDB2bkJkdGkxSDlSQ19wNk9XajFR": 1795946444.2928066,
 "CNN|CBMiX0FVX3lxTFBkYXRQZFNoMFZNX2o0WTk1ZFQ3c3l5ZkpZQ1pxUkZkMVRvS0tSbVc4bjBhc1UxMVNkaFphcWU3ZzJpcEVSZlA2ZmlIVUxnSmhtMElTTGpmejFvUHJ5ZzRR": 1795390236.6775184,
+"CNN|CBMiXEFVX3lxTFBSWmtpRnlYWFpaczZRX0w0eFQxaTRWYm52QjZEcXc1bFQ4bVIxMlpfU1lqSS1NdVFuaFRweDFIbzgxMXpHNUVJaEdyUExpUFY1c3VTTjBQd2lzdTIt": 1795973434.8788774,
 "CNN|CBMiXkFVX3lxTE1CRnhWLUUxRXhFd1ZETk5URnk5dUlkb0NNSGprWVRUY014TWl3MzFRSEdIZGdTMjhCa1VPQ1dLcTZqa0J2RGNhZlk1VjNwTlJ4YkRpNFZnaHlabHZWUmc": 1795923932.0900848,
 "CNN|CBMiXkFVX3lxTFA5WkdKT3lWbGcxeklLb2d0SkhNckYwN2F6MjZXZ0p4VnF0ZXpEaGh1eTR3X0lXWjlFVzVpQjlzVUR6YllIckVRRTlMck56dUFacUVyVGt0RlpmUHpMWEE": 1795630538.8781033,
 "CNN|CBMiY0FVX3lxTE12YTdhRzNSTC1qWWd4eUdOYjF4S2J3NklRT25pZWpfSnBTSFBLb2pxdjRzdVRaV2NOQlRVazJhMVVXYnRkbzJfSzIyTWpzbGR1ejRtQTU0MEl5S2xrUElUdENrcw": 1795952727.962039,
@@ -2465,6 +2508,7 @@
 "CNN|CBMiigFBVV95cUxOSXVjaFZXaTRUZm5xMUtjM3djOEhVcTZlOHBIRy00ZVIxZE9ieElsSlJKVGJLNjR6SUFhS2JEeTJkZlRTUEthMFFUZk5aQ0RxWWNzUmtWdU9CRjNHSDVtU0ZCVUIzeVREYlV5MUNCcGFxb2dqUkhZUWRqNlNjM1Y2Wml5NjBOZHd0RXc": 1795628729.3375735,
 "CNN|CBMiigFBVV95cUxOU25pSEx5RGZvcGs0XzBBMTcyaENSVy1sQ0xiWEY2RV94cHhYdjJYajR2RlpqWlJWVHFEYTFHZ05WcEdSTWNUV3NnQmpPcXZGbWxDa2ViaUpfUFVWdHRmbGdlUmpYYTJ4bTZmTWRIQTVXdkl2UVZnQjFtTHh6NDdZRXEwaTRzZVIzdmc": 1795950939.036451,
 "CNN|CBMiigFBVV95cUxOcF9SRmlaWWFyaFgwWms1NTQ5UkVLdUxidVFzQms1Z09xMkRVRVVDNWhlVUVDQWhOd0Z4M3kyUUlob3IydGxEZWpJMU9uUnppZTl0RzdOQU9SSFVaM3RwemxtMFhGcWNJWjBDUnhjYWhPWmt5VW9jR3JIWjlBME83MG9sY3JjejFCQ1E": 1795795246.3437064,
+"CNN|CBMiigFBVV95cUxOcS16dmRYYVdyay1XVUc0MkJ1ZDBMazBLZHpRcmhlUXpBR3JlNDU1UENHbGZxVTFnb2dfVkJvVVNLWndDZm53YkFsTnpFcEZfU1B4aXU5RklUS2p4WW93dlpMLWZCR05lNldlNUVHNXV4RDJRd0g3Q1NrNFp6X0JxbjYxQm9TaGZBakE": 1795973434.8788774,
 "CNN|CBMiigFBVV95cUxOdGNubDBrSDRSdDFnTjZKeVZ3Z1E5NTBQYllNNkdRN0dXdi0zaTBOS0E2bGxCUUNFd3U2dlk3OXRuaFNUNTRkdnhFeFdVTHMxdXJxVkJVaXRlbzNFLUpzLTMxZ3RGUWhvVWc2SlJnUmhJNjNaQjBEWW9QSno2RVduT3lsR2pnN2lnUmc": 1795767331.6986806,
 "CNN|CBMiigFBVV95cUxPQ0dvOHJHbXJ5RUtGLWVRNWU5WXF3ZjB0RWlkUjVhY0h5dTEyRDROZHdmNjBLTmRNQ1F1NXRQa0N4T1djU1l3ZHEyb0p5c0hIMkQ3b1cwM3I2TXdvOUxrUWRUSzRwaDg3dUhNa1AzcGRxTXdRMmstNjZrRTBKczZvX2FJbkFieEVCZ3c": 1795618844.3134232,
 "CNN|CBMiigFBVV95cUxPQl9zbXpJa1VYTUJucGliWlBZbUxMTWpGVFAwYXMycEpGZmVOR2ZCazdSSnk2STJ0TDlqUGlNUWZBbFFsd3pNWm1saDFaWTJib0pkU0dLRkt5NTdQNEtUMEFsdjFyeDkxYlQ2b2lfampSbW9YeEdDQmFzd0dNUEZmaXRBVjJZZk8wYVE": 1795542328.1783278,
@@ -2796,6 +2840,7 @@
 "CNN|CBMinAFBVV95cUxOczh4M1lsY0pVRUhRNTNDVW40V1hZSGFJQTJiT2ZhZmtBRlhFZTZJcDU3QmZjWGVRaXZvQ1hyODc2MThYbFlBblBpWU9QM09TakJ2TUpPTHVkVWVWbkZtd3liSnFsYmZyTHJYcW51aHJTMGVWSG4tMFBjeWJLNUhObi04VUI5amxIMmRCSFFUbFJYczNtenJaWnRlTjI": 1795629654.5090516,
 "CNN|CBMinAFBVV95cUxPOTFZOG5GTEhURUVnYU9lMEdOb0kzd0dEWHk3bnZVaUc2NUgxdTd0WWlwWnhzMzdfSkF1akxVWW9qNXhJa2dOLWRZREY0OGM3Vjk5dmh5N1BHbXE3c2N3UnZjZ0ZOcTVudFN3MWVDaFItajcyU05fR2JaeWRfNGNySGtMM2lOREctUlFWSnZWZEJOa1gtaHkzcE8xSW4": 1795756528.2595623,
 "CNN|CBMinAFBVV95cUxPREpuN19tT292bm9sYWVsTW42NzJPZHJzNXV6WFpzTDJXdDVpR3pxUHFqWVdHOHhhZVFhR2gxZUotblFMSWRFLU1ZRjZscUt1MVpLVFVRTE5SSUNfVVpPLU92YWh2NVM4OGpRa0k0MzdJNlRabGI4T3FEQURJYzExMG9xbXBNX0hBR0IxMVdNUXAzakMwOW8yVkdCXzU": 1795460441.581475,
+"CNN|CBMinAFBVV95cUxPZmdRMW9waS0yQ1FTV2xyRnlYTUNhclRvdGdvMmM5dGpIUFJoVGJTajhhQW9QQU9VeVZHcnpxTTNpSkgyZXBKZm1RNkY4VmRFYmdyaUVfeXhGa1VITWdlV25NTk9HVWZ2eTN2M1QtTUtxUXhSSS1valpsUEtRU2VXdkUyOFppZG9UMkZTX1BCUkdRSFhSTXNNclpLUXE": 1795973434.8788774,
 "CNN|CBMinAFBVV95cUxPdnpCMm9oRVlBNkpEOTFhRlpXWkJFVlo5dHE0X3hDUzkwbkVlMURkdkdRbVg4QXdxZ0IxMjRvcU5aQXJ1cldfVzBobjB5TkNBek1QdkExMU4tdWN0bmViRnNWQzdRcUc0MGZPM3FwbkNFTHJ5UVplUjRBc1BRdGJUcXJfbC02X3pQNWVZNnhybGY0bFBKWjZXU0wwbkg": 1795545037.3986495,
 "CNN|CBMinAFBVV95cUxQMmVvdGlGUFNkNTB5NlJPZktuLUVZUXJIVlhmVnBPVmVmV1M2WHhyMncxSUtfMzBPaFg4Ty1GRV94MGlwNlpuV0lkMWM0YWYzbkdfakFxNGJQeXpjdFFvR3ZWcWg0c2JBX0ZLNG50Y1JUN0FXRGRnRjlEeWtrUzBHOV8yU1dzb25Ca0VaMWN0elhuelJVWndkU1RYQ3U": 1795638636.376584,
 "CNN|CBMinAFBVV95cUxQOEd3aWQ3OUs4RVZyTWNraWtVLXprY3BxLUo5dzluQUF3VFA3aVFhN3o3RmYybjV3dmExc0tPZ2hXNjhlZlhiX2xObl9TZ1Z4ZDdDLXJ2NDFIZU9BbGtFNHlURVlqeVllNll2bUFyWVFaX1VkYkFCQjFNU1NnRVhqdkFHVDNjRDJfaFRESTZHOXpyeFduZkJES1l3bk8": 1795806042.2802584,
@@ -2995,7 +3040,6 @@
 "CNN|CBMitwFBVV95cUxNY3VZdjZhcjEyVUZodzVsa2ptQW1ZdFBzOXRNck5ScWhCcW0wX1E3V2RYTVhfNWVkdUxLdU5kUWlJYl93MmpCNlBEenViU1hrVWJxTU5FTENDMDExX1hQd0xCTUhDNjUyWmN6aVQ1SGtmR2dtd292RV9FdW1tRnI3RmVVRzdWRUxXTnZsODlMS3NzZVlINFVxUkZWdjljR1RWSU55V3JVUDRPVmdnc2xPelhxQ2RjczA": 1795482925.7301111,
 "CNN|CBMitwFBVV95cUxONmZkQmROeGc3SkNvQTRlblNYM0EzckpUdi1talp5c3ZFYXRfMUZmRHFrV0FtRTU5T2Z5S2pBQ1J2N3V6ZlBkYXpHOGtrQ0xlX190Y2lLNmZpRWNpa0VrM2loNEp6LTl4dmNVOXZBY3pGSG9IcTlCaXEwYzRONFV2TG55aGJuSWtNV1J1WGE2QnlDamJOUkYzMkJuUUphTmFSdTlpaGRSQ1pNUldCRDE4Wl9jQWp3b2s": 1795917640.8140967,
 "CNN|CBMitwFBVV95cUxOX2tLWndYMnYxTGxuZmhIZ3dBLVl4bF81Mm12NURfcFpzV0ZaU2tBUDF4c2xnOGVMcXo5VEVxUEhXaGY4NVJkVDEtVlNSODVxcEQwc29PcGxqd0hYelJqVG5ka28yeno4LVpSYlZ2SlVUMFlMT2lzVTF4RmVodzhnUnFuQWIxWnk0UnpqTVZMVTZobldFUUMyaFF3MGl0YnZ2aG9lT2hZTkg2MkpiT1VhUlgybkJJcTg": 1795409136.7605355,
-"CNN|CBMitwFBVV95cUxPMGEyUVJwNWJIaUdnemN0MFJQdnV0ajllV2dhZWJKYUxTZnFva3UySzhFcnc5TGcwcm9VNkJOUEh4RERUVmVBTXlCbEZLc3IxRFh1aG1jYTVqZExmOTdOTFpPS2s1RjJjWlJ6aDZXR09uRmpHWE5nZkJ2eUlFaVRLMFJJazFEUHVwUml4b2dLQzcwN2RzSUdsVjFha094MXB3WlBia3d2anl0WXZPWmk0ZHpOMHAtRnc": 1795368635.4724112,
 "CNN|CBMitwFBVV95cUxPcExMRVRjX3pOUmlZeTVLRmU2Wm83SEZfVmJpY3pobDBTSnN4aE5HTUtZcFVvWnNlSTZvNHo4WnVKeG1fS2ZCRXJWVzBWUlNNWldXaWFmSVBBa0hxTVFFR1AwTEVvejk0MGo0V3pWcnBKcUVLZjRialRrYzRWci10T05pMmlwODQ5SnBuRkhQLU9fRGpSRHNsZ3hVM3FfZ0pNdjN3YUt2N0xLNlZGWDFYR1c5NHM3OGc": 1795799733.3093975,
 "CNN|CBMitwFBVV95cUxQSmlPcFBQcVE2ZncwQjF2cGR3NlZ1M3lRdkVYdlNFTFdzUnQ4amluNWFJNnJxaXVLeXZXN2ItaF9sQl8tQS1POVd5VElncEV2VEhqNXZVSU9HcFVPb0g3V0psb1BITE8tS3RzYnhNczd0Sm4xRkk5Nl81VU9keW5EWEFxYTExSFdpd21nYUlyaTBxc1NwalR4dWpwak5XaU5uU3VEMEdTUUc2ZEVmUk5hVllaMV9JU0k": 1795674635.638373,
 "CNN|CBMitwFBVV95cUxQSmo5WkpHRlozTm9iWE9walNCZngxNnhVc3RwaGNFVlI5bThpTHQtYUtVVkZQOEF4cFZxVThtLW5uRFF1RHJOejJIS1ZnQWxmMWtFb0tJbnNkWjFudm9TdWlTeERJcEVxYjFtcmlQdTdmYkpQN00xSmMwaHJxclRsTDc3NHBscmlMX1JCREFHNlI5X3psSXdYaGVyWW9rZ3JWOE9xN3lSQnpPR010UVMxNlVNODRRRTQ": 1795496449.7499342,
@@ -3132,6 +3176,7 @@
 "France 24|1f789f3e-e98a-11f1-90fa-b751ea21c80f": 1795695327.386578,
 "France 24|1f89efa6-e812-11f1-b412-1f2d48440607": 1795533329.0707104,
 "France 24|205f2c4a-e97d-11f1-962f-b1b71087baf9": 1795689042.2197294,
+"France 24|2072fee4-ec18-11f1-935c-890aedc2afcd": 1795973434.8788774,
 "France 24|20851a08-e749-11f1-b461-e7fe07ad583c": 1795444236.3028858,
 "France 24|20adba78-ea7b-11f1-88b9-21473e36e5de": 1795797929.0462213,
 "France 24|2240d43c-e72f-11f1-ab33-07477d37f7ff": 1795438844.5623631,
@@ -3367,6 +3412,7 @@
 "France 24|b44a1210-e8df-11f1-9d61-db9ab72dae73": 1795620636.3206859,
 "France 24|b511a152-e747-11f1-83c1-2d69b3369db3": 1795444236.3028858,
 "France 24|b59ac9de-e948-11f1-8612-f568bf68697f": 1795666534.3087263,
+"France 24|b7dc5e12-ec16-11f1-86c8-7d91c5d55f6d": 1795973434.8788774,
 "France 24|b83d3cde-eb3d-11f1-a137-0f4802d21359": 1795879834.72447,
 "France 24|b8e47cb8-e7ed-11f1-9170-1f79bd8e1d0e": 1795527926.7877645,
 "France 24|b936315a-e803-11f1-b443-e7c1f6ce5c55": 1795527036.0445113,
@@ -3391,6 +3437,7 @@
 "France 24|c2c18abc-ea6a-11f1-904e-5fbedd5d43f2": 1795791642.052758,
 "France 24|c2d55bb8-e97b-11f1-84f0-f961048c02be": 1795695327.386578,
 "France 24|c306bed4-e970-11f1-a585-41253918ed9d": 1795704327.8080602,
+"France 24|c4b0754a-ec18-11f1-b5c5-974aacde7795": 1795973434.8788774,
 "France 24|c50a1bf4-e8b7-11f1-8938-b7a6265a313e": 1795602635.0551832,
 "France 24|c61d4244-e8e1-11f1-bc2c-9ba921520332": 1795624235.2718632,
 "France 24|c654ad90-e8de-11f1-8c27-e59888ccca84": 1795618844.3134232,
@@ -3534,7 +3581,6 @@
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/27/au-bresil-lula-nomme-un-banquier-au-ministere-des-finances-pour-tenter-de-rassurer-les-marches_6815796_3210.html": 1795756528.2595623,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/27/en-espagne-la-gauche-regionaliste-espere-avancer-ses-pions-aux-elections-legislatives-du-29-novembre_6815817_3210.html": 1795767331.6986806,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/28/a-berlin-jean-luc-melenchon-se-defend-de-germanophobie-souvent-nous-sommes-jaloux-mais-nous-ne-le-disons-pas_6816060_3210.html": 1795841127.2020931,
-"Le Monde Politique|https://www.lemonde.fr/international/video/2026/11/22/video-manifestations-de-la-gen-z-et-contre-la-vie-chere-retour-sur-un-week-end-de-mobilisation-en-europe_6814237_3210.html": 1795368635.4724112,
 "Le Monde Politique|https://www.lemonde.fr/les-decodeurs/article/2026/11/24/submersion-lexicale-comment-les-mots-de-l-extreme-droite-ont-peu-a-peu-contamine-le-debat-public_6814606_4355770.html": 1795493725.1337872,
 "Le Monde Politique|https://www.lemonde.fr/les-decodeurs/article/2026/11/26/derriere-les-messages-antisemites-de-jordan-bardella-une-archive-certifiee-une-adresse-e-mail-et-un-profil-facebook-dormant_6815483_4355770.html": 1795672844.0223508,
 "Le Monde Politique|https://www.lemonde.fr/les-decodeurs/article/2026/11/27/les-subtiles-oscillations-de-david-lisnard-du-vote-macron-a-la-main-tendue-au-rn_6815839_4355770.html": 1795776329.8996265,
@@ -3549,7 +3595,6 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/appel-temoignages/2026/11/23/appel-a-temoignages-comment-la-politique-s-insinue-t-elle-dans-vos-conversations-quotidiennes_6814421_823448.html": 1795452338.7221622,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/22/a-angers-militants-identitaires-et-antifascistes-se-toisent-en-marge-d-un-rassemblement-interdit-contre-le-racisme-anti-blancs_6814249_823448.html": 1795387526.0407708,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/22/emmanuel-macron-envisage-de-reunir-le-congres-a-versailles-pour-faire-adopter-une-regle-d-or-budgetaire-une-procedure-inedite-a-plus-d-un-titre_6814241_823448.html": 1795374039.0914953,
-"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/22/l-idee-d-une-regle-d-or-budgetaire-dans-la-constitution-soutenue-par-marine-le-pen-et-thierry-breton-critiquee-par-gabriel-zucman_6814238_823448.html": 1795368635.4724112,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/23/a-saint-fons-hadi-mebarki-met-en-uvre-le-communalisme-de-lfi_6814413_823448.html": 1795450539.6604943,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/23/budget-2027-sebastien-lecornu-appelle-au-compromis-dans-une-lettre-aux-parlementaires-et-liste-les-priorites-du-gouvernement_6814451_823448.html": 1795467641.52155,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/23/budget-ces-cinq-obstacles-auxquels-se-heurte-le-projet-d-inscrire-une-regle-d-or-dans-la-constitution_6814433_823448.html": 1795455927.5708222,
@@ -3904,6 +3949,7 @@
 "Reuters|CBMiZkFVX3lxTE5ncVlYTjhmWHZQYzhyYk1kYXowdFVLc1RTa3Jxb0ZRYWRsVTRLQW1hS0otWmRaZE9mc2liZ0VfQ29DV3lLZlBDZjBxckFwZld4OFhVYkxqeWhXVFlZb2h5QWdINm84dw": 1795831238.6561055,
 "Reuters|CBMiZkFVX3lxTE5qcVg3dEowQTNkN3hrQWVqNzRWa2VOTWVGZDAyZnJkREtoekdLQlNOMjhKZ09HUjdOVEl6Y09lbE45aXcwRHJXME0tWlNSLUdLNkVnWlA0N0VtclJPOGxLRzg5Z3NlQQ": 1795456847.2823915,
 "Reuters|CBMiZkFVX3lxTE5tU0tvZEZ4RFBWYnZWTE1SaDA2QV8wMWFmYzQ2QkhwQ213QngycjVOZjY2SF9DV1RvVzdST0RCTWUydWJiRkRVNG9MbG94cm5zVjFrSmRoYlUxWTNoSDMzcTQ4YWVWdw": 1795899601.947041,
+"Reuters|CBMiZkFVX3lxTE5xSGxzSlRET1pSWG4yUG9Wc0dJR09TX2NCQ1VjY1NoQi1kV2xMaENPTEFmQmtjSDRCejJlTkp2SmlUV1BhT2lnVFAxQXEzcTA3bE1JMi1JczBPWjlBR1N3YjhueUFhUQ": 1795973434.8788774,
 "Reuters|CBMiZkFVX3lxTE96UkNoVzcxb3NRU040ZV9GNUJXYWlBdF9ha0tVOHFnNC1aTzg1bjVWX0F2QUZYOS11RUZZZlRXTmdRSEFsNC1idV9heUg0Ym9TbGZZTl9CbGpVUnFfVEpsTkN6M1kwdw": 1795490128.2779038,
 "Reuters|CBMiZkFVX3lxTE9DWmgwQnI2a0VZTTZEX0RVbml0NWNlQXpsNzJxbVR3c1BERWVubUhreDB2S1hSWW8wTTJsWE5CNzZ2MTZ2dG1pcmY1U0YwcXoyMmNBYzhQdHJRdzh4Nld3UFNFbW5Zdw": 1795844728.6891494,
 "Reuters|CBMiZkFVX3lxTE9QcDNoR01qbkswcy1ldkJnYS1nOGpFZkFwWmZaSnY5Ulp5V1ZFN2tWMU43SjF4Z1h4N0pKNVI3emNhOF8waEw3c0tINmZTc1lQbW5WaG9LR0VYRDgtZHNOZXlyRmg0QQ": 1795579241.1085637,
