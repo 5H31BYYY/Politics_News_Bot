@@ -9,20 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOFpfejAxbnZCQnpYdl9RckJianlMM19IVmRlR3lPTUtlalB4Vjh6VUYwRTFMay1OYTk3ZDVmUlBlZGZOWUhTdVhqVU1WMTU5akRxbmd0eENMc3RTT0xMNFA1cGxnXzEzVTJSNmF2MHo0ZURSZEUzR0tJUmdxbjJrNk9fdm5wbHl0NGc?oc=5",
-"src": "CNN",
-"title": "Backcountry just dropped deals up to 70% off on apparel and gear",
-"ts": 1795806960.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5",
-"src": "Reuters",
-"title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
-"ts": 1795807076.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeS1tcHlra3paQ2dLVEYyMWh2S3VjdnEwTFN3ZlR5MDNWSXc2b0YxeE54ck0wX1lFV0NyRWRoUk8yMFhESHhxU3RMMkhxR2M1d0tqY0h6WU04S2J1UVViUjAteXllbUY3YmxJOE05ajNSRXlGd2JDZDM3N2h5Y2FxT3NpakdYcFA1ZlNGY29udWFfVnQzNWpQQ2NmNVdZR3FmWnVTd2pfak5pRWlUaklwMzB0MkFGSDRhQ2pEQ1ZzQ1NYLVpGeWVpOWdTME5QOEU?oc=5",
 "src": "CNN",
 "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
@@ -97,13 +83,6 @@
 "src": "Le Monde Politique",
 "title": "Ecrits antisémites : la défense de Jordan Bardella patine, Marine Le Pen maintient timidement sa confiance",
 "ts": 1795810462.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDMzeEhGMS00MUM4bVRWVHg3YzBnczVQRzEwNHJDMGJCbFZtQkZtUktrSl8xUTF5UkpyTmVKWjBTdkg3Mno4QW1TRW0wSG0tTUFnX2doZWt4dld1MlJQYzlmMHR0UjgzajBuZl9DYkhhYWtWRmVBSGNsa2xON29YdFR6VmNCOEhsX3FRLXdLTWw0RnZXVXRMTTZMRGdfa21KSnNXb1lxMnpJOGxRMGQ3NFpZTQ?oc=5",
-"src": "Reuters",
-"title": "Canadian dollar holds on to weekly gain as investors bet on December rate hike",
-"ts": 1795807283.0
 },
 {
 "lang": "en",
@@ -1511,6 +1490,20 @@
 "src": "CNN",
 "title": "How North Korea built the world’s best army of hackers",
 "ts": 1795928415.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sczNobnVPM2xlcFJfam1uQjh2OWNOd0VyUUNyX2JldHZYb0pHY3c4UlRCcEo4bjNQZE5XUTluTlQyaUFaT2tXWE9PRjdzcVpiNHUxV1pxZnYya1ZjbjVrMTNaeklhN2tVSjBuV0dBQXFYR21uczdubmJ3?oc=5",
+"src": "CNN",
+"title": "Auburn beats No. 6 Alabama and potentially knocks the Crimson Tide out of the CFP",
+"ts": 1795927620.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
+"src": "France 24",
+"title": "A son procès, le récit chaotique d'Emilie König sur son parcours jusqu'en Syrie",
+"ts": 1795936476.0
 }
 ],
 "seen": {
@@ -2007,6 +2000,7 @@
 "CNN|CBMiekFVX3lxTE1PVzZPWkZqVjVHVGVLeExxR3QzQlVwSkdsYVJwTzZPOERwcDdxc01PeWRJbzgxMTVIcjZjaXpqMGdoZXUzeWxPUklWaWJrcC1PNE5wcjAwMkdBMVFhWVBDSlRoRHNtZl8zUS1yUzN1RTYtWFdwM2xJOEhR": 1795443328.082307,
 "CNN|CBMiekFVX3lxTE1faXZueE03S0ZNNTFJSUl0SWNZdTRvNWVfbm90bDdpdzhOb0l5NDFET0Z0MnJRZU9yU2puWktLQ3RzVFVxYVl1REVLNFM5MkxYbFFYNW1LbWFyd0h0U1VCUDdjcVdWUFgxV3NqQnFnSmhhY3FiRkVaNEp3": 1795365322.9146135,
 "CNN|CBMiekFVX3lxTE5iYU5ETEZPOEU4YkZVQkxEN1llZkRHUzQ4NVBQNWViUWJFMElDX1Q2YWZkVzlFWFhSNUhmdkxuVWtuVmJDZXRwM1dQUXBMRFVEMnZOU3FlRWtCODB3VEFEOWFBckNBWGxXRzF3M1dvX3o0T0swTElGdjRR": 1795712445.8708022,
+"CNN|CBMiekFVX3lxTE5sczNobnVPM2xlcFJfam1uQjh2OWNOd0VyUUNyX2JldHZYb0pHY3c4UlRCcEo4bjNQZE5XUTluTlQyaUFaT2tXWE9PRjdzcVpiNHUxV1pxZnYya1ZjbjVrMTNaeklhN2tVSjBuV0dBQXFYR21uczdubmJ3": 1795937442.34029,
 "CNN|CBMiekFVX3lxTE8tUU1FV2xTWlZ3SlFoSnRGUFd0TUxlZjJBelNIMEM0UkQ2VEc2U0M4VjB1djJYSHg4cHpoV29oMVlhXzV5RTFZcFBfRVZNRFNwZVZGSDJQdmFCYzdrbVA3RXE4eGhUVTQ1eVZIVlBwOHI2Y3Y4RUo0SjVn": 1795733127.6758115,
 "CNN|CBMiekFVX3lxTE91RzIyTV9NNXo3UmdBRFR6Z2ZzcHRVVGNPbWRtY01sOUhIUnJZSWFXaUtOOVJyQjdiQU9ndWZ6WU1OdmlMMHRsV19RR1JzU0UxRkU2cGpoNzZRdzU5NUtlbzlwNHlGOWNHdVIxQ0lKRXljZE5Xb29mQWJB": 1795817727.1991742,
 "CNN|CBMiekFVX3lxTE9IOEVoOFowVVR2WGFfeFV6YUJtSTlhOXNWWkxvRkRyb1NydXRIWlNfSDN1OWNXOXhhamljT1hTV1NLMnoyV09QMVZINFJWTkt6M0g0bWU5VjY3SFB1cGpOa1RvSVVhN181MEZJZnR0YTQwNmhJRjN2ZlBR": 1795587328.881615,
@@ -3106,6 +3100,7 @@
 "France 24|88cf0a64-e993-11f1-8b0f-d756b7803637": 1795697126.5455413,
 "France 24|88d84f80-e6b3-11f1-a209-c955afc4fa26": 1795382130.4133255,
 "France 24|891320aa-ea47-11f1-98fd-addcaa642b12": 1795779928.2414737,
+"France 24|892c5574-ebc4-11f1-989b-cd08ca096df2": 1795937442.34029,
 "France 24|897dddf6-e7d0-11f1-9d7c-7f0b1da9b575": 1795503640.1664133,
 "France 24|8a7db2e6-c3ed-11f1-aa11-cbb19f24c013": 1795533329.0707104,
 "France 24|8aca263c-e8b7-11f1-9eaf-477dc70419ac": 1795611641.2302907,
