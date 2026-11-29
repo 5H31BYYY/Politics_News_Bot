@@ -8,20 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUJOM1o3aDd1OUJJVjU3VmtsU0NnZVpTNEp3WF83VmZzcUVnRWt2aHlvS3ZULXdtc2g0Z2JIMmRXSG5uTXI0YVVoSl9XRUxaZ282M1M4dlQwWnBlMnczaXltZTdMT1phU3FubEJ4Q002QjFISTluOVhWbVUzOUJVQ1BlRThaNEU?oc=5",
-"src": "CNN",
-"title": "Old Navy is running a massive sale for Black Friday. I found 20 of the best deals to shop today",
-"ts": 1795795320.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/france/20261127-presidentielle-fran%C3%A7aise-cinq-ans-apr%C3%A8s-la-guerre-en-ukraine-ne-fait-pas-recette-dans-la-campagne",
-"src": "France 24",
-"title": "Présidentielle française : cinq ans après, la guerre en Ukraine ne fait pas recette dans la campagne",
-"ts": 1795796125.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-l-automne-est-une-periode-cruciale-et-trompeuse-durant-laquelle-les-candidats-se-jaugent-dans-le-miroir-de-l-opinion_6815901_823448.html",
 "src": "Le Monde Politique",
@@ -146,13 +132,6 @@
 "src": "CNN",
 "title": "I found the best Black Friday deals on the products you were going to buy anyway",
 "ts": 1795800720.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaDRhM2hIQzJ5SGh5dWZVamdfZjZlOTBOTTFvSDRhbHViOWhqbjRqVTNPY2FnaERHYVFoQzRwaG83YWNnR3lvMXJxZTBwalFxdVkyTkNlYlBval9BeDFiQThfaC13dWlZRjdyeHRmdjRJeDZTbXN1ZXVzdjhWd2g5TGFQc3lZel9mSFYxTg?oc=5",
-"src": "CNN",
-"title": "Old Navy is running a massive sale for Black Friday. I found 20 of the best deals to shop today",
-"ts": 1795795585.0
 },
 {
 "lang": "en",
@@ -1976,6 +1955,7 @@
 "CNN|CBMi6gFBVV95cUxPZjVoLUxSaEVuRUJHVDhTZ2dsUVkyVFItcVVNTXBfMUxPT194YzhPSm1PQjRRQ0NWdWxaSHBvZGgta3BEQ2FEYjlEVTJueXBwQXZhamNpd1VJcFMwamVQNU1DSXRHYlJnT3p3RDBPWG43Vm5GS0NxNHc5VF81R1dHMmlPajF3TERGd2N5cWowck1OckZqVk9RSnY1a21DZjE3U1ZiTVJWQUVncU43NUlWUVZ5VS1ydWxrbkhtVUliNFdqNE51djlQVnNSZC1yOGhNNWZjWDFiS3FkN1gyMDQ0TWtjYmV5NTd3YUE": 1795800634.7981455,
 "CNN|CBMi6gFBVV95cUxQdzdpSnJRcFFvRTNDdHJfNGtydXdHSS1hcGdUVEhQb3ZsLUFvOWlrUElsRVVheWRudkJpcFRDcUVhZmVWaWlXNV9pem1lQkJ1dWQwNndqQlVMdUNZNmowcDNURkxtdXR6Rzd5OWc3WTRPN2c5S3pmZXEwd29hXzZPTlQtWDloQXR6TDJEbl9vYklaNlJHaWtRdVZ3WVYzN1ZNUE05MkYzbU53bWRXZ3ZxSDFCSUZzSDgzTlhwR1dRcEpYblM0U0VlMDBqWmEwWE5EMloxemdRUEozY1MzRzh2WkI2cHpIQXZMMGc": 1795794338.001365,
 "CNN|CBMi6wFBVV95cUxPbmNWZXhIcWxMN3A3ZGpsc3NrOThCUXByMkhVb3l1T2h6MWtRVDBfLU44XzNzckE1d1BoSFdCOFZaRDJfTDA3QWREd1lNU3d1bE41TENkelR5TVVsRURMWnN2SktLdDdnU1l3ZWJ2TnJYU01BTWUydUZhX3FxSFR0clpvMWt3QkRvSzdldlVMNU9rOGpnb0lqZDktSHE0dWZEa2VVM2pRc2RJN04zekVRZUtEbXlMNUtUbFdtNjRtbmZ1SFRwcnNYX0ZkT0FkOUo3VHNlRXdtQ21jN1hGZFJEVml6endjbUQ1bllv": 1795706127.6812968,
+"CNN|CBMi7AFBVV95cUxPNUJ5VURBcTNiQTZLX3otS0k5Q1kwSEhmekVwZkZobTZzRkNpenMzLWhPQ2JYODV4M3ZjZ1pJR2M4SkZvelUxdTlFZmtFVU9FbzZzbHExbHUyRG9YcG9IQm51R1g4UVFNbGdxVWk1OTNHX05nTTEzbzF3ZEd6OW16SmZPckNaSEVMbjUwaFhFV3gyR1I4aDJxR1B2RXNqemEwRjAxNE1BZ1pGVjBCQXNLOFpQa1plc0VuSUI5Qk53MVdyeDlYN1I2cGxKVFpabjU3bVFMRzlSR2haN3dqU01JMGtyN0xYZUFQazduNw": 1795925730.022169,
 "CNN|CBMi7wFBVV95cUxQQmtFQlk4OUNTR2tyajlKWFVkSUZBX3MtMlZMVGs1MVpxay1tS2pEX3dlSlh5V0hrT1FUM2UyMkg0V2lWcjNWd2l4RUMtYU9zbGRadzV6cVZXdC1kTERBbC1lSE5adHFadnBiQlhOWlpGa1V2Y19xZnRoQkxkRXVNTEFTcFdMVnU5eEV2QXR5WTBpUFYyZmMwelA0aUNNZUtTNC1Lc29DdUJTZDEtWVpmU3hvYjRRWm00Y1cxOTlSUFRCbXF6UGJBbi1PV0F0NUk0VGFLc2FZb3A5U2FGX2VEZVhFVHhEc0ttRHFKZEZkcw": 1795802442.9154294,
 "CNN|CBMi8AFBVV95cUxNNm1oRnh1cDVZYnJ5cDVadVZ3MFFCTXp4WXkyN3FQN09HMTRGYmhKLTdIZnBRcXZFSG1kNExMZUhIX1Q0VmlfZVBwdDZhSUoxRUZ1My1kaF9McHlCUzJmSEZoYnRUVHI0eFpOdFBsSThlcDF1Ylg5MFp1dk1SaEpDZ29KbTFJWWQ2aFNnaGNMWDVDQldHUGJKMW5RRzB2SkpGZFlaUDRyb0ZMQnpoeXRkc0k2aTNHNTBqbFhoYngyWUhpVGVubURRRjlURnpBY20xLTBwZHhhamZHV3ZVc2NQNDljWUFmZ0xxV1B5STd4WXc": 1795627846.0422912,
 "CNN|CBMi8AFBVV95cUxOSTF0cGFCUnFKbXFLUzZsZmktQm8yNjcxSEhxaW5VY2s1cDc1SnlxRWU1UjdGd0dtMFB6RzNWN3B5aWZ3VUFnLTFwU3JZVGJabTlQR1FjUUJOeTcybi1DdzJPV3FoQ1ZRQ3dwQ0UxLWsxX2hISmg0WEdJRzY0YzhROVR2RE5hN1NXOWg0QldldTRzbU50elYyaDVPS0FLcDdPaTZzdUJnVElNNzF3Qm5TODRvbmdQS0ozNHRjM19rQkhWVkVHdUZCWVpqSFVQdUk4dlNfS3V2eFRSWkdOaVkydVdIUjZac3RheGwwM2MxRGI": 1795716924.4719307,
