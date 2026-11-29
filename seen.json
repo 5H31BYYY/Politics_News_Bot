@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQRDN1ZWlYaDhnaVROSEVRenpMNldzSW96eGt2UF9FaWhvd0VYc1ZFbHFmLWRfUjR4ekxEOEYyTG1RQVdVdjNYd2p2YjdGOVFPb3hYb0lzSDQ3TXRqbjM2ZDJnLWhteWJxbndyOFR1NUU2UmFOaVNFRl9kSlkxVHc?oc=5",
-"src": "CNN",
-"title": "I’ve tested the top TVs, and I stand behind these 15 Black Friday TV deals",
-"ts": 1795781400.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/societe/article/2026/11/27/manifestations-du-28-novembre-laurent-nunez-pointe-une-vulnerabilite-supplementaire-avec-l-ouverture-des-marches-de-noel-la-suspension-de-l-usage-des-grenades-assourdissantes-est-etendue-jusqu-a-nouvel-ordre_6815856_3224.html",
 "src": "Le Monde Politique",
@@ -41,13 +34,6 @@
 "src": "Le Monde Politique",
 "title": "Ecrits antisémites de Jordan Bardella : Marine Le Pen renouvelle sa confiance au président du Rassemblement national",
 "ts": 1795782306.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmRMbS1aMjBWRHN4Z1JiSE5aRVJkRm55Y0ZyTUJWTXBObnlfNVVRVk1Qd2dncXAzVEdqcTFlcVhHXzBmQjRuZzl2c01Oc01JOGkzX2hQOUJMUm9KNUpRckt6eVVXNHJycGd0UkJ2U1JEal9aVFRzNVdIVnZKbVhpUy1wb1p3aDItck10QW5xZFZEVlNjUEpYeGF2ZHdzZEo4V2VhRXVpdW1tSjdjR1JROGI2VHJGdWZFYzJvUkpkM0ptWTlv?oc=5",
-"src": "Reuters",
-"title": "Milei's South Atlantic ambitions test Argentina's military limits",
-"ts": 1795781216.0
 },
 {
 "lang": "en",
@@ -265,13 +251,6 @@
 "src": "France 24",
 "title": "En Irak, le recul des droits des femmes chiites sous l'effet du code jaafarite",
 "ts": 1795792283.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGVmSDBaZjd6MF8xcFA3WEZUTEItZ2sxLXVDaDVCbS03YUtRM2NWWGJkMnlLS2dJak11aGRucTJZREc2dE9heUt2bnV5NENmeS11SWRRbUtQaWdUeUpKV2V5VXZRdFRaUlJNUU9VZXpORmZVbGZjeWVKZXlEa3gzOU5Ha09lTERuMU5OSG56c1ljNXpPb0NkeG1Rbnd5aVR2eHFWZUxQU3l5N0lkdGFmb2o4aVlSRXB1dDlGdS1SRQ?oc=5",
-"src": "Reuters",
-"title": "India's Modi to revive parliament expansion bill tied to women's quota, sources say",
-"ts": 1795780850.0
 },
 {
 "lang": "en",
@@ -2225,6 +2204,20 @@
 "src": "CNN",
 "title": "Spanish voters reflect on their choices ahead of elections",
 "ts": 1795907057.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
+"src": "Le Monde Politique",
+"title": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
+"ts": 1795910397.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5",
+"src": "Reuters",
+"title": "Spain heads to polls with far right in sight of power",
+"ts": 1795910700.0
 }
 ],
 "seen": {
@@ -3375,6 +3368,7 @@
 "CNN|CBMipgFBVV95cUxPXzA1dlB1MXNtVVNLNUVEU1NTeGQ1bTJnYTU3SmlVS0FwcDY2RThHWjdGY3lNWmJzZGZoMmYwd2t4MUl2ak0wY1Yxc1N2Z2tlVHpRdEd6Z2d6b0JPZ1BsWjc4em9SemoyU0tLc0NZb0F1dXpHNlFTRzVMVzRGd0hhV0o5Njc1U21IbjVjN2M3MnBrckhjMUF4Um5TOVB3MUNqUl8tWXBn": 1795668328.9942226,
 "CNN|CBMipgFBVV95cUxPeGFFZGJyQV94MUg5b054ODJjWW1sU2ZsM0ZpdTVIVEFMYXAwdjh2bDlIdFM2T0lYbE9pSVJWUmVkSDNnT3dadjNkV3lUcUJ4WS1VVVp3ellsU1FOVHgxRFBENVRQNGViUzliSFJ1cjZiTFFlU3ozRVVpSkhVT0ZEOVFaUWRSdEdpc1BFZV9PNkkxa3BwRDJEZFd3RWhjWEthNTgwQnJB": 1795808726.9280834,
 "CNN|CBMipgFBVV95cUxQUElVSUduUFl4RDZBMjhKcUtSYktKRnZPYWYxU291U1dIVTNvODBKV3pMRmRJUV83NFlud2EtNUszUHdoSHdkOG5UMEkzcjA1TkhZN0ZqYnN3Q2FCdWlxcnNuUWhmSm50SkdVREVoUEd6RXM0NXVycXpYc1dsSlRkLTlwZ1UtVGI3Zlc0UllONVByMldtSzdtUFlaaEE2MXN2dXFPakVn": 1795444236.3028858,
+"CNN|CBMipgFBVV95cUxQbERMUG5UdkZxd2dmYWJqYkJvOXJRMHZaek9XTS1qelVLUkkxVVpvX0pIRm5sa1Z3VVBaQ0oxZzdMY001SVNkYVEwU3lyTlRYQ0hQOWUtNS0wcXlIQXVwZERUbF90Q2JVU3hHV0JENEhtT1JIWEVfLWVtMHNNelZSZGFMTGxKX0ozaWliWHlYSmYwMVZ1ZWk5X3hYcjk5bUpOdnVDS0tR": 1795911339.6063452,
 "CNN|CBMipwFBVV95cUxNNS0xQkNxZ2JSdmVwbTRWVGs5eTdELTlkTzhUQkNZeXQ5bXJTbXFwSXc5ekdvMkdfajVZRWRaZF9UTmRjSEFrSWVDQVRGU0VhZ0RXVk1OWWpBMTloTExHTFVYc0l1ZHRoaXVacjcxcXNzRWRfTG9JS1c4SkZWYWFWSm5aWENMQ0F1ZWJ5bU5lVEwxUVBnQkRsZmlScTBKRHNobHc1WUNaQQ": 1795479338.492873,
 "CNN|CBMipwFBVV95cUxNUXd6WlU2cHJ3N3RJQlN4TUc3STBOLWF0SU1ZUzBycjE4WEdhTDhwbEJfSVJxSVVmYWVMaVJvbjZDN2pTRXV4YzB6Q1ZHS1RqSTlGY1VFYWVGM0x5TXRLR3lsZzFlSk9jT1A1ZDBabFp4WFlRbXVVWVMxYko3djZVOUhqVGJUT1dKZE83dnNJemEwak00Q1hDWVpoM25HYjRFWHhLNjBDZw": 1795549525.9885542,
 "CNN|CBMipwFBVV95cUxNUlRGeHhsQkEwblR2ckEtZ2RXSUVNN3RXQTBKLVF3RVgwLWRQYVZQNThIRUVTdmQydTU5QWwyaDItYWoxdnhRT3B6M3Jwd0ZUeGY1VDlMOUpfdmRrUzVfX0lRVFZYQlZ2YWNMUW9DLUptRkU1ejVvSmNWWElCTXhuVFp0WURKd2p0Nl9Ta0szd25mSjBLeUZxRjhIbGFUUTN6NWJPVXd4QQ": 1795432526.4138188,
@@ -4124,6 +4118,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/28/les-militants-des-quartiers-populaires-veulent-compter-dans-le-jeu-politique-face-a-lfi-et-preparer-l-apres-melenchon_6816089_823448.html": 1795856444.275087,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/28/partir-ou-rester-en-cas-de-victoire-du-rn-a-la-presidentielle-2027-le-dilemme-des-hauts-fonctionnaires_6816058_823448.html": 1795839006.0034773,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/28/presidentielle-2027-teddy-riner-un-candidat-hors-systeme-en-quete-de-credibilite_6816104_823448.html": 1795869928.2542174,
+"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html": 1795911339.6063452,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-au-quotidien-on-constate-de-plus-en-plus-une-solitude-des-communes_6815062_823448.html": 1795624235.2718632,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-david-lisnard-va-t-il-etre-reelu-a-la-tete-des-maires-de-france-suivez-la-journee-et-posez-nous-vos-questions_6815062_823448.html": 1795606238.3842661,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-suivez-l-election-du-president-de-l-association-des-maires-de-france-a-cinq-mois-de-l-election-presidentielle_6815062_823448.html": 1795593653.9350958,
@@ -4630,6 +4625,7 @@
 "Reuters|CBMilwFBVV95cUxQbkZ0UGZiOGhTQUdnY0VDQ2lJV2JtUllhYW4zY1Y0SVhOQUphb1J0dGR3RDQ1Z1hveDlxSlAxMk5oY3RoOW55TmNiWGNmMnJuWGNBZGJqRFZkeXRiVWZWYk1xQUxfZDlMUnRNRXNkWk5KZGZOU2JObjY1UlFiOF93VlBkS0hxYUVpOWloY2NMUnZEZFlqeHVB": 1795436127.3722153,
 "Reuters|CBMimAFBVV95cUxNV2JMdUwzSGRkYk1MUm5YajNwSHBXSnhSdWt4S0t3VnlrcTBZWlFxYVFfVEVXYkhuVjlwR203aHM2eHljWER5M2F5eVg5QXI5NnVnaXN3TG9OVkZrNXFUaTB4OUFHTmtWb0dzWDBlLWlGc0F3ZGd0QUd0aWdtR1lrUXBCMXF0RlBSVXl1SS12Z3ppaEpIMXJLYQ": 1795450539.6604943,
 "Reuters|CBMimAFBVV95cUxNZ2Vtdjdia2xUaVF5bWxRSVlPUTZjc1JmWG9Uam1QSHpNcXZuREdQVmRyX2hkNEtMbWhFd1VFb3l6QVJGYkJHZlZXUDJLVlM4cDdDR0RSVTRPMmZaUHAtMlhtSDlQeFF4UGJadUhrQmhlaWlJT1cwSG9IRnF1cC1COEtKdTBsUWVsXzhkYWhUWHNKTjJsUVJuNw": 1795627846.0422912,
+"Reuters|CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg": 1795911339.6063452,
 "Reuters|CBMimAFBVV95cUxPRWNpUUdiNzVaUzFSNmZJUV93dVFKc05Cc19FVS01c0FwN1F4OURYUHRnVFhjZXYxQWFwOUx2ZG5OV3Y2Mm1RQ0dqR0l4NzJoZmo0dThaN2RhVDYtMjlPSDh2cXpIalBnRm5CZ19KNjRGOXBDblF1LWN0czl5eDZ0c3VOTkQ5WkE3N2l3dVJGcTFjN093M3hCeQ": 1795536044.8194864,
 "Reuters|CBMimAFBVV95cUxPZGRGWE5fV3A5Um9RYUlPZ1ZTRjlHMzBHckV2bmhVbkFTX0xqZEJ0dldFMkN0NFNlYUNOLXpLR25YNU1fdzNyajYyV0JHcUFELUtLU3FMN3E5MWlCS0dqLVIybTF3bXpRMU5CeHhxbXFpeHNhNzVMZ2RnREdUaXZCbGdCQXh1YUxKRXhuUVpUb3k3SDl4ZGt5ZQ": 1795807839.5922556,
 "Reuters|CBMimAFBVV95cUxQNGQzdEcwdnZKUC05dU4zQWZFRkRKV0tmVTM1d0oxeU5ldlM0Ukk4RVhlZTNPZXZtQ2tGejdIa1V1SEdvLUx5VHJ6dGxDWlhya041NE9MckZkOEFzbjNneGhwMzFDOXhrWGx3c0JFMFg1NnhnaURuYVNpRWRIakNqbWxueHlYeU1zY3ZLYkVtZTVoX1JEV2N0Ug": 1795471242.2620988,
