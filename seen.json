@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "fr",
-"link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html",
-"src": "Le Monde Politique",
-"title": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
-"ts": 1795812549.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/europe/20261127-trump-se-consid%C3%A8re-ami-poutine-pour-zelensky-cela-revient-se-dire-ami-hitler",
-"src": "France 24",
-"title": "Trump se considère l'\"ami\" de Poutine ? Pour Zelensky, cela revient à se dire ami d'Hitler",
-"ts": 1795812726.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONkVvYkRJUlBWQmFyZ0VOWFczb2w5NWp5clBMbi0tNWpWaGVZeWp3bW8zQ2lvSkxZMHU1aDdiN1BPajdZQ08tSnJnMkRUb0lGTjJ3R1dDQXVOYmhFM2ZDajY4RUF3Sm1GSDRyNGJxSVFOTFRPTjljMXdHM2NLY1pIZHkxODZQOFVLWVdqRHRfWQ?oc=5",
-"src": "CNN",
-"title": "Prepare for the unexpected with these Black Friday emergency prep deals",
-"ts": 1795813200.0
-},
-{
-"lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/11/27/l-agence-s-p-menace-de-degrader-encore-la-note-de-la-france-entree-en-recession_6815934_823448.html",
 "src": "Le Monde Politique",
 "title": "L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
@@ -111,13 +90,6 @@
 "src": "CNN",
 "title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
 "ts": 1795820029.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM2wzYkZmcHE1NTBlZmdnLVVmd2dGS1JIZ3FHN3ZWelo3LTlfamFFcW90S2V6VkFCZGtVY0otbkRjdXpRMjFCeVgwZzliN2Z5eDJoZTMzb19JRW02SzlFaWQyeklnRGdVVEJrbVJvMXFaNU1KTlJfSUo3SS1iTEl3SWhHa2dMN0U3dFpr?oc=5",
-"src": "Reuters",
-"title": "Transcript - Reuters",
-"ts": 1795813200.0
 },
 {
 "lang": "en",
@@ -1434,6 +1406,20 @@
 "src": "Le Monde Politique",
 "title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
 "ts": 1795941024.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNR0lsQ01ra2JCLXNfa0FzMDBFeFBCelhxYmEtNnR5bXZhdXpzVG5DbFJPb0ozdmhRbVIyT1BDOG1NeHRRVDNZTW93cDI5a1lsMHJMX1NfNk05c3NWVHR6emQ4V0s2U1U4Q1pOWjVfamZ4LTVWSUUtMzFHVUw1dW9xZ1FUTm93aXZXYVJ0OWtXUTZNdHAySDNFU0c2UUNrRkJubC1JNHVLdXdKMlk4SUhuc25sX1JzbkJ2eGtNcFRhUlh2c1V3U2FraHFxbjk0NHZJVlIxZHBDd0lnbG9STjh4Zm5jUFd1Y3JnM3dNeTZPMFVzMzhkVjlCQ1BILUhEUQ?oc=5",
+"src": "CNN",
+"title": "How North Korea built the world’s best army of hackers",
+"ts": 1795928415.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkF6aER3TDV3ZVZJaTBoRWYxaHp4NE81MlBOOVRmSVZqUHNDMWg3YkRHeDB3ZTA5NUF6Zm9EY01fR05pdzlFdkNiTk5VeENlZWtpSVRqM0ZKcUtJUzVpcDRINWFSVFZOODFnaWpJWU9fQnN2NklYOEg1WHl6ZnVSUDQ3Y24zUGRsS3J2TkU3SQ?oc=5",
+"src": "CNN",
+"title": "Somali American Uber driver attacked near Minneapolis has died",
+"ts": 1795937540.0
 }
 ],
 "seen": {
@@ -1474,9 +1460,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/c98r7p65edvgo#1": 1795760135.2002597,
 "BBC|https://www.bbc.co.uk/news/articles/cj62p66zl6kyo#2": 1795627846.0422912,
 "BBC|https://www.bbc.co.uk/news/articles/cje39lx9267vo#2": 1795523441.478751,
-"BBC|https://www.bbc.co.uk/news/articles/cjn5023e6ez4o#0": 1795338041.499111,
 "BBC|https://www.bbc.co.uk/news/articles/cjn5023e6ez4o#2": 1795446926.9540098,
-"BBC|https://www.bbc.co.uk/news/articles/cjn5023e6ez4o#4": 1795338041.499111,
 "BBC|https://www.bbc.co.uk/news/articles/cjy5xewrw657o#0": 1795446926.9540098,
 "BBC|https://www.bbc.co.uk/news/articles/cjy5xewrw657o#1": 1795529726.3940816,
 "BBC|https://www.bbc.co.uk/news/articles/ck1l0e946dqmo#1": 1795776329.8996265,
@@ -1555,6 +1539,8 @@
 "BBC|https://www.bbc.co.uk/news/articles/cwdr1xyzr5lmo#1": 1795418129.0735571,
 "BBC|https://www.bbc.co.uk/news/articles/cwgkl31kmnddo#0": 1795561264.776977,
 "BBC|https://www.bbc.co.uk/news/articles/cwgkl31kmnddo#1": 1795632326.5335104,
+"BBC|https://www.bbc.co.uk/news/articles/cwn8mn0rzkzlo#4": 1795942842.6143038,
+"BBC|https://www.bbc.co.uk/news/articles/cwq6n09qpy90o#4": 1795942842.6143038,
 "BBC|https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o#2": 1795810534.8627043,
 "BBC|https://www.bbc.co.uk/news/articles/cx987j6e26elo#0": 1795608040.3206086,
 "BBC|https://www.bbc.co.uk/news/articles/cx987j6e26elo#1": 1795680938.1496017,
@@ -1695,6 +1681,7 @@
 "CNN|CBMiZkFVX3lxTE9FZFRya3dfclZKVkJCUWI2Z0ljUFhRdjVVZV9iTVJuTVAxekZiT2tkaHVmZWlETDljbWNYaGlzR19mMldxV3hfcEQzelFkeEpLM3huNXQxZ0tzZTZhd2h5aV94dUdnZw": 1795870845.1769335,
 "CNN|CBMiZkFVX3lxTFBVMnp4RXl1ZGJfNXlZSENmdFlDQ21mNFRmU19PYUFoTTdHTHI5RTZ3bU5kdUtLLS15SkZpYzgzQ0NDMFIweFEzWHFSbzFrOC1BdUpLVW1PcmR4NzdLajRpVkFneFE0UQ": 1795365322.9146135,
 "CNN|CBMiZkFVX3lxTFBZLW5TeGhyQkxsbk43ZjNPOENJTHlDVWRrRnpLSld4V1VuR3NzaU82aVAwbjh3TGhBS1hjZktlbnE1SEtqSExleUxFZk9ETVRCREE3Z21ESHpUcENtLWJybVpmdXJNdw": 1795488326.680165,
+"CNN|CBMi_gFBVV95cUxNR0lsQ01ra2JCLXNfa0FzMDBFeFBCelhxYmEtNnR5bXZhdXpzVG5DbFJPb0ozdmhRbVIyT1BDOG1NeHRRVDNZTW93cDI5a1lsMHJMX1NfNk05c3NWVHR6emQ4V0s2U1U4Q1pOWjVfamZ4LTVWSUUtMzFHVUw1dW9xZ1FUTm93aXZXYVJ0OWtXUTZNdHAySDNFU0c2UUNrRkJubC1JNHVLdXdKMlk4SUhuc25sX1JzbkJ2eGtNcFRhUlh2c1V3U2FraHFxbjk0NHZJVlIxZHBDd0lnbG9STjh4Zm5jUFd1Y3JnM3dNeTZPMFVzMzhkVjlCQ1BILUhEUQ": 1795942842.6143038,
 "CNN|CBMi_wFBVV95cUxQSzJ0aXNST0pmcXVkZDBWVDZZQy1nQ19rS1hTY2J5alNsSEI4ZzZGTENTVHFrS04zTVhfYzlHN0R2NEk4bUNCbkJHbFhIOUNyUmcyUVRBbWI2VVZScUVsN0VjeWpGdHVlUlhrSTlPZUZ4ajlUOFVXVXI0b1pIalozeE5VOE1VTjFSQnJTXzlENFJ4QU1panM1c1lOdkZyM2ljVHlNaEZXQjd4eEFBaFNXcXFRUndsS1UxNjc4SGtROGlLYVdxc2FSYlhNcDZscnhoX1pnN2dKbUhWQnpSVER3NFpiRkhxbUZTdVJkUkw1dVZxR3ZveXZZbFZhUVQyZzQ": 1795454128.1261537,
 "CNN|CBMia0FVX3lxTE01YXA3WGkxZEQtVFdFUnc4dUlGczhua0E4VUU4RThHZUVYTXY2NnR6M1NrUW0tYkJMVDBPU292V3FMc3o4RUF2SkVCTWRKNHEwVFZLS1RaSi0xOEVtVlBSbnpFWk5IUFFUeDRF": 1795893327.1744592,
 "CNN|CBMia0FVX3lxTE1YRjkyNm5qZS0wb3VWRXJsOUllTHpVTTJuMXRLVm1EM3paWGlyWUllcmJqTkdYak1vWnIxSjVWTjdGOVozMmZVdk5VZGw4alR1ajM3OVR4c2hCQUhYaGVlSmxTV2gwY3Z3dWFn": 1795486526.3756979,
@@ -2273,6 +2260,7 @@
 "CNN|CBMijgFBVV95cUxQOVd6SmZMLUpRRjdUcmpPeWVwRGRIbV85M3lxREZ4cmtwMzFKSy12RWVHcWFHQ1Q0Y2Y5aG1fME9kbkZ6eFRMdE0yUm1QMWEwZEJ1VExhWS1kVlRPakU0Q1F4dlh6WE81MnUyQnpUd1pweGFOZ25RMDgzMkRFUC02Vkk3aVlKTV9jdXNBd3Rn": 1795659328.11382,
 "CNN|CBMijgFBVV95cUxQUEhvYW5VTXlpTERxZ3JEeGFSQ0MxY0Y1aXBVLUR6ZDFWNWdlZ3ljTVUxcW42cTUxbE9kMGdnN2c2WTJ1MlgxcVBtaUYzNmk2RXFscDZ2XzFlLTE1cHNtRDN3QkRYc2QwcEF1UGhsTHBxbnBYNC1hWU5LaG9ETXdZM3VUQWptclVCd1h5NjNB": 1795788045.424839,
 "CNN|CBMijwFBVV95cUxNNllScjVCbWpsN0hnNHhIRUxsN1NveDRSN3VNSVg1MGgxUjdUS3g3VGYyVTlydWRGai1TWnNLVjI3cEw0b09vWFg4TzBTc2JTdWhFcklBR0MtLTFOZGIzaFBucFZtcjdrbzNTcG13Y1E1Um90bWtRVUxHNDNSczh6YTJZMGIxYnJuQjBLbXRoWQ": 1795522531.28335,
+"CNN|CBMijwFBVV95cUxNSkF6aER3TDV3ZVZJaTBoRWYxaHp4NE81MlBOOVRmSVZqUHNDMWg3YkRHeDB3ZTA5NUF6Zm9EY01fR05pdzlFdkNiTk5VeENlZWtpSVRqM0ZKcUtJUzVpcDRINWFSVFZOODFnaWpJWU9fQnN2NklYOEg1WHl6ZnVSUDQ3Y24zUGRsS3J2TkU3SQ": 1795942842.6143038,
 "CNN|CBMijwFBVV95cUxNWW1hWjBGZGVKTkNydG1XZWZtZGVYWTN3TEZYMzMzQm5hVTJ3bkZ5OUp3UldNUXh3QmhnRDdfNU54YURncVpBMlotTVM5RUhnQW5CM0E3dXRGb3dfUHZCcXVoaWtabEwwS0ZTbVNvU2JyeUFQdGNleGs5VUctY1l4OFU3N3owbXJnODFfTWF1bw": 1795436127.3722153,
 "CNN|CBMijwFBVV95cUxNWlptTkJUQUdJeG41TFdtU0J1emlYOUEyeWlvVUVqaEdiNGlUX3h1UFFrQloyT3UyOVpLUEotS3E0TEw4Szd2cV9IaXRNemFzR2FkemFPLXlmX1Z5Zm91dmdWMV80V1ZhbjFmcDdKRkhBa29URlBsbkZWY0FDaXl3cHktSWoya2g1NUExTFBaNA": 1795470326.7115912,
 "CNN|CBMijwFBVV95cUxNcXFkb2QwT0Y4a0ZhR25ZWU9xdlZkdGIzV3B6b0JNWHloRklaWTdjeTA2cG9nTW1mbTRGZTZ2WFBrQ2tZVzRNYVRRX0NublNuSWw3M1lHelhHMHVhcjFrbTh2Q3g3VlBPQzBVdzBLRnZVcm44QkIzRm5TNGNxSWNBRm92N09wWUdiZVFqUFNydw": 1795501772.2793028,
