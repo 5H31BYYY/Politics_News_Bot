@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "fr",
-"link": "https://www.lemonde.fr/societe/article/2026/11/27/mathilde-panot-et-trois-autres-deputes-insoumis-vises-par-des-menaces-de-mort-provenant-d-une-adresse-e-mail-reprenant-le-nom-de-l-auteur-de-l-attentat-raciste-de-trappes_6815932_3224.html",
-"src": "Le Monde Politique",
-"title": "Mathilde Panot et trois autres députés « insoumis » visés par des menaces de mort provenant d’une adresse e-mail reprenant le nom de l’auteur de l’attentat raciste de Trappes",
-"ts": 1795812043.0
-},
-{
-"lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/11/27/presidentielle-2027-marine-le-pen-veut-geler-toutes-les-discussions-institutionnelles-en-outre-mer_6815933_823448.html",
 "src": "Le Monde Politique",
 "title": "Présidentielle 2027 : Marine Le Pen veut geler toutes les discussions institutionnelles en outre-mer",
@@ -55,13 +48,6 @@
 "src": "CNN",
 "title": "I found the 7 best deals on personalized gifts from Uncommon Goods",
 "ts": 1795815000.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjZ2RjFTajllSnllck0ya3Y4MGljMG52SEh4S1cxXzRPQlNtZmZjeXdLQjZRNi1tMWtRRW9VbDFvYUN0ZlA1bHVHSS1GUlRZVDNlVWVrRFJUU1BmYjhabUJ5aC0tbkRjNzRsT0RvdllZWmNIZUFIZXBfOUpNXzRLRmpnQmwwR1E?oc=5",
-"src": "CNN",
-"title": "The 15 best Black Friday deals on holiday gifts, according to our gift guide editor",
-"ts": 1795811907.0
 },
 {
 "lang": "en",
@@ -1434,6 +1420,20 @@
 "src": "Reuters",
 "title": "Swiss vote on easing weapons exports in test of neutrality",
 "ts": 1795932060.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/moyen-orient/20261129-isra%C3%ABl-nouveaux-pourparlers-entre-eisenkot-et-netanyahu-en-vue-d-une-coalition",
+"src": "France 24",
+"title": "Israël : nouveaux pourparlers entre Eisenkot et Netanyahu en vue d'une coalition",
+"ts": 1795940861.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html",
+"src": "Le Monde Politique",
+"title": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
+"ts": 1795941024.0
 }
 ],
 "seen": {
@@ -1466,14 +1466,12 @@
 "BBC|https://www.bbc.co.uk/news/articles/c6vg2v9xkr40o#0": 1795448729.0074062,
 "BBC|https://www.bbc.co.uk/news/articles/c6vg2v9xkr40o#1": 1795533329.0707104,
 "BBC|https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo#2": 1795460441.581475,
-"BBC|https://www.bbc.co.uk/news/articles/c6x2zrjl7kjno#2": 1795336844.4007232,
 "BBC|https://www.bbc.co.uk/news/articles/c893r4923wngo#1": 1795481125.570703,
 "BBC|https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o#0": 1795806042.2802584,
 "BBC|https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o#1": 1795770044.3175793,
 "BBC|https://www.bbc.co.uk/news/articles/c95y100nrm41o#2": 1795432116.4124994,
 "BBC|https://www.bbc.co.uk/news/articles/c98r7p65edvgo#0": 1795660245.8922691,
 "BBC|https://www.bbc.co.uk/news/articles/c98r7p65edvgo#1": 1795760135.2002597,
-"BBC|https://www.bbc.co.uk/news/articles/ced75e7d11po#4": 1795336844.4007232,
 "BBC|https://www.bbc.co.uk/news/articles/cj62p66zl6kyo#2": 1795627846.0422912,
 "BBC|https://www.bbc.co.uk/news/articles/cje39lx9267vo#2": 1795523441.478751,
 "BBC|https://www.bbc.co.uk/news/articles/cjn5023e6ez4o#0": 1795338041.499111,
@@ -1492,6 +1490,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/cm369259g0j2o#2": 1795770044.3175793,
 "BBC|https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo#0": 1795347035.2407687,
 "BBC|https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo#1": 1795342527.4193652,
+"BBC|https://www.bbc.co.uk/news/articles/cm4gn092gydwo#2": 1795941932.2721114,
 "BBC|https://www.bbc.co.uk/news/articles/cm4gn6gn9057o#0": 1795542328.1783278,
 "BBC|https://www.bbc.co.uk/news/articles/cm4gn6gn9057o#1": 1795624235.2718632,
 "BBC|https://www.bbc.co.uk/news/articles/cm5y1xk1gpqvo#0": 1795525244.6070478,
@@ -1556,8 +1555,6 @@
 "BBC|https://www.bbc.co.uk/news/articles/cwdr1xyzr5lmo#1": 1795418129.0735571,
 "BBC|https://www.bbc.co.uk/news/articles/cwgkl31kmnddo#0": 1795561264.776977,
 "BBC|https://www.bbc.co.uk/news/articles/cwgkl31kmnddo#1": 1795632326.5335104,
-"BBC|https://www.bbc.co.uk/news/articles/cwn8mn0rzkzlo#4": 1795336844.4007232,
-"BBC|https://www.bbc.co.uk/news/articles/cwq6n09qpy90o#4": 1795336844.4007232,
 "BBC|https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o#2": 1795810534.8627043,
 "BBC|https://www.bbc.co.uk/news/articles/cx987j6e26elo#0": 1795608040.3206086,
 "BBC|https://www.bbc.co.uk/news/articles/cx987j6e26elo#1": 1795680938.1496017,
@@ -1655,7 +1652,6 @@
 "CNN|CBMiUkFVX3lxTE1sNHgxZ0hVMUFKS2tuOE1xaWxwak52bkhYWjFYVmhUUEhHWi1RWHFKNWJtRF9zV0F1UTgwbUdpNEp0QkotdDJrZTZYeWkwMHJtQ1E": 1795463126.8918173,
 "CNN|CBMiUkFVX3lxTE1yRFNSanJBeXBaSlVLX3ZqTjRsZTVidjZpUnVQai1CSExIN1hUYUh1ZjJ4U3J3RW5RSmE1WEx0UE5URGVfUFIyazNHbGRyWFdkbWc": 1795726841.5138733,
 "CNN|CBMiUkFVX3lxTE4tVENvTlVxR2ZSUGttYVlYUFlVRlJfSk9ZdHR2OUZ2UklzbVZYVThHR01pYkhZT2oyS1Q4c1p3QUdnVmRPdnZEN1lSX1dqNHZ6U2c": 1795416327.0888858,
-"CNN|CBMiUkFVX3lxTE4xYXlnUkxMTlloakVtLXR4SmxSdWJXX3A1TGU1Q0xjTDk5WWF6ZTItYjB4eWZ2cnFHb0lIcXlaSW9GOUtMZVJCczJJQ0prLWFqZ1E": 1795336844.4007232,
 "CNN|CBMiUkFVX3lxTE5UbkhMMngyaG5RbUxmS1ZGOGtMZGpWMi1GZWM4TGdVUV9kT0wwRjhITEVWVERVZnY4ekZhU0lFbWtMNWhjZGpJdm1iek5wS0lrZUE": 1795352443.9832923,
 "CNN|CBMiUkFVX3lxTE5WUDVWMnhxMzZqODVLSjJMREwweE00b1c2WFMwcDJwaW1FRkxYcFlZOElwZkVUYTN6c2pIRGQ5V1FPd3Y0X3dFaS1iQlpWLVBqMVE": 1795338926.864661,
 "CNN|CBMiUkFVX3lxTE9RR21MUDhwMThUMnU3Z0NqZXZUcThrZ09OeTVlVzlPeloxOU11YkVoOTF3QUZSc1A0ektFMTlOU1BjdXk2VUxYU2x3N21FY0RNM1E": 1795923932.0900848,
@@ -1804,6 +1800,7 @@
 "CNN|CBMicEFVX3lxTE1wTllpcm5GNW1nUjRLcFJhVExDUHE3U1F6QkhJNVd4OVhsYWJmanpMZWw0c1Z2X3BubmI1cXNrYUhMS2J1RDdndUJxNU1jTV9ZVzVIYzI5VmJGVU9RNzkwUnE5WHo3QURqODFKVTIyRzg": 1795739438.206184,
 "CNN|CBMicEFVX3lxTE44cHg2dWI0TzBpZkhKN1VLS0hvNmlYendjbmFQWWh0Z2wtTnBNbXotaDRPeElHYUZVcGtMNkl5WF8xVmpOWkJPc3hqYWZVeU4xSndVdWdLdm91bFZwVDZRQ3BzNno2d2FrbVh5VVJ4aWc": 1795357836.101521,
 "CNN|CBMicEFVX3lxTE4xOFZxbkstaHBhNXhDb1ZiVFhDZGZ3emtabWZSRmdNSkE1ZkFWdVJNak1NbzhSSDhIbktrRE1QbEdKbkp1NkhrckZ6S0lfSTBSeW1janlCaFIyRWY4UDJPU3lyRzkwektjOWpxb0k3dDM": 1795471242.2620988,
+"CNN|CBMicEFVX3lxTE5DdjhJc0xVeXVlTE9nYzc3VUhPVjBTVXl2ZmRBaVA5VEtCdURDUElZRFJkekxrOWhtWXdkbVdzTGY4cFRZZkIzbDJqUTBBa3NVYWFxZkhXVlRaNDJPa0xVSzlvd2p4NGZZYld1Q0lFNVc": 1795941932.2721114,
 "CNN|CBMicEFVX3lxTE5ZNUQ4amphNkJ5T19mRkV3elg1eHVoSVdwektVN2FGLUdVUkRZRmlKdmp0d3lvNUxfbko3bDhSdTNMTU5fckFvSUxFVUFWbk44Q3E4WDI5MXczRGpUUWkwcFJaTTNieFRabVMwVm9HR2w": 1795880728.5364234,
 "CNN|CBMicEFVX3lxTE5nbV9BM29yQnhsXzc4WWVyUzlGS2FOTy1EX19YeXF6MGRsTzBPSmJnQUFZeUJkbjllZFVzODRFelFIWGtVbVZjOFBqUVpIb0wwY2RwUmc1WlNkWDNyRlE0aFhpdkx5ejRJZW5wSmthQl8": 1795338926.864661,
 "CNN|CBMicEFVX3lxTE5yM0dSX2tySm0zb3JBUENzRnZPWnFRS0NoMmoxRlJBUmFibE1fVDc3T2F5cUZDa2tHaGhVX0ZnU0tWTFVKM0llck9vVi1UdHJtZjdPdExqUG1qYVZUV0h2Y3BHNnVMZDFXVEdxc25uX3Y": 1795650326.9949481,
@@ -2890,6 +2887,7 @@
 "France 24|3670fbde-e8ca-11f1-9369-555235726348": 1795611641.2302907,
 "France 24|36747978-e97c-11f1-918b-c53de4df8772": 1795688127.7819667,
 "France 24|36de5a7c-e824-11f1-bafa-272300e84314": 1795563940.8508117,
+"France 24|375036ea-ea3d-11f1-a4dd-2b0de66460bf": 1795941932.2721114,
 "France 24|375df03e-e757-11f1-b15e-bd81501e2538": 1795451435.631604,
 "France 24|37dd947e-e711-11f1-84ac-9d26a2074a0f": 1795426237.5279233,
 "France 24|398a8f58-e85f-11f1-9504-7518c6e8405e": 1795563940.8508117,
@@ -2912,7 +2910,6 @@
 "France 24|43b2ffee-e812-11f1-aa66-0bbc1233f789": 1795533329.0707104,
 "France 24|441244a6-e76b-11f1-9742-a13307aa2f5b": 1795460441.581475,
 "France 24|44821a44-e750-11f1-9990-b7c2cab330c8": 1795449648.534274,
-"France 24|4492b148-e650-11f1-b273-d5587eac1902": 1795337127.2253942,
 "France 24|463a416e-e8fd-11f1-b5fb-8f0e4fe5e2f7": 1795640444.912453,
 "France 24|47a46830-eb10-11f1-9c25-cbac046b0dee": 1795860934.2816982,
 "France 24|47a4fb04-e801-11f1-ab2a-1f9aeb6639e1": 1795523441.478751,
@@ -3102,6 +3099,7 @@
 "France 24|be07f07a-e8c0-11f1-8900-bb33f72c56d6": 1795685441.2285962,
 "France 24|be729d20-ea83-11f1-b27a-473892326d6c": 1795806042.2802584,
 "France 24|be9d5e88-e804-11f1-8974-5fa5c9813ba7": 1795527036.0445113,
+"France 24|bed853e4-ebce-11f1-a6e5-3f0eca54d231": 1795941932.2721114,
 "France 24|bef0abcc-ea4a-11f1-ace8-b91204557a75": 1795791642.052758,
 "France 24|bf348fec-e962-11f1-a4e0-49789d503e6d": 1795676454.984761,
 "France 24|bf681938-e8c3-11f1-9967-13e1ee2d5b1a": 1795624235.2718632,
@@ -3208,6 +3206,7 @@
 "Le Monde Politique|https://www.lemonde.fr/afrique/article/2026/11/26/l-algerie-accuse-les-autorites-francaises-d-avoir-maltraite-un-agent-consulaire-detenu-en-france-depuis-2025-critiquant-une-demonstration-hollywoodienne_6815597_3212.html": 1795723240.9735668,
 "Le Monde Politique|https://www.lemonde.fr/culture/article/2026/11/26/apres-jeanne-d-arc-le-rn-mise-sur-l-image-fantasmee-de-la-renaissance_6815533_3246.html": 1795698928.7295563,
 "Le Monde Politique|https://www.lemonde.fr/culture/article/2026/11/26/pour-sauvegarder-le-patrimoine-le-rn-mise-sur-le-prive_6815530_3246.html": 1795697126.5455413,
+"Le Monde Politique|https://www.lemonde.fr/economie-francaise/article/2026/11/29/budget-de-la-securite-sociale-pres-de-300-patrons-appellent-emmanuel-macron-a-preserver-l-interessement-des-salaries_6816324_1656968.html": 1795941932.2721114,
 "Le Monde Politique|https://www.lemonde.fr/economie/article/2026/11/23/pour-emmanuel-macron-un-choose-france-100-tricolore-sur-fond-de-morosite-des-entreprises-francaises_6814341_3234.html": 1795417243.4311755,
 "Le Monde Politique|https://www.lemonde.fr/economie/article/2026/11/24/la-commission-europeenne-se-montre-indulgente-sur-la-situation-budgetaire-francaise_6814840_3234.html": 1795546839.7323308,
 "Le Monde Politique|https://www.lemonde.fr/economie/article/2026/11/25/malgre-des-financements-tenus-le-programme-savoir-rouler-a-velo-veut-mettre-les-enfants-en-selle_6815084_3234.html": 1795604449.3831983,
@@ -4614,7 +4613,6 @@
 "Reuters|CBMiygFBVV95cUxNU01mTE9WSTJiZ1BHeUF0d0dad3VRUlBrb3djS01tLWk2U0R3VjhMUm9kM1AzSnN0bjR4NmwxaXY2cXJjUnA4X0dCV2c0eUs4bWw4aFI4VDEyQ0RhOHdHY3VQSGhJRkczR3hjRUV6R3FCRm9xMUx6aTdiQmRSM0Z1WXRfVTNWOTBrLWhEX2s3S04yMU5WaHdyNFozbkV0c0hVZUZVWVlRQnZDaE5GS016Q3BmbjRXd2hzRXFpUkVzdjh6N0gtZ3N2alNR": 1795790735.2548459,
 "Reuters|CBMiygFBVV95cUxNcXNHRzZxSXRIbENTdUYwdUh0eTZHWTJBb1diaGRXYm8tTTBRWTFRTk9Lc3FsbW1kb1g5QTg0eXZEbHdHNFVyWUl2ZzhxNDloajNfeDUyV0dKVVQ2QjA3UUU2S3NoaXZ1OUVhMGMtamxNMFpTTFhxT2NUTUNJTDl6TlVJSFNTWENydE1sUWNiM1o3SzIySUVTV1JUbzE2TVI5YktHb1AzZlZIUnJsR2lYLVp2RzhpTDdHbzZUVmZmRTAzYjFZejZWbkRR": 1795466727.3169699,
 "Reuters|CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253": 1795915845.995526,
-"Reuters|CBMiygFBVV95cUxOd20zVmVWWWtOalczYzVfN2dsU0o0T3ZCN2xULVRDNEUzdTFfb01vc1lhT0VMLWZzQUhCTkU1R1ZOQ2U4TW51U2JrazYxSmxjdkx4MkpYbHktNF9qZ0tOSEYxY3FST2hWTEE4bGlmUHlJNzNsNjRQeFBnemFNRkpja1ZseEhHSHZXOFh4bFUtLVZjWGdKRjA5dk9DR2tRRHBiZkFHU0o4RWJoNmsxTVNzVzkwVG9PY2hEREV1UmpoNU02ZHB1UXlwYk9R": 1795336844.4007232,
 "Reuters|CBMiygFBVV95cUxPOWczelB1MldEZ2RSX1luOHBST0ZrMGtNMl81TTgwVE5fQTZtNnJxeElKMmlzSmdnLVpVTDRfVjluMVZSa09QaTluWGk5X2VTcEw2aFlPcmx1VmlsVHd5eUFMaWM4Nm5EX29OYlhlMzZyZW9fMmcxLUxkZ2kycGFiLWtQbU1jSVBsbWRwM3p0RDFEUU8yXzVOOGM5T3pRTWx0ZDZkTmptem0teU1WVjZCdk5lcDFpZ2F2UU1mbTVHOHJqRWVnRUFYdmR3": 1795724128.4249136,
 "Reuters|CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR": 1795864527.0371144,
 "Reuters|CBMiygFBVV95cUxQYkJYVXltRUJwUW4yVkJNTk9GVmtRX29zQXpMa2xnaGFEOENSQlV4MmRneXh5Y2s5bkM0a2ZMdDdQSGtoZzU4VVZ4SUw4SkM2dFYxdld1cjBkTVRfVmtFcnhyc2pRQVN5MXAzc0JSV0ZRNWZlRWZLeUZMRFQ4S2dlRXlEVTFfUTgzNTVIUGFobGlBNmxZNlpRcEMweEpPaEZmWDNCYmRyOFBmNEFOQlpzemFMdndXcFBiUFpJRFFYQ042Mi1tN0ZOWFZB": 1795761930.1456969,
