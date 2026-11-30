@@ -1959,6 +1959,20 @@
 "src": "Reuters",
 "title": "Indonesia's Prabowo alleges former police chief tried to remove him from office and 'kill him'",
 "ts": 1796010240.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
+"ts": 1796011212.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/idees/article/2026/11/30/christiane-taubira-les-medias-qui-laissent-eructer-des-vomissures-racistes-sont-l-avant-garde-de-l-extreme-droite-le-chaudron-du-fascisme-a-la-francaise_6816584_3232.html",
+"src": "Le Monde Politique",
+"title": "Christiane Taubira : « Les médias qui laissent éructer des vomissures racistes sont l’avant-garde de l’extrême droite, le chaudron du fascisme à la française »",
+"ts": 1796011215.0
 }
 ],
 "seen": {
@@ -3354,6 +3368,7 @@
 "France 24|1639e256-ea21-11f1-a3e3-bf02892906c5": 1795757434.476728,
 "France 24|16c3418c-e750-11f1-ac5a-63bb88652a2d": 1795806042.2802584,
 "France 24|16e6d994-ebf1-11f1-8bd3-79b4d0e9d118": 1795956328.499247,
+"France 24|173237d4-ec57-11f1-8bb6-1d726c7ac1c1": 1796012127.7756276,
 "France 24|1740c4f4-ebf1-11f1-afbd-a99d0b52e787": 1795956328.499247,
 "France 24|17b1c970-e808-11f1-8094-8b8f4c9c5ed7": 1795529726.3940816,
 "France 24|17dc0c5e-ea4b-11f1-9784-2dbcd59fa4ad": 1795775441.2090704,
@@ -3444,7 +3459,6 @@
 "France 24|47a46830-eb10-11f1-9c25-cbac046b0dee": 1795860934.2816982,
 "France 24|47a4fb04-e801-11f1-ab2a-1f9aeb6639e1": 1795523441.478751,
 "France 24|47ab1b24-eb3a-11f1-937e-0d71e757fc16": 1795882526.0765443,
-"France 24|47ecf39e-e6f0-11f1-bbc9-ddff91b5a481": 1795407327.0083597,
 "France 24|481068f2-e9a1-11f1-bb78-7ba9f8dc1ef2": 1795706127.6812968,
 "France 24|48d9c8d4-e8a0-11f1-8de0-3bf413eb5892": 1795591836.941975,
 "France 24|48feab9c-e768-11f1-9dcf-437d985ccfb6": 1795466727.3169699,
@@ -3611,6 +3625,7 @@
 "France 24|b0c89bcc-e743-11f1-bf2c-777e096404f1": 1795442446.593954,
 "France 24|b1b74876-e9b9-11f1-906c-f1e8ef56170b": 1795714235.7133036,
 "France 24|b222fed6-ec25-11f1-94d5-e3632663917a": 1795978843.3219554,
+"France 24|b29d672a-ec66-11f1-910a-6d111456c983": 1796012127.7756276,
 "France 24|b3a23b24-e72e-11f1-9d52-43d71e86eadc": 1795435249.3072028,
 "France 24|b4329968-e8ae-11f1-bcb7-1fc6829f32dc": 1795600843.6028068,
 "France 24|b44a1210-e8df-11f1-9d61-db9ab72dae73": 1795620636.3206859,
@@ -3783,6 +3798,7 @@
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/pourquoi-la-mobilisation-lyceenne-est-une-reponse-a-la-rhetorique-du-declin-de-l-occident_6816065_3232.html": 1795842928.2142801,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/regle-d-or-budgetaire-ce-qui-discipline-la-depense-ce-ne-sont-pas-les-regles-mais-la-croissance-economique_6816079_3232.html": 1795848332.2201016,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html": 1795950939.036451,
+"Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/30/christiane-taubira-les-medias-qui-laissent-eructer-des-vomissures-racistes-sont-l-avant-garde-de-l-extreme-droite-le-chaudron-du-fascisme-a-la-francaise_6816584_3232.html": 1796012127.7756276,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/24/slovaquie-le-gouvernement-supprime-le-vote-par-correspondance-l-opposition-affirme-que-la-coalition-a-peur-de-perdre-les-prochaines-elections_6814773_3210.html": 1795528844.2123516,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/25/budget-de-l-ue-la-france-ne-veut-pas-un-euro-de-moins-pour-la-pac-previent-emmanuel-macron_6815145_3210.html": 1795626043.0235748,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/25/l-independantiste-catalan-carles-puigdemont-rentrera-en-espagne-le-12-decembre_6815086_3210.html": 1795606238.3842661,
@@ -3798,6 +3814,7 @@
 "Le Monde Politique|https://www.lemonde.fr/m-le-mag/article/2026/11/29/je-n-aurais-pas-fait-ce-livre-si-je-n-avais-pas-eu-une-forme-de-sympathie-pour-emmanuel-macron-arthur-chevallier-chroniqueur-bienveillant-du-president_6816232_4500055.html": 1795928440.1752203,
 "Le Monde Politique|https://www.lemonde.fr/pixels/article/2026/11/24/guadeloupe-le-parquet-de-paris-ouvre-une-enquete-a-la-suite-de-la-cyberattaque-contre-le-chu_6814735_4408996.html": 1795514442.474455,
 "Le Monde Politique|https://www.lemonde.fr/planete/article/2026/11/26/renovation-energetique-le-gouvernement-inflexible-face-aux-maires-inquiets-des-coupes-budgetaires_6815563_3244.html": 1795710641.5710216,
+"Le Monde Politique|https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html": 1796012127.7756276,
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/11/27/de-nouveaux-messages-antisemites-de-jordan-bardella-reveles-par-le-monde_6815759_5463015.html": 1795752254.558593,
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/11/28/presidentielle-2027-l-extreme-droite-francaise-a-t-elle-vraiment-change_6816057_5463015.html": 1795839006.0034773,
 "Le Monde Politique|https://www.lemonde.fr/politique/appel-temoignages/2026/11/23/appel-a-temoignages-comment-la-politique-s-insinue-t-elle-dans-vos-conversations-quotidiennes_6814421_823448.html": 1795452338.7221622,
