@@ -8,32 +8,11 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWJwZlhVem5OWFFrRGZoZC1La2QwNExGbmt0aTFrLXEyUGl6aXY0MXpRWnUyVUhDNGlCbHUwUEljcnpteWUta3JWWXhKbmhGZHRQd2pfOHNVSmVKaDhSSHFfX1VlYWZGcm5mZ3pJTnRaT3NqWjJ5cXhDb1EtZFZnYWUzVnhzZkhud0p3XzVXX2UwckcxaGc?oc=5",
-"src": "CNN",
-"title": "Hundreds answer call to honor Georgia veteran",
-"ts": 1795895640.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkp0dUpPRlg5WXp6ZXgwa2pjaC1MU3huUENNVUxzR3Z3Z3BRTW9mOVY4ZFJEa1h6TVBMQTVid0VEYkhFOHhhYWE3UldwM3FQT29KaTdMMTFrYzJ5RHJQSUd6Ti1FaWItVWRkVDhWanFZWDNMVjU2UHBsZnZpN3pxbF91cU9pVmJTdG9RaWFBc0NXeThRLWYzRnVNY1FiYW0wenhnZURta3pnR1VhRUQ0U2swbkMwZHJuMWkyZk1fLWU?oc=5",
-"src": "CNN",
-"title": "Plane scraps landing during earthquake at LAX",
-"ts": 1795895640.0
-},
-{
 "lang": "fr",
 "link": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas",
 "src": "France 24",
 "title": "La France et sept autres pays appellent à des élections en Palestine début 2027",
 "ts": 1795897185.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zTjJKcE5DcElPSGhZM2pEMk4zNTI0N09Ca2lyX0g1blV3aEFUY0V4WllTa21OeWJDMWxXd2wyM3pySW1MV2hYVzhwdXd0VThnOXBmTVFRM3BEV2RReUhBTGRzSnhsajA?oc=5",
-"src": "Reuters",
-"title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
-"ts": 1795895688.0
 },
 {
 "lang": "fr",
@@ -44,24 +23,10 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tU0tvZEZ4RFBWYnZWTE1SaDA2QV8wMWFmYzQ2QkhwQ213QngycjVOZjY2SF9DV1RvVzdST0RCTWUydWJiRkRVNG9MbG94cm5zVjFrSmRoYlUxWTNoSDMzcTQ4YWVWdw?oc=5",
-"src": "Reuters",
-"title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
-"ts": 1795895688.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzRPalI0SGx5eVBpSlVNbWh3bkR6RjMzSnRZYW1HOGZnNV9LVHFXRU5MYWREVWQ2SmotVU5LUU83UEZWblZVU3JpN2VFU2ZpcjJ1QXF1SkY0MnA3SlhWbDJLYXlpMmpYeE1NRVpMZ1FfQTItQjBoMkZ1djU2ZW4zRHR6RXJaQmpsWmZvVlhobjdNbktwWVFJbGdlVFpIVEE5cjlKSA?oc=5",
 "src": "CNN",
 "title": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
 "ts": 1795897787.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckowbjJxVFk5SUUtcTcxVUR1ZkNmZ0N1Vi1odUpHYVg5QjRMM3Vpb3VNc2FVc1M2SzBEWGp5aTBRakVHc0lxenpaU2NRbk12cDVEQ2NsRDRxT2hvTGIyR0NnUVdTR0RNWTdSUjJRMUphUzZCYy1DUklWakFxVEhkdWxFOUJLSE5nSUl5ZmM1VnR5Wi1lNnM0?oc=5",
-"src": "Reuters",
-"title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
-"ts": 1795895688.0
 },
 {
 "lang": "en",
@@ -1994,6 +1959,20 @@
 "src": "Reuters",
 "title": "UK's Vistry to raise $655 million, warns annual loss will exceed prior forecast",
 "ts": 1796023800.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9VR19GWHRLa3IwWVNwdDJ1aDRHeXJWaDlRT0IwMGVTMWxLQ2tpQWhUcGo5TTdPZ1BEdndaaEE0U2VfMGFiTi10bTlNeFF2X1dveHdyYWtfelhFR0hsT2J4cFlReHY2cFJadUgtVlphYjFZbUJUN3U1VFZRTG0xS2lvWGtldlljaWpCdmpnUUxnYXByeURYczEzVXE?oc=5",
+"src": "Reuters",
+"title": "Spain's swing to the right puts Vox centre stage on policy",
+"ts": 1796024580.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
+"ts": 1796024865.0
 }
 ],
 "seen": {
@@ -3914,6 +3893,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html": 1795929325.5619476,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html": 1795986041.439598,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/30/hebergement-d-urgence-a-paris-la-politique-a-marche-forcee-d-emmanuel-gregoire_6816596_823448.html": 1796015729.7333326,
+"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html": 1796025654.1693668,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/30/visite-de-jordan-bardella-aux-antilles-un-vote-rn-qui-progresse-malgre-la-faiblesse-des-structures-locales-du-parti_6816587_823448.html": 1796013928.2156613,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-au-quotidien-on-constate-de-plus-en-plus-une-solitude-des-communes_6815062_823448.html": 1795624235.2718632,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/11/25/en-direct-congres-des-maires-2026-david-lisnard-va-t-il-etre-reelu-a-la-tete-des-maires-de-france-suivez-la-journee-et-posez-nous-vos-questions_6815062_823448.html": 1795606238.3842661,
@@ -4455,6 +4435,7 @@
 "Reuters|CBMinAFBVV95cUxNSkVra2VHQ1VrTFk2ZFRaLTZaLWhackFqUm9ZRkJsTVVpNUd2UjJ1ejY2XzctUmcxUFlKeDBrR3h1bE52cEpWUmhXaFloaUFLQUtCNTdzZnBUUkFtYWRNVGREZWtDWHdMdlJmaDJka0NNOEtCUkgxbnJwTDVpSk5aRTVHTko4elpoZHlFNFlMSldqcDJqUExrQ25VRVc": 1795590928.2802346,
 "Reuters|CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8": 1795978843.3219554,
 "Reuters|CBMinAFBVV95cUxONzFNU0U5bFVBRS1yY3VLYUtfZ2ZWYWN4TnJTbi1Hd3hUaXJnaEkxY1lIcGJiVjU2ZVVqSk4yckRoOFJLTFhPVHBSdXJjWmFRb3BtaHNyNWx4QkY5VEM2cVR0LWt5NkE1X3pmZl9YUVdHS0ZGWTllOHJuQ0s4RXBJY0VxeUFJdHNDWU1Da3NlZEh2Tkc5LWJ2U0dxQ3M": 1795434326.7611268,
+"Reuters|CBMinAFBVV95cUxOWF9VR19GWHRLa3IwWVNwdDJ1aDRHeXJWaDlRT0IwMGVTMWxLQ2tpQWhUcGo5TTdPZ1BEdndaaEE0U2VfMGFiTi10bTlNeFF2X1dveHdyYWtfelhFR0hsT2J4cFlReHY2cFJadUgtVlphYjFZbUJUN3U1VFZRTG0xS2lvWGtldlljaWpCdmpnUUxnYXByeURYczEzVXE": 1796025654.1693668,
 "Reuters|CBMinAFBVV95cUxPMllTYTRRSkU3SjVsVWFMdVZFWjB1OHVQTHo4eGFRSndDY2RiNDNZS2ZLN3JZLW1Oem5lX1FRR3dsdGp1MkwzLU1jdHZTcFlyaHFWTlhKUWVBZGhzOG1TLVV1RllnLWpOdTRFRjU4YTMxMjMtMHU4ZG95RXlrcUI1U0gzeF9Ha1BFbHVNel9EWkpIcTZuRjJDV0o4Ung": 1795602635.0551832,
 "Reuters|CBMinAFBVV95cUxPTjFOUlZDREhTNDdkb2NvWDZkNlZxQkI0cWp4R183ZHdENU44Y2thT0JNQmhXOUtvMnFpblREZjFwYjktaURaSzhrcDFCSDRnZ2I2N3BMM2RfaUtIQlNqeHlkbEk5Qi1weVZ2ZXB5UXBkZHdkZEh4LVlla0lwN0F3aENtN3Z6ZjNOWF9CNk9oMmJxT0hDRXZHTkxjYlE": 1795698928.7295563,
 "Reuters|CBMinAFBVV95cUxQMGRQakNnZXNxVkUyM00xTHlkV2Nac2RsaWEyRFV3d2pGWVpxN3BKTUhKb1NkZzlRSy1vSlRWM0lRUmtCXzM5YnBjelBISzhORTRRT2ozc0wwNHQ4QVpMSTdnelBMMWFvR2MtUnBiMGtUZHlnSFpHb2F4NnpPY3hrN01YYWJjUVpzclB1eU56MHlOdmN4T09LUDNwWGQ": 1795458636.709339,
@@ -4601,7 +4582,6 @@
 "Reuters|CBMiqAFBVV95cUxQRmdGMDdiZVhMaEZiM2hLVlNhdXQzZkM1b2F5NXFYaWZzbC1mX25kLU56ZThrNjFmZ2JVMW9fbjJhbUMwMXdzN3JLYXAyNE02a0FqclFyblhxZmxfbWRLVlQ5OFdoQkdmNEF1ZTlZUzRVVkkxQm14eDY0R1ZtUXJpRWhaNDE5c1hOM3pUYUhiRmJ1NnlTaGVrQk9uNGwwU2w5UmliTkRpZGQ": 1795624235.2718632,
 "Reuters|CBMiqAFBVV95cUxQSFgzSVB4VzlUMGw5WEx0UjZrWkFZc2tnRVdlaFF4UWNUQW5IRWwtSjB6aXBENzl1dHhFOGpySE1Kb0xac3g3YU1RMDVPVGRHc2FPcUFaSmJNYWRBbm1qMlo0V3BpQS0teFNJMnAtYy1RQjlZemlfV0FVZW9tZ05MQlY4cGdYd3g5Wmp2cXhsdjhOT2ZrMEYzaWNmSld6WEpvS29VWW4zVm0": 1795805127.2035291,
 "Reuters|CBMiqAFBVV95cUxQZldRdngyRk9qdWlNdVBkYlFrTnBtV3M3WU45al9qVVp6OE9VRktQTWVKRWY0aWlfNjBhTVFNVlhaYkp4aEJVeVItSlpIUjAwd2I5RGh5MV9wZHVnNkc5c3F1MzA0elVvZ2x2bVFrMUM3NHgwVjJYaHpPRS0xa25Tb0VIUVBySTd5blMxNXhQYlVWMkh5bG0tbHRNN3hvck8zQnI3SG4tdGg": 1795528844.2123516,
-"Reuters|CBMiqgFBVV95cUxNNEVIVnBMbFk4UVlXOGlieWlkeWhldU5HWnFSdWNVU3BIU2YycVJnV3NWZGxGNXFMTjlKU3VuUTBnWGxZUjBtV3JCVlZjNU11MXZOT0s4V3QyRTNPNDlBRzAzX095cHphSWNSYnBTZmprLTVmdUVKd0RHc1FCbHdITU9Mb3BZMWlZM3pLQkF5MElMakFJME1WVWZOY0xJVWJnbTQ4dnpsQlNEZw": 1795420840.4284277,
 "Reuters|CBMiqgFBVV95cUxNQ0ZwNl9DOTkxOS01RmZQbGVYaURGYkJpeXFoOUo1bzU0T2RfWWhlZ1VDSW01akpvcnY4R0VRbHE1eXF6ZF93RE1WWHUtSW9WeldrVnJkMW1PNXhpekFNQnUzLUNXNG5mRnNxRmlHMmNoRWo5MnU2bDZNeDhXaWRHWXV3T2Y3c21CZUY0anZxQk05VWJGLW5oZmtmaHlTN0VXQm9SdWtWVTI1Zw": 1796022041.9873512,
 "Reuters|CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ": 1795806042.2802584,
 "Reuters|CBMiqgFBVV95cUxNWkIyNDFsT2dsN05tM0U4NFZjRU9IZG1Bemx1b2hqOXFneHV3bDBnY0gzc3drRkxjY0JqWVdPTW8xR29QUy1wczZRM0FaemMzMEk3X2I5Wlp5elVhS0dTb2tIMFJ3VlZ3a0dNelRZYWFpeVA0THA3UDkwMGVtd1BZMENTbEZ6alRuR3pnNnI0TGdMWjZ3VVBmb2lDZHd4ckJwVzJRTk1veERGQQ": 1795551326.2023027,
