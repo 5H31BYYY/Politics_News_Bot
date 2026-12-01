@@ -9,38 +9,10 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHAyMW8zNWhTNUh0c0wzYnhSakZUT1l3MC1NeHB6UXd1WldWaHloN0lLeWJ5WkFQLURiSUpHTk9aUVo2Mmt5dUNhTHYtZ2U5cmhrS3hBY25scnRvM1VKR2sxcnFtOXV3cnMxd2RWSWNyR3ZVbFV6UHR3bVZCYkViTElRU2xnNFE2TlhxeW1uR2NEYWFZQ0x0ck81ZUtPdGExUmJNSzFGVQ?oc=5",
-"src": "Reuters",
-"title": "South African rand steady ahead of month-end economic data",
-"ts": 1796020320.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261130-victoire-de-la-droite-et-de-l-extr%C3%AAme-droite-en-espagne-alternance-ou-recul",
-"src": "France 24",
-"title": "Victoire de la droite et de l'extrême-droite en Espagne: \"Alternance ou recul?\"",
-"ts": 1796020372.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWFBIdFYyNnI1ZGZRZmR2SlMwSWFEQ095RHZiUEgxN0dmODA2a1VvZVZrSlpfR0h3TTZHWFk2c04tWkc4NXlJaG83SWtiUXFGR2NDMExLTG8tUG5yNVdGLTlyQ01mZHRWbWFQM1RESzI2S3l4YzdXaFFUeDBGVUxmWEpZeGhvSjBMRXc?oc=5",
-"src": "CNN",
-"title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami advisory",
-"ts": 1796020995.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl9Dak1FbDhjWG0wczZhTFU3SElLdkduX2c3MEtQazV0MmRCZHVvN2NMQlJVV19YUGw4QkFySWNVT1dVUXFDQkItdmY5a1RzZ1FfZnk0S1BZYVItbXZOektsYlhDbjduQmpTVXNMaEpXZG1ZSHBNbmQxM0Y5SFNlbE1JR2lMWmNhNmczNEJ2VWtkNE5ReUNNTGdIX0RSMmx0MzJtenNR?oc=5",
 "src": "CNN",
 "title": "The International Space Stations is winding down. China’s version just made its international debut",
 "ts": 1796021693.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT2htREZoR09aSUV2RkN0ZXhuekM5Q1RpbmEwTHdWZ2tyTUx0TUtUUWR1dHhSeXlGSndQZ2hNLVNZc2VOQXBBX0JVTnVhWVBIVlZQVUgzdTdkSnN3d3hUWUJuTmlQMjQ1NkZ3QV9IU1BsN1A1dEZKeHBDOGd2ejdyUkVEeHBvY1dtMEZjVnJYQQ?oc=5",
-"src": "CNN",
-"title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami advisory",
-"ts": 1796020995.0
 },
 {
 "lang": "en",
@@ -370,13 +342,6 @@
 "src": "Reuters",
 "title": "Jordanians mourn sailor killed in Strait of Hormuz attack",
 "ts": 1796030273.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVZuZVJxSVd4SkhOdEpXTFR6OV9kVDJYOGpmdkxvY2NXVWZrUV9GYy1POTh5RXlxRkRsMGtCaGxLRkEzaXBiV3ZqdEpxOElLMEhzZDBDRElxa3pONF9jV0RYU214QW5CZEo4TnNkNTVpVWZsUkpvQXRFOHpzRUZZdGhDWHdyN0o2SkxkNU9FR0tnWkxvbXNCcm1iQUFaazEtSjhaUlItY1ViOG5mbGJDVDV2RXhJeGFJ?oc=5",
-"src": "Reuters",
-"title": "Nigeria's Dangote oil refinery raises $2.05 billion in one of Africa's biggest IPOs",
-"ts": 1796021100.0
 },
 {
 "lang": "en",
@@ -4276,6 +4241,27 @@
 "src": "Reuters",
 "title": "Portugal's Rangel urges US not to treat Putin 'like all the others'",
 "ts": 1796149277.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfUy1XTWFBd3NTNXRrUUNZcTQ5UktMajEzRk5jNUJfdGVDX3ZjZFBfR2Q0MW9RUFhDOUdwU19QcjU2WmR4d3lLTTNjallNd2MxTjBYa3JKbEZCdU9fcDNvYnZ1TTZxNFNCN182N29EbFQ1dw?oc=5",
+"src": "CNN",
+"title": "JFK’s new Terminal 6 unveiled: ‘We can have nice things’",
+"ts": 1796146800.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeTRMVTFSNVl5NU9XVmFUV2FqUkdHMlVnaURLaFZjVGd4eW45TnBrVGlGUy11c1FFaGF6ODdCUnJBRno0QzBZQUFMemo0ZkZvRlozZzBMYUkxQmR4MUU5d0NtS2tQSWdYdWIyWDYtY2lydlV0VXNzOU9Obi0yRmRqVG5lemhCZ0U0RTEyN1VMNlpBR2VHY0xPRS1tdUdoeXdJNnlvQmxicG8zdW5CZjRDbm5nRHp1MFY0WkxyM2ttN3RqTEJhRE0zUmY5T3dZREpSaUtVMldR?oc=5",
+"src": "CNN",
+"title": "Democratic congresswoman wants to hear from Rubio. Lutnick and Bessent on Nvidia scandal",
+"ts": 1796149198.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40akEwdmZ3c2pTMVhtZlprd1NjNnhNQXNuWmxLc2tZODlLTWNZV1o3VmIyY3FLNGlIOHBrTkFsQldhYnNJU2wtek5ZYXBvdERhWGZNTWxwbVd4SllzRXZadkZ1TEpTdVJLYnczYTF6VQ?oc=5",
+"src": "CNN",
+"title": "Trump was gifted a Persian rug with his face on it",
+"ts": 1796149773.0
 }
 ],
 "seen": {
@@ -4427,6 +4413,7 @@
 "CNN|CBMi0wFBVV95cUxOclYydXdRSC1RdkR0R0F3cDlHZ1gxblREZkZTUFc0RjdLS3p4c3g1Vmsxa3pYWUFrR2NpRHpmckhqSENVb2dwSlJ6amRINGNQQ2dvU18tT2NFSVJtQTdYdURCQWE2aVdsQlVTZ21sZGF2b0pZQjVaQzRNT3h6MEZUa0JfUm93ZjJBQ2RkY21DeVJwT1FHOXkwR2hESGxXZ0tsR0Z4anF5WmVUaGx6RkR0RXIxcVhROFl5d1hjRXVDN2cwR29zczZIbE1udjhHMS1XT1dj": 1796148927.7905052,
 "CNN|CBMi0wFBVV95cUxQRnZxVmRHWVUzZ09ESm9mMUljSDBqTkNmdkh6ZEJWVjA4NkloX3FhYkM4N2xuNTZXRG9sa3ZZTEZPNjZ1Q0N3OUhfS083TWtUdFp4T3RvMmx5NDJ4elpHRXpKNjVxcVZfVXlTakVaeHFVaTRLcWpBMVNoVGNBRGdMMFp4cEJ4bzE2dUlqUzRDdXU4UnpqeTZKaHBIVXBVQkJiZkt5Z3FPbTVYRVN0akoxaTRJOGtpdWJqYmxxdGRBSzJiUG5HWUNKMTBvWmxjYXJ4TVNV": 1795581933.6679065,
 "CNN|CBMi0wFBVV95cUxQbEtReFhwX3RUd0pjdHY2amgzNmZuUzA1ZDZzOWFRb01WNVZLaVk1aWIxcnVfWHNteldBNWtwZE5jSFZfZVJ5VkFEYWhCejVRdFRabWJ0NUx2WHN0UlNXNk93VkZGLUpEclJvRktUMGJIeUNmMVd6VXI5YlFJTi1nNmF3Y3RzeURGMGZkZUxwSEo3M0UwdFpjaWJmcHF0YjlhcWZGdlNGNl9nUkJOQUdJTlZSR0VKTlVBVWxFeWdTSnZESXJNNlFiclBFdnM1Z2ZCSUtZ": 1795806042.2802584,
+"CNN|CBMi1gFBVV95cUxNeTRMVTFSNVl5NU9XVmFUV2FqUkdHMlVnaURLaFZjVGd4eW45TnBrVGlGUy11c1FFaGF6ODdCUnJBRno0QzBZQUFMemo0ZkZvRlozZzBMYUkxQmR4MUU5d0NtS2tQSWdYdWIyWDYtY2lydlV0VXNzOU9Obi0yRmRqVG5lemhCZ0U0RTEyN1VMNlpBR2VHY0xPRS1tdUdoeXdJNnlvQmxicG8zdW5CZjRDbm5nRHp1MFY0WkxyM2ttN3RqTEJhRE0zUmY5T3dZREpSaUtVMldR": 1796150728.8237762,
 "CNN|CBMi1gFBVV95cUxQaHNlR1Z4TjRkSEFhY0pKRF9IcDlNZGp2bEZpYVYtZXZpZHkta0FDOHAzWFk1YkNac1dpdDFHUmVtb2RPeTdOMFhNdDlFVWd3dkhkTm9GYW1mWVVVcW1XaEFuSlpQYjZsdzhoMWx1MEZMTEpzZWhScThUMml4bF9rZ20zNXhUcjdtUHo3SUZ0ZU5jZWI0VDhscW1JZ0J1alpSX0lHbGd2elFMVzVLM0xmTUtMNDJiNWJDeVJyVUNYVFZ6QUpURlpLVG1yZ2EyVXVrYTFtWkdn": 1795636847.775918,
 "CNN|CBMi1wFBVV95cUxQSy1sQktWT1haalcxQXF1NXNqSDFEaWRjbzZWeC0xVTV3VERrVjFQYS1lNGVXa2lqVnJjajNCUGM2WW1jS3FUVzl5dndMVHFKTjI1Q3VnU01kUjZpU1JnZkgwb3JpM1FDc0tDUHdYd2ZKV0dpSk9oTEJRT0lFdkZQaU9TeWtJcVpyREoxbHhOU25KbnhWYTR5Y3VNMmkzNC12U0I2Z2xVVzZXTTdBMXphNzVZdTgtZk5HeFI4NTBfY0RDOW9WRmExR1dWX1lZWEhJUUJKZUg5OA": 1795799733.3093975,
 "CNN|CBMi2AFBVV95cUxOLUpkUHVIeDQxam9ORm5vRHRCYzl2SWpVb1dUMUVaSFJaei1LRU9xQ1Q4SkZfWkl2SkNXTG9xcGhQRVJXYUY2RXpSRmlXNW05bk9kclRlbXFhV180Yzg4SDRUVE5tZlZGUDlLWEJURGNpd19HTGE0S0dKNDYxVFlTc1FTVjVYT2xBN1Vobkt2aXhwYmY0VlprYkFMWms5M0pvTV83ZG1ET2p6UjVfZHNWZUdMX3ZMX1dZSEhzeGVwc0xmWjF4b3NWWGNVQ0xnTWJmY0JGNTAwSGQ": 1795811437.5820506,
@@ -4570,6 +4557,7 @@
 "CNN|CBMib0FVX3lxTE1lVGJmX3BZZW5OTkQwZHptLTNISWJRNk11NzRjOHl3eWoxYklVTjhQQzE0d3FqZzFDRXhBUDNNVS0zVXFUN3MwajJHME4tU0Q2aGVtMXY0dWdPc2dsaUV6VXJyNzVlQ2pQUFo5SXM4cw": 1796079647.867826,
 "CNN|CBMib0FVX3lxTE1tRk1RSER5MDI1Q3dURHVIZ0hWTG02SzYxeEdRa3ZTRUEwenhSbkhxX1kwSmRjcDlkazZVNVktTE5WcVRBanR1QVZzb1BUMzU0dkhWVEZyeWFYRkxidDhPWDhuXzdBa29BQlpPemcxbw": 1795735840.2965732,
 "CNN|CBMib0FVX3lxTE1uajNkdVMxekxIVzU0VnU1d2V6Yjhqc015eW9fV1h4QWs3Wmd0WFpyOGJzTVN3aF9FaXNWTnJLc2h2VHhfV1hsRnE2dkdNWi1YQUtIUEZKcjUySk5vV2FhQ09sM2NVSXJYVWZHTV9Vdw": 1796110235.2748413,
+"CNN|CBMib0FVX3lxTE40akEwdmZ3c2pTMVhtZlprd1NjNnhNQXNuWmxLc2tZODlLTWNZV1o3VmIyY3FLNGlIOHBrTkFsQldhYnNJU2wtek5ZYXBvdERhWGZNTWxwbVd4SllzRXZadkZ1TEpTdVJLYnczYTF6VQ": 1796150728.8237762,
 "CNN|CBMib0FVX3lxTE5BLWh2eWxXOU8zQUtRZ05OTW9LdG5wVmhGU3ZweExucnlXNmNqbFRwemRZSzMzOVJvcW1PMUhidHpRSTZwODhqV0ZhdW02NHFIMUxBX0p4VFl6d1VCZkdLY1hPS0dBSmh0bHVOVUVYSQ": 1795746636.281248,
 "CNN|CBMib0FVX3lxTE5JR2lvUHdXZy1iVWN6R29TVFZNbmQxYnM5aWVfTnJZU2NHR0Fpc1R3STl3LXJPcWVWajZBc3RKSTlXUFlQeFE5djlXNWlOYXQ2OWx1Smc1LThSYktmY3lydGZBM0hrU1JYbU45cnZnOA": 1795564840.151044,
 "CNN|CBMib0FVX3lxTE5lU2otT0Y2RGJZRjhkN2pWY3pKbHpJZFp0d1E0allaYnF0STlYVWxGVzZ0MEZvX0xBRjBJRHFxb3pfc1hQUnRoX0RnWFJGRzhseWpLQ2tsWE5vMzF3SGZkN2NzbWJPZHVyaWpZVU8wOA": 1795735840.2965732,
@@ -4664,6 +4652,7 @@
 "CNN|CBMickFVX3lxTFAyeFBZQjhvSE1sNXlpNFNmWk1obExSQWt1eEtHSllUOTBtdkZFODdoQTlXenUwcllPaTNFNVZ2VGM5RVIzUnhvTmcwSURJRGFkVGl4cDRNYzEtNVZNQzdVUjhpVlBjUDBzY2JPNjBNVXZnQQ": 1796093129.0794578,
 "CNN|CBMickFVX3lxTFBScHIzYXNRb205ejBEdk5CcmpOM1lkTkdvMmhKbGhDQTJJX0Y0TVNNUDZPaFdwakV6ZWdPb0h2SWZDTXpiWWVac3ZaZ2Q2Nk9hSjF0bEVaVFFVdngyTVlRSzFLSWxVcjlGcmVmWWFHelBCZw": 1795658443.667165,
 "CNN|CBMickFVX3lxTFBUNnhnZlVzVVB0TUdBSndjbXI4MXo1c2tYWkpsY1RoWnJLYnZYNVVyV2FQQ19XT1FMTW9mVE82Nm9nYlpSVGpnLVlMU3VCZlpFS3RZZnBPYmVVY0xaN2Qya3d1U2lLNWRqc2lVOV92OW0yZw": 1795970727.502502,
+"CNN|CBMickFVX3lxTFBfUy1XTWFBd3NTNXRrUUNZcTQ5UktMajEzRk5jNUJfdGVDX3ZjZFBfR2Q0MW9RUFhDOUdwU19QcjU2WmR4d3lLTTNjallNd2MxTjBYa3JKbEZCdU9fcDNvYnZ1TTZxNFNCN182N29EbFQ1dw": 1796150728.8237762,
 "CNN|CBMickFVX3lxTFBfdE02Z0NlMGNqS3VHVVF1N0JrUHhmRy0yay1wNDhhamdXdF95UkVndjh0akw4cF9uUU15TmVNd3NVdGU3UlpXNnFfUm83dkhPbWM4eEpEcTJOS3p1U2swandyMGtDMWRWc0FXWHZVQjc1dw": 1795834842.7844398,
 "CNN|CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw": 1795885242.4610302,
 "CNN|CBMickFVX3lxTFBvTmt0YWVMTUVtZTRyZlVfazFydEVWTTdvUnVJOTBrc3FHMnVsSVlTbl9EVHY0SmxZd2VudXUzWEFSNk12c2JBTzZSOTZxS0hxUUoyV3lzYldJWFVfNmg5UTM0Ym9jb1VyLTBfckJWOV9ydw": 1795883435.7722409,
@@ -6162,7 +6151,6 @@
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/11/27/de-nouveaux-messages-antisemites-de-jordan-bardella-reveles-par-le-monde_6815759_5463015.html": 1795752254.558593,
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/11/28/presidentielle-2027-l-extreme-droite-francaise-a-t-elle-vraiment-change_6816057_5463015.html": 1795839006.0034773,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/24/budget-un-premier-texte-adopte-par-le-parlement-sebastien-lecornu-reve-desormais-d-un-compromis-pour-2027_6814842_823448.html": 1795547726.5018482,
-"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-devant-des-maires-marine-le-pen-promet-plus-de-liberte-pour-les-communes-et-veut-s-attaquer-au-millefeuille-territorial_6814839_823448.html": 1795545929.4416344,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-gabriel-attal-presse-edouard-philippe-de-proposer-une-autre-modalite-de-departage-face-a-son-refus-de-la-primaire_6814848_823448.html": 1795551326.2023027,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/24/presidentielle-2027-les-maires-s-inquietent-du-ras-le-bol-general-des-electeurs_6814869_823448.html": 1795560330.5688176,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/25/a-paris-le-dernier-grand-campement-de-migrants-sous-la-ligne-2-du-metro-aerien-a-ete-evacue_6815116_823448.html": 1795618844.3134232,
