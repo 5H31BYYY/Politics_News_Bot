@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5",
-"src": "Reuters",
-"title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus",
-"ts": 1796009400.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0RHUE93RnE1cGdkbFJKNkY2TGlHVkxZQm56Um55Sm1EQzl1TFJfbnk0SGNiWkZTZjNkVm52cHF0T0NzUVF1bVV2dXR3NFdnQ1I1dGxSRGt4blpHTW5VaXo4ekZwc0dKUG5vRU1hSVZ5U2lVTl9kR01kZEFZbFRZTXhadDBWYlh0NnM5S3NLbXFUMGktOXJQRTh2TVJSbTN2d0NaTkVmeEZPd3dHYmF2UWZlbk80Wm8yUndqejlET2s2RnFvZzR2Q1lEY05STzQ?oc=5",
 "src": "Reuters",
 "title": "Indonesia's Prabowo alleges former police chief tried to remove him from office and 'kill him'",
@@ -4150,6 +4143,20 @@
 "src": "CNN",
 "title": "Rihanna describes just how close a bullet came to her head",
 "ts": 1796137689.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wOXFPbzRaeTBJN2tTVUM2T3Z0ZThmM2pNam5obllJeTZBUkVNTDNqclVjWnd0emtJRmNFNmpvRUExUlp4OUE2RklUb0tZVXR5akhTOUJHMU5MZjBMb2xGUzRXZUtpczNZYVNsZE9MQ010Zw?oc=5",
+"src": "CNN",
+"title": "This island paradise lives up to the hype",
+"ts": 1796126415.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html",
+"src": "Le Monde Politique",
+"title": "Robert Ménard, le maire de Béziers, condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de célébrer le mariage d’un homme sous OQTF",
+"ts": 1796138122.0
 }
 ],
 "seen": {
@@ -4177,6 +4184,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo#2": 1795853726.9707193,
 "BBC|https://www.bbc.co.uk/news/articles/c6ly052pdx4no#2": 1796091327.7763503,
 "BBC|https://www.bbc.co.uk/news/articles/c6pw47jyyz5no#3": 1795608938.9332528,
+"BBC|https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo#2": 1796139047.9864295,
 "BBC|https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo#2": 1796066130.9395704,
 "BBC|https://www.bbc.co.uk/news/articles/c8n501602qwzo#0": 1796063442.3166556,
 "BBC|https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o#0": 1795806042.2802584,
@@ -4528,6 +4536,7 @@
 "CNN|CBMicEFVX3lxTFBUdjBIOGJ6bzIzYUFaWDI3dEg2STB3UThZeUlMY2RidnFTNWxiZzV3ZTRENHpHalRZMW1wUjFsTFZJdUt1T0dOZlNFVVFMYU4yM2lrbE1taWN2bXRHcmQwTEZHcS1MMXBIbm1GYzJxWW0": 1795797929.0462213,
 "CNN|CBMicEFVX3lxTFBjTkM3N3BtN0MtbXpUWUVwTVRGRHJhazZhZzFmVjQxa0J2WktiV1ZMMUNGNVpQZ0tDNGdvckZ1TnFHX3ZTcTNibm5lNjd3YW9kenRhd0tPRkladHpKOEdiOGU3UkVXVXJVYkdMYnZ4UmQ": 1795664725.2848253,
 "CNN|CBMicEFVX3lxTFBkZklHZW1Mc2dDeFg2T01XeVU2cWhlOXQ5c0pqa2RmRmFzaC00dnJOVUtsWWtRU0ZRdnJMUDk3OWFWbGxYaU5VY3RicFJYcHpFR1QzTXoxM09pMU1uVEVHcjIwbW4wU05SNVl4WVFidGk": 1795964442.2226481,
+"CNN|CBMickFVX3lxTE0wOXFPbzRaeTBJN2tTVUM2T3Z0ZThmM2pNam5obllJeTZBUkVNTDNqclVjWnd0emtJRmNFNmpvRUExUlp4OUE2RklUb0tZVXR5akhTOUJHMU5MZjBMb2xGUzRXZUtpczNZYVNsZE9MQ010Zw": 1796139047.9864295,
 "CNN|CBMickFVX3lxTE1IbGIxNzMyS3VBa245OURnemwxMElJN3FTQUswQUZaUzIzd2tUNDhUekhqMkNsV0F3bDlCbFlaZVgtNzlJUEVGT1RHSDBLNHlIUFN6QjZoZkxrazhMMlF5OW9uODVpVVJHU1lTQTUzeG1Vdw": 1795739438.206184,
 "CNN|CBMickFVX3lxTE4wV2s3UUc1S2tSM3I5YWdsRHZiTEY1WncxRDR1M050SGRiMkZSMGptdzZaSy1fVWhLcGVWUjVncGlJWEl1QkZxQ3o2U25Fck5LWUVVQTdMRVpXbDhXWFd4NDZ0bkFXOVpfdVEwTm9YNUJwUQ": 1796085036.628708,
 "CNN|CBMickFVX3lxTE52U21PQkFxY19SODdsNWl4SFZMcHVXWk1tUGdUUTJGVXVTN09XNGx2NGdtaGhaNGsxTmRtOXU5Z0k1WUh4dWtSSTBsMzhxM3g4YkVmN0Y3ekpHdU5UN2tpSE9fbHc3R05BVElxcUJpekdEdw": 1796030130.5463586,
@@ -6165,6 +6174,7 @@
 "Le Monde Politique|https://www.lemonde.fr/societe/article/2026/11/29/le-119-numero-d-ecoute-national-consacre-a-l-enfance-en-danger-dans-la-tourmente_6816364_3224.html": 1795970727.502502,
 "Le Monde Politique|https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html": 1796032846.0527623,
 "Le Monde Politique|https://www.lemonde.fr/societe/article/2026/12/01/qatargate-les-bureaux-parisiens-de-nicolas-sarkozy-perquisitionnes-en-fevrier_6817208_3224.html": 1796131833.7733276,
+"Le Monde Politique|https://www.lemonde.fr/societe/article/2026/12/01/robert-menard-le-maire-de-beziers-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-homme-sous-oqtf_6817234_3224.html": 1796139047.9864295,
 "Le Monde Politique|https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-a-paris-lyon-marseille-toulouse-et-lille-suivez-les-manifestations-avec-nos-envoyes-speciaux_6816914_3224.html": 1796126442.1226594,
 "Le Monde Politique|https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html": 1796098527.0190876,
 "Le Monde Politique|https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-suivez-les-manifestations-avec-nos-envoyes-speciaux-a-paris-lyon-marseille-toulouse-et-lille_6816914_3224.html": 1796112928.028772,
