@@ -9,31 +9,10 @@
 "recent": [
 {
 "lang": "fr",
-"link": "https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html",
-"src": "Le Monde Politique",
-"title": "Teddy Riner entend « aller au bout » de sa candidature à la présidentielle : « Je n’ai jamais commencé un combat pour ne pas le finir »",
-"ts": 1795985237.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTm5hdkJ0NmN5c1ZUTXppYlBWUWdnQ2JiTjVPR2RYcGI1UzQ2eTF3SmFwanJKWEVBYXduZkd3U244YmY4Q1NVNUxVaXBVTXBRMmt4dUUyR1AyQ0k5LUljTGkyYVptZ1M4Y3hDbVlyempqMGdIM1NwUmRGS24tZllNZA?oc=5",
-"src": "CNN",
-"title": "Cyber Monday automotive deals on car vacuums and dash cams are full speed ahead",
-"ts": 1795986000.0
-},
-{
-"lang": "fr",
 "link": "https://www.france24.com/fr/europe/20261129-su%C3%A8de-le-premier-ministre-conservateur-reconduit-gr%C3%A2ce-au-ralliement-du-parti-du-centre",
 "src": "France 24",
 "title": "Suède : le Premier ministre conservateur reconduit grâce au ralliement du parti du Centre",
 "ts": 1795986431.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhVlZ5MFVOR242WGdKLXZrVFl6cjhDem1lSFVxUkpZSU9EY003OUpNU3ItWkpzSDZtWGo2VEhkM09GcnpXVUFYZlV0eU1kemdBa09jVEZPSXF5WWh3cURwV1BTNml1TUU?oc=5",
-"src": "Reuters",
-"title": "Greece shelters hundreds of migrants after boat rescues and arrival surge",
-"ts": 1795986000.0
 },
 {
 "lang": "en",
@@ -48,13 +27,6 @@
 "src": "France 24",
 "title": "🔴 Élections en Espagne en direct : la droite et l'extrême droite décrochent la majorité absolue (résultats provisoires)",
 "ts": 1795988009.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ra0lYNHBISGlKNDJkTV9FUEN3ZUFaVDd4bW5HRlhFUGhHUDkzRTdsVjFvTlBaYjV3TGgtV2dKQzRpY0pZNUZZakNEYzlXX3dabXhrTmNHVzJTc1BVZ1JfWmlpNDlla2dSZjFhcjRId2V6SkZzVm50Sg?oc=5",
-"src": "Reuters",
-"title": "Greece shelters hundreds of migrants after boat rescues and arrival surge",
-"ts": 1795985710.0
 },
 {
 "lang": "en",
@@ -3471,6 +3443,34 @@
 "src": "Reuters",
 "title": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India",
 "ts": 1796113042.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0J0VzNndnFHT1ZSM2ZhNjNGaVUzQ3lzN3BfVmZ3Y1dLV2w3MVZiTFdhd0xHTkF4SnRISmdBZ0E4VXJhcWhYVzZGSV9DSVgtZTZSeWVxRHQxMUJhVUJQMGxGaFJNUkRNOWhqOVRRLXVYbEJsV0pUbmFvYngzaWhPWU1lRGd5TEJ4c2dPMS1KWVdtMmgwcy1ISjVrMF9qRmdKdEtUNnZ5RUJfVVhoSTVxSkZKQnJtVFMwUnJhTWVJV2VCbFR0VXdjZHZCdlotVmJq?oc=5",
+"src": "Reuters",
+"title": "Toyota and Hyundai risk getting squeezed by 'Made in Europe' rules aimed at China",
+"ts": 1796111400.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY0tLUkNXYnJydWVoWnBwczAwdktmMlVwblRZY2RFNkJKa1FMNFQ2OC03aWY3N3Bud2c4eE9XUlV0TFJJeDNTcUFDeUI0OXFEUTFVR0pjQlZHeVpTQXZjTDJhZ3BPVk01dkpHMTd5MWJ1NUVtQ2VuZVFhalZqeFlIWXI4NndYOWZIal9ZeFAwWmJWU0pFLXRudkRySjFQcktBdUprR005TQ?oc=5",
+"src": "Reuters",
+"title": "Spain manufacturing PMI edges up in November on stockpiling",
+"ts": 1796113014.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdW5QTExXT2xha1ItTjdKcWxkN0FWMF83c0ZjSElRandQWGEyWVRrMkwxeGlYWlVkMW9IOWFLcmZONTRQNEVTNjVPQXl3TWdmMU5VNWphN3kzaUxoSVVDR1N4T3V1cUQ3LVV2RkRySU4wdjdwTl9mTGtjX0hmR1VqN1FDZE1LcXRFdkFneXVsc1kxTjdlbUJxSWtyYTZLVUVid04xSS1zWDNyc3hEb0JwZnFpUUxwZ1Z1d3hxLU9KQQ?oc=5",
+"src": "Reuters",
+"title": "Japan eyes about $6.3 billion in defence equipment exports by 2035, Nikkei says",
+"ts": 1796113124.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : Bruno Le Maire annonce ne pas être candidat à l’élection",
+"ts": 1796114714.0
 }
 ],
 "seen": {
@@ -5319,6 +5319,7 @@
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/28/presidentielle-2027-gabriel-attal-souhaite-que-les-modalites-de-departage-de-la-primaire-soient-fixees-avant-noel_6816145_6205049.html": 1795901436.513968,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/30/presidentielle-2027-bruno-retailleau-bouscule-par-david-lisnard-dans-les-sondages-croit-encore-a-une-remontee_6816635_6205049.html": 1796046329.9577358,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html": 1796098527.0190876,
+"Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html": 1796115645.6411371,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/24/la-crise-de-l-engagement-local-tient-a-la-place-laissee-a-l-opposition-dans-les-conseils-municipaux_6814762_3232.html": 1795524334.2435384,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/24/presidentielle-2027-ce-qui-s-effrite-sous-nos-yeux-c-est-la-legitimite-d-un-regime-bati-sur-l-idee-de-faire-barrage-au-rn_6814813_3232.html": 1795536927.4456496,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/25/michael-zemmour-economiste-la-reforme-des-retraites-proposee-par-le-rn-ne-retablit-pas-un-depart-a-62-ans-et-n-en-garantit-pas-le-droit-a-64-ans_6815038_3232.html": 1795582843.9814868,
@@ -5487,6 +5488,7 @@
 "Reuters|CBMi0AFBVV95cUxOLW1ZVElueVNoRkw0NVNoNUFNV0VsMHpqamI1Q2NjWEE2UHFLd1hMa09hNlhVTHA5d3UzNXhFVzBwMzhJY1I3VC00REw1R3AwckhtSmZLV2NYYXBHZWNLX2REQnFHdWZJS0s0a0Vtek9PeUtfVVNmN1VHNzVLTU1LbzBvcUhPNWVDVTV3UUVwbFZYQ1JIZU5XNFZhVVZhOHdVRjl5NWdfamhlSmp6NnRKV2ZxdHBZaEFyRUZSalNuNzBQbXpUeG5GVEJ2eGtRajhK": 1795699838.8755393,
 "Reuters|CBMi0AFBVV95cUxOTkFGakJWZVBjNkpWNGJSajBSZFVudDhWdVhpYU4xWjROeWRjZ05JMHpDa0oxekJDeUUxQTVIVHc3cUZYQktSbmV1bVFZT2VsR0tJVW1NWk9maVVmU0RrY1J0U050cU14S2s5MEZLS28xM3lIVDEzcThxbmlGWXBvOGxaZkNEbEZJdGN5aFRxSndmU0RhSGVyN0tsaS1SWkl1WFJ2ajZZcWJnMEJSS2NZd3A0QUp4MFdPRk1jWlg2SWdhaEFqdlpLZlRTT1JLcVla": 1795696236.3966067,
 "Reuters|CBMi0AFBVV95cUxObWhPYmVCWGllQUlkVVlDc2xCb1puNVJmRzRxb0M0TkxUXzJhUF96ZW9HalhkbHdCODVNcW40ZXZrTEhWR0ZpUHZZU1JmZ29TbXdZR2ZLMlNnMzJ2eUhaUXp4VkJOV2RvVnNweTdWbkFuUWptYmRCblc5aXBtOXlQSy1TSHpHQjRrUUpuYXIweEZtbldKSTltWG9US2p3eGZ6UTlBSjE5YW1qdGNsdVI3Y0wxeURLdF9IS1d3c3NuNVpxdTJfQmN5UmpjZ1ZZbFlW": 1795645836.1758747,
+"Reuters|CBMi0AFBVV95cUxQX0J0VzNndnFHT1ZSM2ZhNjNGaVUzQ3lzN3BfVmZ3Y1dLV2w3MVZiTFdhd0xHTkF4SnRISmdBZ0E4VXJhcWhYVzZGSV9DSVgtZTZSeWVxRHQxMUJhVUJQMGxGaFJNUkRNOWhqOVRRLXVYbEJsV0pUbmFvYngzaWhPWU1lRGd5TEJ4c2dPMS1KWVdtMmgwcy1ISjVrMF9qRmdKdEtUNnZ5RUJfVVhoSTVxSkZKQnJtVFMwUnJhTWVJV2VCbFR0VXdjZHZCdlotVmJq": 1796115645.6411371,
 "Reuters|CBMi0gFBVV95cUxNVGVQZnkyVFhEUG1rQW1qbXlISzVIQ3hSRkxlaTFvVkR2RnBCUllrX09nTTN4Rk5hU2tldjZkUkpXZlllNkZLc2lRWGNjYzFCbEV4eGRMV0ZrZ2ljRS0wT1Naa3hrdzd3V0IwVFg0U1JGTGJ1V3luNlVLX3praTFqSVdIOFRBX0VkaUJObTZHdEdGQmMteTFPMnNPb01KUEx0WjFhUTBDSGV3Rm55UnFlVmlnR2dHQlREMF96azZLRFYxQldQOUp0RS01ZTRJX3ZsZnc": 1795774526.4370687,
 "Reuters|CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow": 1795875326.2942502,
 "Reuters|CBMi0wFBVV95cUxOcVhoVXVubGp1bk52dUFmd2p1NVdJQzNwaXRBTm5TWXdEZXNHTmNlUmIwLXMyWlBMdVByV3RKRFFkV19UVzNCV3UydGgwUjhXMlBES1lFbkxvQndUSkpRXy1RU3k5TmxJOHhHSjZYOWcyNFM0cW95N0twYjJyVU9BZlY2cTVEU2dsNkx0MTFXRXNya0t3alBPN2FnUDgyTUxkUzlUTTN1c21BR19HeDNzZWhOTEFWS2JYNEl1OVdad1dna21acnI4TDhuRDdUWk5EeWk4": 1795773642.4516244,
@@ -6057,6 +6059,7 @@
 "Reuters|CBMipwFBVV95cUxOOXp1aHFoekZWa2FhOVZ6QmFrdEE5NExMWnZ0aTVub0stYjhVYUNzdlFyTVAzUjZvVVBTTElWQkxybVdNZllaNks3MExNTGZUY2s0Und0bXIyMGJtQzV6VGZYTkNvbHltVU9URkNORnZ1bjZOcU9YdWxzRnpkdEtmbjdoMFhVYVpLQUdyUHhybVBMOUxzTnp1SktlM1NWNy1Zb1dSR29pdw": 1796020241.1555147,
 "Reuters|CBMipwFBVV95cUxOSHpCSHdVNnR5SEpFWHFpUGE0LVZzTTZPTE9wVGtFdUtYTXNmU0NDS3BIazZ3T01TWDEySkNYRm40aUp1NEUxMkdWSXZ0ZTk3emhMQ0lmNFZqeG5pTER2Rk4yM0JyZWY3WkZVaDFBM0tDWDJ4aGdBTGxHVDVfMHdqQk1SUGFEZGhoOHFDYy1LV1BVSHN2UGRhcWtLS2ctY2lMQnhQbVhocw": 1796022929.997569,
 "Reuters|CBMipwFBVV95cUxOU0lnckpMWkF5N0J6SzlIbkM0VkkxaWVRS3BnZEloOU1EUXpnNHdnVTJ1NTJxSS1SS243Vy1xUU41UldBWjRJd2VJUmd1T3NjbFc1VlFGT2dua1Y4NkNXUW9zTUdmQTYtT1R1VllLQWZkeEN0dmwzdXE5NFFSNWVmNURtWXZOTlVvZVpxTmZLOTRvdlowYUJSWF9yNnNqVnk5dVpNYWl2bw": 1795535127.9838114,
+"Reuters|CBMipwFBVV95cUxOY0tLUkNXYnJydWVoWnBwczAwdktmMlVwblRZY2RFNkJKa1FMNFQ2OC03aWY3N3Bud2c4eE9XUlV0TFJJeDNTcUFDeUI0OXFEUTFVR0pjQlZHeVpTQXZjTDJhZ3BPVk01dkpHMTd5MWJ1NUVtQ2VuZVFhalZqeFlIWXI4NndYOWZIal9ZeFAwWmJWU0pFLXRudkRySjFQcktBdUprR005TQ": 1796115645.6411371,
 "Reuters|CBMipwFBVV95cUxOYlRkTlRBVGZsc3FrMnBfa05mbkNEM2Y2cXVKRWtCLWhSNkNWa09YYVZrUHprUkRuVHJmbWNpeEoyRkdUY0hMcXA3SEEzVE9NcHE5Y1gyMDRZd0EwOVdxTTZENzBIR0I4OU9wd0ltc3VzTnI3b2VScUU3cGgtVEJSQzAza3Z0ZVl0WkdyUnB4LUJMcXJEWWdwRmhKMUJ4ZGx6SENPQ3RXTQ": 1796084129.5622096,
 "Reuters|CBMipwFBVV95cUxObWthWEU2V2VxbjBhWTVtNE5wdC1LWFBYM24tVF92ekgyb25wMDRablR5eUJCQXFNUFVXU2NMYnkwWUlkWmpmNnhNaUhXZGdOSjUxeVItUzdING0xbDZZRENTTmFHdzJyWXZHM0NCbl91QU1DR3ZpMlpWNGYyVmVVV3dXM2RJSWMxUk1qckdVR18tSjJfbml3enVHUFpZcDBEaG5lSVlDQQ": 1795535127.9838114,
 "Reuters|CBMipwFBVV95cUxPSFZPMzlEc053ZFF6WnE2d3lVSTEwbHAzS0dhV0k3RlRlSjNzdmktOWF2RXVscVluRktFNUR5Y3NBNWV4d0VXUUF1b0ZvOXBEeWxNZGd4WGtqUEI5SEFsTHBBU055QjlaamIzSU8yeW9rX0FCdkx1Qng2OUV6YmVDYWFrWHpJWE5LR1VRWDluVzdrNTFVMVJuXzBlYmVjUDY3UERyUHZPSQ": 1795619734.8505733,
@@ -6478,6 +6481,7 @@
 "Reuters|CBMivwFBVV95cUxQZ25INllsV1JtZ2h4dEJHOWhsYTBzYk1rbnJKOHhrSGhKdHNHRXVGck5rZXR5QWNPQWIxM0R1VFBDSjg0azFTb0RYeFZyTVBtZmpDcW1kWjViY3M0TlcyWWxCblZwZmdoWkw3U1J5cTFzNy0xRnZMekRkWExXQW1XVi0yYWNuOXRNR3ZqWlRwVlFBNi16a1Q4blZHNXpFcnlyUE81STR2OUdHQzBBSUxhNDJpcEwwN1AyVFc2T3k3UQ": 1795662043.133164,
 "Reuters|CBMivwFBVV95cUxQaGVmSDBaZjd6MF8xcFA3WEZUTEItZ2sxLXVDaDVCbS03YUtRM2NWWGJkMnlLS2dJak11aGRucTJZREc2dE9heUt2bnV5NENmeS11SWRRbUtQaWdUeUpKV2V5VXZRdFRaUlJNUU9VZXpORmZVbGZjeWVKZXlEa3gzOU5Ha09lTERuMU5OSG56c1ljNXpPb0NkeG1Rbnd5aVR2eHFWZUxQU3l5N0lkdGFmb2o4aVlSRXB1dDlGdS1SRQ": 1795793446.7177343,
 "Reuters|CBMivwFBVV95cUxQd01IRWNZV1luaWlJVFhNUWZIRTlUcGRiNnU2NWhLMGJ1bktVTnkxYk03QS1RelROeXUwUnpNdm5IOTItRTVqNk8wTURpdU1iWkpTSE50b0hHTHRWWTlMYXR4VHlfci1jaGkzbGZma2tZbUNzNGxFYjdxeHpyVHNWX1dfckRKZ0dPTE1ySmNGUlJLb3J5LWdkVVloV2h1V2JOTmNoSDJiUVZIaThiejR1RlpmdnZoSlBfWEdId0gzSQ": 1795753842.5662997,
+"Reuters|CBMivwFBVV95cUxQdW5QTExXT2xha1ItTjdKcWxkN0FWMF83c0ZjSElRandQWGEyWVRrMkwxeGlYWlVkMW9IOWFLcmZONTRQNEVTNjVPQXl3TWdmMU5VNWphN3kzaUxoSVVDR1N4T3V1cUQ3LVV2RkRySU4wdjdwTl9mTGtjX0hmR1VqN1FDZE1LcXRFdkFneXVsc1kxTjdlbUJxSWtyYTZLVUVid04xSS1zWDNyc3hEb0JwZnFpUUxwZ1Z1d3hxLU9KQQ": 1796115645.6411371,
 "Reuters|CBMiwAFBVV95cUxNMW5RM1lRaHpYTW9HSDhLSUdjS3ZLR1lrbS1hRnRDQ2lMLW40eE5WODhKdnpXODB2Q244Q25rejF0aFJCRWc2WlBUVU5wYmo1c1FxMTNuY1VOcHBwNFAxYm4xejhCTVJrOU42WVE3eXpKSlZ0M3FSanRwTVNNVWxVRmlKNUlnV3YtR0dfQ1JxcUxEVFZuYkU2UDZidGVsaFFoam83OHd3YU96bUF2dEZnVXhSQTlaWmY1NUwxa0RLWXo": 1795896926.141394,
 "Reuters|CBMiwAFBVV95cUxNQXB4bkpfdVM2Rkh0NTZKZmIxOHJkOEZGMnNkdy1mVHl5T2NTSmxzQVUzUHd4eHBKeFFKQU5DUnFmTG9neTRHakJCSkF2aTk3eUlPdEVZMWI2YUVGZjBoTTVjQkJqc3hmUW9ua2JQR3BsTHVKSDdoWU5oOE1qUC1hdkhYZVZRdFNMbEc2WWtQaXJHYkNxMmxPU2ZLU0EyQ0hxb2JEZjZUWEtRYXFSUUVKSm56MlZRdkMzWmlvRnBNbkc": 1795599034.9592943,
 "Reuters|CBMiwAFBVV95cUxNR0Rfd3gyc1VTeUhmeUlWc2duZUxMMW03cmFieHhuRzB4QlVlZGxxOWt1emQ0cjRqbmtYYmZrRDFZeG5fM3BRbk9rbkNFTE84OXpHWDZCQ25fWWtEdi1pTFZpa0xwWmpfR3Y2S2JHQkxmcW83NW1IRkNkRXREYjdPUFFTUkxXN2V3dEp3V1pqRTg0c1c5OEhfaUxtREY3anpLV3JSQkhJbW90aHhPZ3dFM1drWlQ3TkJiZG8ybzJCUkY": 1795803327.1006267,
