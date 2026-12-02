@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxSzVldEdIdHowLUlGUmQ0cnVYcDhTNWxHR2xWbzZlQkFsQnVnbXJmaEI4T1VxMDlzMHBOUjNycm5TVWh6N01GUWRkNzcwRWtVSW02ZXR3T1l1U0tlbVZrWWtXUklTZDI3V3UzdUdtdUVBclYwTXBKcmpITlY?oc=5",
-"src": "CNN",
-"title": "Trump admin warns US companies about doing business with China amid Huang scandal",
-"ts": 1796075167.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/moyen-orient/20261130-gaza-trump-r%C3%A9unit-conseil-paix-pour-faire-avancer-projets-isf",
-"src": "France 24",
-"title": "Donald Trump réunit son Conseil de la paix pour faire avancer ses projets pour Gaza",
-"ts": 1796075593.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnJKM2RKaDQ1Vi1hMWJSYmFJb245X256WWZvQnlGWjc2S1IwbnZ5dFdPSG4wS3ctWG44dlAtM3lwZlVBTXJQUEl1cHk1VEhXLW5OdmRyNk1QNkdqQkxTOEdFY1dKbXZ1N0FVbzFocXFhV3ZjNGtEaDNOdFdvdllHeDluby1FeTlaRjNYWllvakM1UVRXWUtSQg?oc=5",
-"src": "CNN",
-"title": "Kids visiting White House react to holiday hologram tree",
-"ts": 1796075940.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOTVWbXEyLUUzZkh4WDhuOEs2SDZ6SVV2dmJIa3M5ek5Ba3pnRzhMNGotbUVvVDBKWXdUUGw3MnJpZzlFV3VuUVV5bjB1MVlXbWJEOU1CbmY3V21rb05OM2dsR296TDRCRWRnM0k1amd6UUdDckVMdWYyZEdYOENDV1FiM0FWalRreldRN0cyV25DWVk?oc=5",
 "src": "CNN",
 "title": "Iran Threatens to Inflict “Greatest Economic Crisis of the Century”",
@@ -55,20 +34,6 @@
 "src": "CNN",
 "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
 "ts": 1796077659.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
-"src": "CNN",
-"title": "Trump admin warns US companies about doing business with China amid Huang scandal",
-"ts": 1796075167.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261130-victoire-du-pp-en-espagne-un-sentiment-de-d%C3%A9classement-malgr%C3%A9-une-%C3%A9conomie-dynamique",
-"src": "France 24",
-"title": "Victoire du PP : en Espagne, un sentiment de déclassement malgré une économie dynamique",
-"ts": 1796075761.0
 },
 {
 "lang": "en",
@@ -118,13 +83,6 @@
 "src": "Reuters",
 "title": "Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant",
 "ts": 1796078478.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RYTdIaTNxQ1FISEV1SXhRNkVEamlzVk9hM2JhZ1paQTlUeUZRZ2kyS1J5RG1XVERTUzRyd2NDa1VjaE1RX3ViaWY5d1pYSktBUkg0OWdJLTNsNGQwN0ExMWU5TnJjUWZBZXFNZFR5N2txbjQ5VFROaQ?oc=5",
-"src": "Reuters",
-"title": "Cracks in consumer spending could lead to 'Fed's nightmare,' investor says",
-"ts": 1796075945.0
 },
 {
 "lang": "en",
@@ -3667,6 +3625,55 @@
 "src": "CNN",
 "title": "US House approves bill to force release of more Epstein files",
 "ts": 1796204137.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261202-rd-congo-pourquoi-15-fran%C3%A7ais-ont-ils-%C3%A9t%C3%A9-arr%C3%AAt%C3%A9s-%C3%A0-kinshasa",
+"src": "France 24",
+"title": "RD Congo : pourquoi 15 Français ont-ils été arrêtés à Kinshasa ?",
+"ts": 1796203047.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261202-isra%C3%ABl-eisenkot-se-dit-en-passe-de-pr%C3%A9senter-un-gouvernement-apr%C3%A8s-avoir-ralli%C3%A9-son-bloc",
+"src": "France 24",
+"title": "Israël : Gadi Eisenkot affirme pouvoir former un gouvernement, la droite manifeste",
+"ts": 1796203293.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261202-liban-vives-tensions-%C3%A0-beyrouth-en-raison-de-poursuites-judiciaires-contre-le-hezbollah",
+"src": "France 24",
+"title": "Liban : vives tensions à Beyrouth en raison de poursuites judiciaires contre le Hezbollah",
+"ts": 1796203967.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOREhRNnFINUdJV185V0JRWjJYY1JlVzhRbm1STXBOTzJtRWVZN18wd3FJMFdwT0RtT3gycGg5MTFwRVduYXFyeEhwUGkyTWtDVGJWZlo3alZkLTQ3UFNDaGhxVXYzSTdQM0lYRjhkeXBoTFQzSk9BcTd0V1VWSlpYbEdmR0NmVW5HM204QnFOVTVUNlowQ1lhaFBJRjNOYlE2NVpGdFNqWTB1dw?oc=5",
+"src": "Reuters",
+"title": "Poland's Tusk says previous government wiretapped his phone calls",
+"ts": 1796204169.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261202-estonie-le-retour-du-rideau-de-fer",
+"src": "France 24",
+"title": "Estonie : le retour du \"rideau de fer\" ?",
+"ts": 1796204437.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261202-rd-congo-le-groupe-arm%C3%A9-frn-ex-m23-menace-%C3%A0-nouveau-la-ville-d-uvira",
+"src": "France 24",
+"title": "RD Congo : le groupe armé FRN (ex-M23) menace à nouveau la ville d’Uvira",
+"ts": 1796204930.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : « Début janvier, c’est à celui qui sera le mieux placé d’y aller, et à lui seul », affirme Christelle Morançais, la vice-présidente d’Horizons",
+"ts": 1796205312.0
 }
 ],
 "seen": {
@@ -4268,6 +4275,7 @@
 "CNN|CBMiggFBVV95cUxOVlBZYnJYMEpDUU9XMjZuOXFoSmJBTVV0TE9WUDZCQ2FQZ1NSdHJsVXNLNE1WNVVjamNLS1hqTlVNUTRoNXNqVC15Nm1DLXhrVFBORVBlM21jbGlzdzZNUWJSOU9JU0FxS3pHaFdTNGxIVlB6ODgwbDhBRVhsbTNPdVZ3": 1796058053.9321089,
 "CNN|CBMiggFBVV95cUxOYll2anB4MFRObmxKOEl4Mm9hVG9DLVNCSWdkazFneW9iNkRZTktkeWp5MWRQQXI1Z3hMazBCYW9pOHU1VWlUaWlaQjZZa1lDV0syUXdwYnhRMkVwNktNeHViX093YnhvQ2ZwSzRMdHFRSVR2NlQtdDI5LTVWTFpSMUZn": 1795870845.1769335,
 "CNN|CBMiggFBVV95cUxPZ2RCd3AxZFhzamVLZVU5cllHeXlpMUpZN3FtcmRyTEVSOFFxQnk5T3IzOThYb240WmNhUFdmMEpMM0x1a3V2VDFpbjRlMXJhQlNVeDVSMEtfSlJFOHowQzc1UUhoSTNhN2IwVzJRYmJJd09UZmZiYVZRY2ZkUUZvVHp3": 1795994126.7933314,
+"CNN|CBMiggFBVV95cUxPaWJpb29ERU9KYUQ2T0NqeVNHUU90VjREREVaRTdtbFJxaG5xV1JvUEJxcGJCUWJPLTc4aU1UZmRIY1cwRUk5aTk2cENLMHlfRlc3d3Yta09VY2VYdU1MbGljRHBLWDZmYk5FWklpWEVKZ2x0c3VfenYwc05LMlhDVTVR": 1796205640.5561144,
 "CNN|CBMiggFBVV95cUxQQkRueUlQSk9pU3huUFY4UC13N1FHQmlQZ2RjSkRtQmVlMXdzYVNpZDJiRWNMbUhmcWM1ejVoRjBGTnZRaUhRN2wxcUNVbEhPbG1WYWQyWnFyYTNwbTRLVTRlQnBVS0RQZDVzY1V5UWhHLXMwME93OUlHWjRNLTZTNEFR": 1795772728.762984,
 "CNN|CBMiggFBVV95cUxQRXpoTGI1dmJESFhmNEE1dnE5N1hIOEF3eDY0TUYxd2FvdllxMWhCVXNfZC1qeUhCczYtM2FkUzQ1bGU2TUlLT2lwaFdXOE9XTkx1b2Fqa3pQM0RQbjBjS1dvaTZkcExtbE9SWUcxbksxbWlTdnU4aGVNYkhib3VaZ3BB": 1795632326.5335104,
 "CNN|CBMiggFBVV95cUxQSDlESnpkeno1ZVBWUGVpXzBGWU9IXzE3endzS0ljcXI2MmlmcW9FazE5NDlsNGkxVlRHeWFrMWNjYWNKNkEzNnpqZ1NrQmFadzJqM3A4M3ViVmd6SXNYTGRzektXbjZhdE1WRFo3WDZ0ZzVHUmRwcS0tbDY5WlkzNzFn": 1795734927.6826117,
@@ -4750,7 +4758,6 @@
 "CNN|CBMimAFBVV95cUxOcjNaUm9KSUhDcUJZLUgwdE9BeEpTRnlzRm54UlA5RExFUHp0Yk9HbFZ4X0NkSmhFcmJjMlN5QjRyVFpvdFZjcEtvMnNBTWUwTDdRZXBkMVUwWDhLSDhoWXBBbWY1VFY1M2hmTGRPUi1JRFNCc2szTUo1RzktQzJLUWRydEc5LVNscGlveGlGOUUzRGNrTkZ1Uw": 1795788935.9111023,
 "CNN|CBMimAFBVV95cUxOd2E2YlJtbUZ4Q0sxRlk0R1BDdkp1UXkwdVJ2NlFEN1dYNUtiUlV4dTJ1bU90aVBuVTh2RXZfWFRvMzE5b0xhU3I2dnpud0VnTmwzVS0zeFRIdndTd2hJY3dRRXZFRngtQThpN0VTcDZlRUUwYmFERW1hdllSNEh6M2tLeVhhTlJKUUNBTE5adzk3SktaVHdzNA": 1796036444.9824164,
 "CNN|CBMimAFBVV95cUxPUXhOX21fS3ZOLWk3eHVRY2pmTy1heXRJX1d5RVpqa1NwMzZaRkhEY0kzQXpGUG9rTWlqcHlGV2I0SkpibHBqRjlHWEhabzZ0Q2FKdkpYUnNaTUZfaUx6eVh0ckx2Skh5dzZITDB4c1hsX1dQcDNzbzVsU0N2X3ZicE8ySTB2ZDdpa2p4MURldjk4ck9BanF1cA": 1795896926.141394,
-"CNN|CBMimAFBVV95cUxPVURRd2NMOWNUR0I2WUJmbXFNUHJFM1pJS1RoUXczVVlfajl3V1hWVmFGSWo1UTBLX2JYVmlqTkxCb3dXdjh6d2hzUjBWM1FKLWF6ZVkyTDk5eVg1YndUM0ktNkxkWmJzSUZjdFgwZGgyMzgxb0pDZGtxNE9zWVk5Q2FMSVNEUkNROVVFUENic05nM0FfV0ZzSw": 1795600843.6028068,
 "CNN|CBMimAFBVV95cUxPZWxUNnd3eHZJZkdSalJLY2EzeXA3dm91UkxNY0VOSm1qZjd2ZEU1VkZCbVY4bkdpTFdXcUdic25HZk0xaGc2bU5UNU5MWGo3eHU2ZEs5OXJwbmlsU3doQmRCNTJUdUluMUE1QW1oMmpDRFc2NVR3RFViT29QYnEwZ3F4dl96aG1SZnQweTk1RGdMWENwUHNqcw": 1795944639.0242503,
 "CNN|CBMimAFBVV95cUxPdE4tLWpNaFA0QTZtVXphb3F4aDc5cHFJOGxFZUV1M2dmZ01NbVdTWjMzYlJ6UjFXWURCa0ItZGI3QUx2emJjQlg1QkE0emJzcUZVbDNnakxCZzA3MzJDNXdUU0pHSHFWaUF6MlA0WEJqOE8ycnEzMU9qa1dZWHRQSHRSRzNuNlBrUEpScHFUVEhsaDZGMDloYg": 1795870845.1769335,
 "CNN|CBMimAFBVV95cUxQMm9SZ3JrV2lsdHlsNXdJTENBMkFRQUpTdEZQWFR5YWhYckZMWklwWkxFMGd3V05VTkV1VzNKRXBlVVdlYU93blByQnpqaXlBWWNkWFRXRHBrZC1WTl9qUWpuNjUyMm5IMTl1ZDF5ZGRicF9QRnpvd2pKNEtaSkIyTHhjUUEtRUFnS0MwVUlhSjF4WDJ6OTBMMg": 1795780843.9358203,
@@ -5166,6 +5173,7 @@
 "France 24|2dee6db0-ebbe-11f1-994f-ff8c0f10251a": 1795934727.2684715,
 "France 24|2e105d6c-e920-11f1-aced-553b03a8849e": 1795646733.027554,
 "France 24|2e40d0ec-eb4a-11f1-b132-25bceb8fa660": 1795887927.332662,
+"France 24|2e78cdbe-ee31-11f1-a1e7-edd6daf9e028": 1796205640.5561144,
 "France 24|2ef1a1c8-eaba-11f1-84de-e943266b8aae": 1795828537.4824393,
 "France 24|2f2ee226-ebf1-11f1-9a17-1fe2af2c1cb1": 1796106638.910083,
 "France 24|2f807e5a-ea71-11f1-ba6c-45d2dd7e3031": 1795796128.231664,
@@ -5237,6 +5245,7 @@
 "France 24|56ce0688-e9dd-11f1-8361-015f2216ad35": 1795739438.206184,
 "France 24|571d524e-eddc-11f1-8bfc-7b5c2cdbc93b": 1796168726.465735,
 "France 24|576f1618-ebe5-11f1-86b9-65b406f34f5d": 1795958127.0953562,
+"France 24|57980bca-ee35-11f1-bca9-afe18301d0ad": 1796205640.5561144,
 "France 24|57b97d0a-e8db-11f1-8757-716b655010ec": 1795618844.3134232,
 "France 24|582a9632-ecbb-11f1-adc6-cd2adce83e38": 1796044528.6086624,
 "France 24|58b21e34-eb19-11f1-b70c-5133977fce17": 1795890633.4415402,
@@ -5274,10 +5283,12 @@
 "France 24|6ef02ac6-ec0c-11f1-afe6-01b785a97287": 1795969842.2243516,
 "France 24|6f04ef94-ea2f-11f1-9b58-7d8a3706b93e": 1795763728.082336,
 "France 24|6f3b42e6-e8d7-11f1-9d82-5d55b5f21ab2": 1795616128.1371791,
+"France 24|7001a00c-ee32-11f1-9fab-9f7caf578b1d": 1796205640.5561144,
 "France 24|70772f2a-ed29-11f1-acd7-71e59366dcdd": 1796109329.2120194,
 "France 24|70c68eb6-eb7c-11f1-b79f-9b5d0c2aa8ef": 1795915845.995526,
 "France 24|7168c9d6-ea52-11f1-a4ea-c72e6d2b8e5f": 1795779928.2414737,
 "France 24|717d0d7a-eaa1-11f1-9f9f-f31fd74059fb": 1795813243.5077057,
+"France 24|7236d1ae-ee31-11f1-a69f-6fad490d5309": 1796205640.5561144,
 "France 24|72454380-e8c1-11f1-ba6e-9f758aa6a8fa": 1795611641.2302907,
 "France 24|72caa8d0-e9bc-11f1-bdf1-d77e72ab08bf": 1795770932.1466296,
 "France 24|72db4e48-e8e4-11f1-971f-ef504d91f269": 1795626043.0235748,
@@ -5285,6 +5296,8 @@
 "France 24|752b9c96-e8cd-11f1-b4dc-e751b6f1561d": 1795611641.2302907,
 "France 24|783966f4-ed76-11f1-a5fe-336e424ad8b6": 1796124645.7365594,
 "France 24|7867fb14-ea6e-11f1-b10d-a5f7e30cd51e": 1795791642.052758,
+"France 24|7a1250c0-ee30-11f1-9098-472349b8fee3": 1796205640.5561144,
+"France 24|7b03c0cc-ee30-11f1-8826-972d38121974": 1796205640.5561144,
 "France 24|7b0ae8ca-e8b3-11f1-86e5-2b40e78c5325": 1795601726.1376607,
 "France 24|7ddd44f4-e8ee-11f1-8a3d-bd4fd5ccaab0": 1795626043.0235748,
 "France 24|7df1f3fc-ed91-11f1-b10f-7ff515b6faec": 1796138128.5850503,
@@ -5368,7 +5381,6 @@
 "France 24|b1b74876-e9b9-11f1-906c-f1e8ef56170b": 1795714235.7133036,
 "France 24|b222fed6-ec25-11f1-94d5-e3632663917a": 1795978843.3219554,
 "France 24|b29d672a-ec66-11f1-910a-6d111456c983": 1796012127.7756276,
-"France 24|b4329968-e8ae-11f1-bcb7-1fc6829f32dc": 1795600843.6028068,
 "France 24|b44a1210-e8df-11f1-9d61-db9ab72dae73": 1795620636.3206859,
 "France 24|b5239406-edd8-11f1-8344-b55a8bb44914": 1796166929.0780063,
 "France 24|b59ac9de-e948-11f1-8612-f568bf68697f": 1795666534.3087263,
@@ -5405,6 +5417,7 @@
 "France 24|c4b0754a-ec18-11f1-b5c5-974aacde7795": 1795973434.8788774,
 "France 24|c50a1bf4-e8b7-11f1-8938-b7a6265a313e": 1795602635.0551832,
 "France 24|c5890b98-ed6d-11f1-9cb8-f3f745924ba4": 1796132728.9311714,
+"France 24|c5f16032-edb1-11f1-9775-8fbafec87dc2": 1796205640.5561144,
 "France 24|c61d4244-e8e1-11f1-bc2c-9ba921520332": 1795624235.2718632,
 "France 24|c654ad90-e8de-11f1-8c27-e59888ccca84": 1795618844.3134232,
 "France 24|c72ced08-eb19-11f1-bafc-df42214ce519": 1795890633.4415402,
@@ -5530,6 +5543,7 @@
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-l-integralite-du-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes_6817200_6205049.html": 1796130045.7383394,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-les-destins-croises-de-theo-am-saadi-soutien-de-bruno-retailleau-et-d-alexandre-neigel-engage-derriere-david-lisnard_6817205_6205049.html": 1796130927.8699307,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/presidentielle-2027-un-maire-des-yvelines-eddie-ait-retire-son-soutien-a-teddy-riner-estimant-que-ses-propos-sur-l-ukraine-constituaient-une-ligne-rouge_6817171_6205049.html": 1796119240.4479487,
+"Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-debut-janvier-c-est-a-celui-qui-sera-le-mieux-place-d-y-aller-et-a-lui-seul-affirme-christelle-morancais-la-vice-presidente-d-horizons_6817520_6205049.html": 1796205640.5561144,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/02/presidentielle-2027-la-primaire-j-ai-compris-que-ce-n-etait-pas-la-volonte-reconnait-gerard-larcher-qui-evoque-l-organisation-de-debats-pour-designer-le-candidat-de-la-droite-et-du-centre_6817516_6205049.html": 1796203825.3837097,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/25/nathalie-janson-economiste-le-plan-de-reforme-des-retraites-du-rn-s-arrete-au-milieu-du-gue_6815097_3232.html": 1795612530.4870193,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/26/dans-culture-alerte-rouge-jerome-clement-veut-relancer-le-combat-pour-la-politique-culturelle_6815589_3232.html": 1795716924.4719307,
@@ -5983,6 +5997,7 @@
 "Reuters|CBMigwFBVV95cUxOeDB1T1E2SVA0LVpuZFR6d2d5dWFobkEwdkN5aFVmZUZKN1pSVWExbEJzWlZhV0tKcklRQ09yZlFTZklkLTBNSGFwbHBfbHR2SWZoQTdXcWtFdEViWGdQamN2a0JjWjZ4M0Mydmlpc1lrQUdYaFBNVkFBdTQ4djVpbjZrRQ": 1795804242.9115121,
 "Reuters|CBMigwFBVV95cUxPSE5IZ1ZaakNkaEMxUmFKRGxIRHdHUGhKZXdjVkRJdXRiOXJLN1RnNmNFaEVjVVVDcGVEZTJwTjlJT1dpdTN6eDduT0NwSVpwN0c4Qzl5U3JoMFVJaWRMQ3NxMzVzZnpiRWxZQndQbmZ2SXZuTWhvaDE1OEszOUVIY2Vzaw": 1795758337.3022985,
 "Reuters|CBMigwFBVV95cUxPUWRTQ2N0czgwTVhPdVhvZDUzeDNDRUJ6cFd0MWx1N05aSTJHaUlOdTQ5X2xieEVueHJ3VTRrb0ppNEtzbFVBRm1fU3VvV0xpMWVlUWg3c0NvWXJxS2ZabkwwejhwenhCVmhYRUdweUwwdHhTTWd1bTh2QlR1dFpvVDFHVQ": 1795695327.386578,
+"Reuters|CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA": 1796205640.5561144,
 "Reuters|CBMigwNBVV95cUxON2ZwcjB6Zlk0b2V4Zjd2RTNOcGl1RmpINXNDTU1vY0xiNEl2UVotSlA4LVlILXJMdGNJMUJJeHVSbkJ2VTRLenoyVWVCY0Y4cUYyZ3dzcDJOTkVHZndBNktMQ182Qjd2Mm9ITTBnc1NWanRmcUkzT09RME5GWWU3MTFsTjViN2o3U21Rck9uV1hwMkdYTzlCR1VyYlJTOGp0bWhzMU1rMkhtT2hRWE5TM2xkaS1KQV9GWmUxME92UjZDZGFaU0h3Q2tCNmMxRnpIS2FubWVrbVQ1aUhNZktLQ2RVNGF0QzFJMkd0b0pXUHZKc2tMNWs1cW5KYm9saW44bnMtVkF2dUZQZThSc3FqM2RGX3RTa3BkeHZOaUZlRlI4TGJqNTZpZFprT2VLR3pJbXpuY1U2bDB3YnVPTUlEYXp3c1pfVnBEZEpUOVlNVURZa3U3czRGMFNrQ3ZmYVAwbjR1NmNuQ0tQU3dzRnpGREplZDRSbEJxQUY0U1J6UUZBaXM": 1795675526.3613768,
 "Reuters|CBMihAFBVV95cUxPSjdnb3h3V1lFaVUwR1Q0QUV5N3ZnQWJtTnJJY0cxZEw4bVlZM3BqeHV5V2xWYjVqSkRjOEREM1h3bXlweVdJX2RPNkx4SERSeEhydWhiZFB4bUNXVnlkN3BVekpGWjF3UEhUYVdQSVhOSTBtNkRWZHlaUnNLVWJGNUhzSGo": 1795608938.9332528,
 "Reuters|CBMihAFBVV95cUxPakZzMXh4VUl1RU82d3hzdmRrdy1YdS02OWFTQlpzVW5wSnljbnAxdEhmSEh6ajZoUEczbTFNNVRNSGlJU2pHendHMWE2S2pZcFlkejFwUkcxNjhNRlg2Ny1iaGczUUJxWm1HQ2NEeUp0cUYxSWhuRnFhZ293dVZZQ3JEQUI": 1796044528.6086624,
@@ -6263,6 +6278,7 @@
 "Reuters|CBMiqgFBVV95cUxNYlR6OVYzNjI0N0hVQ2FsMVFSWU13djRFWmZDLUFQSUNoOFdWZ2RSdlZuLVZvbjc3bDlwWGlrN3NLMnktVFQtTndObHZZQVBFTjRGSkY0SmJVSkVteFYyY2RXRDNfRkdlQ1VNVWtkbjBQZmgtbXhpYTFXOElWeDYxNVlHdUlwVnhDV28xZlJoSC1GQ0tjcGRvXzZjNnpvZ2l4SHNqS1pLaFpaUQ": 1795694444.2220929,
 "Reuters|CBMiqgFBVV95cUxOMVYxMVNENzdjcUtUSWdqcXBwVzVhNDNhRkRrdy1PbVZuWG1YYld1Z1dETUtqX01icTZkN1JBaUhDMmpRNE52T09tM0ZLSFFWal9XTnhwdGZId2xOSUhuZVdZVjdVQzNldlZrWEVRYnIyeGlXRVRjU1lmQmFyaDQyY2t3Zk12dzF5VmtQb3pnZjF3NlI5YkJkNml5cDB6R3M0aVBIdVZpVkhfdw": 1795790735.2548459,
 "Reuters|CBMiqgFBVV95cUxOOV8wZkxRVTY5U0ZQeVZwSGtCMVZJTjV2d2t5TlhsSVoxQmpLRXI4OTV1R0QwQkV1QmZma3BDN0lrOEJTNGFVeloyeE5HbnhmWDZfR1VrbzN5TzZrck5WTTlKNTBaeFhVbDd4RldhY0hZMnFsczlsTURLY0FpWWgzeE5YVVc2NUZqMy1KbldQVDJfcUtsVEhINHF2emJ5SEFrMXozWUdTM3BFQQ": 1795708845.5058198,
+"Reuters|CBMiqgFBVV95cUxOREhRNnFINUdJV185V0JRWjJYY1JlVzhRbm1STXBOTzJtRWVZN18wd3FJMFdwT0RtT3gycGg5MTFwRVduYXFyeEhwUGkyTWtDVGJWZlo3alZkLTQ3UFNDaGhxVXYzSTdQM0lYRjhkeXBoTFQzSk9BcTd0V1VWSlpYbEdmR0NmVW5HM204QnFOVTVUNlowQ1lhaFBJRjNOYlE2NVpGdFNqWTB1dw": 1796205640.5561144,
 "Reuters|CBMiqgFBVV95cUxOTW1VcFBpakVFWW8xQ3dPdGNtZFRQRGJuX2tmOTVZOHBsa2hvQ3hkNHMwVmJvNmo1eHlxd0xkV2xDSFpuSGZqX2hUMWxQUV9xdVl5WTNfOXFRYnRYRGlKcF9xajludy1FQjY3R1dFT2pjYkEyXzRnYkd5amRiSDA4QkZyeFR3N0NKUGZsbDV2SW0xS085Qzl4bHdFSW1HNEVrX0hvbE5HUmo1QQ": 1795624235.2718632,
 "Reuters|CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw": 1796153436.0539377,
 "Reuters|CBMiqgFBVV95cUxPMjdodTRwWVF4dTVsckRwSDFQblljU3VpcUpXeTVqY2ZlUWVRUGkza0QyOURFVVN5V1pXUmNybk5MVDIzMVBfTTBuQkpSTUV1WlJtQ05DYkV1ZkZnS2VIZWxGYVVOb0E1U3B4X0JhbW5ZaW44MXlIVnUtVW9JUzN2alUtWVNNZ1pZaXg5TWZqQ2pqYzdvSW9ZdkZ1ZndxU05HTEFjbWJBaTRlUQ": 1796081433.3235798,
