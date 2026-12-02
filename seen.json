@@ -8,25 +8,11 @@
 ],
 "recent": [
 {
-"lang": "fr",
-"link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-"src": "Le Monde Politique",
-"title": "Réforme des retraites : que proposent les candidats à la présidentielle de 2027 ?",
-"ts": 1796098503.0
-},
-{
 "lang": "en",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDNzYWF6NDlMblg1d252UnRpbjNNX04tNE1YMlU0R1hCamZQRWlkbWdDUmpnd3dVQkZlSlJGOUgxLWk4RDA2THZwRHFSakVNdG5qaGpZcFBqWkx5OGZfcTdQaXNyM0JTN2ctNUd5M1Q5ckhaek56TXpGbXhCLXhjSUxGRXp6eXdaY2syNVJtcmY3aGpBdVNCN2t5Yw?oc=5",
 "src": "CNN",
 "title": "Southern California prepares for severe flooding",
 "ts": 1796098893.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbm9jSG9RR1hNN3l4bWVxUWtENk9GMU1EbXRLUmNxUDVtUnlpdlhoUFNmSHQtRllHS1VsTkgteDhiaUF2VnFUYko4cmNVeXRHamF2UjAxUFBTX2xTb0lFYV9McXZwWDhRYWpkZWxvNWV6a0J0TE5tNDZfRnk1QmFoag?oc=5",
-"src": "CNN",
-"title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
-"ts": 1796097660.0
 },
 {
 "lang": "en",
@@ -90,13 +76,6 @@
 "src": "CNN",
 "title": "Rep. Dean accuses GOP of trying to ‘bury’ Nvidia CEO testimony",
 "ts": 1796101740.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96QVJ5bkNsQ0JvUnVoTEo3ODRRVy1kVUpLd1VYOUVWRC03aUVPMXp2MHJ2LXQwaXVFYVllSEk0X2JmMTBLTWVTTXk0QzAyczRsamZqbzJaNXNkTXZYYW9DVXpkM2NxYTFiNFI5enE0bmxsblRPWnlMMlN2OA?oc=5",
-"src": "CNN",
-"title": "Anthropic’s AI finds theoretical ways to attack data-protecting encryption",
-"ts": 1796097660.0
 },
 {
 "lang": "en",
@@ -3639,6 +3618,13 @@
 "src": "Reuters",
 "title": "COMMENTARY: As Fed tightens, \"real\" rates are still zero",
 "ts": 1796220517.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/idees/article/2026/12/02/cette-degradation-du-financement-de-l-enseignement-superieur-et-de-la-recherche-nous-la-vivons-au-quotidien_6817575_3232.html",
+"src": "Le Monde Politique",
+"title": "« La dégradation du financement de l’enseignement supérieur et de la recherche, nous la vivons au quotidien »",
+"ts": 1796227207.0
 }
 ],
 "seen": {
@@ -5530,6 +5516,7 @@
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/01/david-lisnard-est-il-en-train-de-s-imposer-comme-l-adversaire-du-rn-ou-comme-celui-qui-achevera-de-lui-degager-le-terrain_6817185_3232.html": 1796122844.4663224,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/01/le-gouvernement-disposait-depuis-un-an-d-un-diagnostic-et-de-propositions-concretes-sur-les-difficultes-des-lyceens_6817270_3232.html": 1796148927.7905052,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/01/si-les-jeunes-votaient-des-16-ans-cela-obligerait-les-partis-a-revoir-leurs-priorites_6817166_3232.html": 1796116526.220294,
+"Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/02/cette-degradation-du-financement-de-l-enseignement-superieur-et-de-la-recherche-nous-la-vivons-au-quotidien_6817575_3232.html": 1796228129.3466253,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/02/dans-la-politique-de-la-memoire-dessinee-par-les-mairies-rn-marianne-reste-mais-videe-de-la-revolution-qu-elle-incarne_6817505_3232.html": 1796199328.4083843,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/02/l-espagne-va-rallier-le-camp-des-europeens-qui-considerent-la-mollesse-en-politique-etrangere-comme-une-preuve-d-existence_6817536_3232.html": 1796211927.4685698,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/02/michel-hastings-politiste-si-jordan-bardella-devient-toxique-pour-le-rn-il-sera-sacrifie_6817490_3232.html": 1796188527.361786,
@@ -5939,6 +5926,7 @@
 "Reuters|CBMigAFBVV95cUxNQjg1d3VnUjRfYVoxX01raG43cGFDQ0ltaWlmbTVwaVllYlRJdE1Ma0RTbWNpYXVxajhxdjhIUVNzU0ZkdG4wVmEwbnJOLW9iZnUwWW43M1RPVHRLUW0ydHNyQ1Izd1VfMDBBM28wS2p5Q3NMOWxiY3FqU2ViTzYzOA": 1795861841.9024327,
 "Reuters|CBMigAFBVV95cUxNTlpHQndjNlhyclE4UmdSWGRvLTFtXzNNQUZ0bWFxR0NHbkhZeTB0b0U3M254QzZCcDNISml1dWFqc2tEd2J4RnlrM0tVVVItMXhuMFN6WjVyS3p1eDNENll2U0E4TVZfbnVlS19Hd2pUeHdrNVA4MHYwSVNZNm9tZw": 1795677328.8566718,
 "Reuters|CBMigAFBVV95cUxOd2JMLWljN0R1NF9nZzNpSFpENUVFdUJUenJzdXFPUzlOa2RkTzVoX21xcWN3SHVHVUxHbURDVFQwY1RsUnJuWG16NmYwMG5uRGtnREhLaUZFNGltdGg2ZWVLZnBmVTgtNFBkSHJ0WGVBTUtuVUxUY3drQ094Rm9BTQ": 1795680054.2950063,
+"Reuters|CBMigAFBVV95cUxPY1BsTjhNN1dJQXdGN1ZhdVhTWElxTHFFTWV5MUFGa2ZIWkRQX3FXOEFyTnBlbU9DdXlUTGxUTVdHclBkMHFhcGl4cmREbGpsRENudnpnNkdRZnREcHRlNXFBazdwQWhsSW9hQTAxdjEzNkowcXZ3M2RlSkYxOGlJaA": 1796228129.3466253,
 "Reuters|CBMiggFBVV95cUxPWTZpU3RzSnllQi1jd3N1NUlfSFBGN2NkaW8yYWI3QV9GNTlpVWc1VWxkTnVJS2FKbnVUckJ6VGhVUHlEQ2FaNWRNdFkxbFh3UTdncUI5WVA2ZGhFOFdYQ3BoTExrNXhBb01lNFdVQm8zY05jV2twSnRxYzRaOGlzTFdR": 1795806042.2802584,
 "Reuters|CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw": 1796022929.997569,
 "Reuters|CBMigwFBVV95cUxNX2kxVzRiZmhnODYzTE4wRHdJZlFRVkRzbDJCU2UzWUM2dFU2STN4Z0ptRTJRcHl6WWFJQ2R5WFNqc2ltNnBXYW5vVEc5R0xXd1FaakFpR19jTnVNQzREYmVvaW5TZWJxTUVKWlRhSnhKVUlqa0p5aGhiQ1ZSQWs2ZmJ6UQ": 1796173243.7029371,
@@ -5955,6 +5943,7 @@
 "Reuters|CBMihgFBVV95cUxON0RiZmk1Yi1WYXZXcXAwLVd2YzZvZUZJcEowNklNTDhTS2puZ0VaNDlOV0JCbXRyS0dCVHlZNUY4UFltdUV2UEk1Qk5KZ3dLVjVZSkR6ek9xbGRvV29zc0xLQUx0N21rakFkRnRPTkZsa1pFTl8wbkhobERPcUJKbkVkV3hXQQ": 1796168726.465735,
 "Reuters|CBMihwFBVV95cUxNSUVLZWE4T0lxU2FYWHJwTzFnR2dhdldHVFhvMDFjVG5sUG1TdWpFM2F3ZkNxRzM4elNYUXhibjJVR25zTXIyc01uMXBKTWVvOGFzSlZQRUNKUS1WOTJnVEozcVNoay1MWDIwXzBWeVFFcmRqMXY1ejgxZ1d6Uzl0cjAwTzBBSjA": 1795741244.314884,
 "Reuters|CBMihwFBVV95cUxQRERYUTdsSWlCVXQyejV3R1VSVjA3WWxwQVo0Z1kyNjNHUmpkMkRUcjBqZW13OFVUNXVObl9iT1FnVUhaRUs3V0tpcFlQTEN2U1YydFd1S0lCSHJmTWZ3UFlhbkJ5aEhVWWlZbWUtV29pdUEzYkJvOExvaWdlTUhaUS1EVmY4dEk": 1796176842.5219758,
+"Reuters|CBMihwFBVV95cUxQUGkxano5a3BWa3htNEZWSzVzc2RSc1IxcVNYRWQ1LWhSN04ybzFVRXhOWm41eUVpOXNWbkJvWFVueGg1UHhMbFhhQzJTanNnYl9jYXFHVkZ2a05vVDVlNHJlQmRRX1B1djFGbmNWa1F2TU1DcFRYaERaakdnUlNBUjZ1Zld0ZGs": 1796228129.3466253,
 "Reuters|CBMiiAFBVV95cUxNaTZzdmRoOWwzdG9TRFZNeEVWS1BDSmV1eklXYWxIRkV0ZkJ3OENab1hSdUlpQVdOR1BXQkVIcHR1UTBOVDVTRUFHWW9OUTZMNS1ELUxQdjlsRThQWjItd2EwMmprVG9JQ05qSElyM0d3SnJobXZiYnJUMHhXeVR1Y1hoa0Jxc2xv": 1796053529.295397,
 "Reuters|CBMiiAFBVV95cUxOOC0tRUJwd0Frenh0VkxTQWRJa29tSm1EZzZ6TllqU0VJeHU4OHM1aUo2X3BVNnNCbFJ4NGVIZ2dRWDMyMXdmcHhsOXNxRWdmTi1KYWN0c2NET3pIVDg5cTdHUUZJSGlZOFVUcmRYSHlKQkZ1TDBFTlN0X2F0TjkzTEhodURfekZH": 1796210142.372519,
 "Reuters|CBMiiAFBVV95cUxOdVdRWHdFWmhsVnBsWXd0RE5sdWtTTDlJN2lXSkxLTnhWVk5nR0RRSkN6cHVZV0pKZ2ozcWM3dUxCNVZUWDdENUpBOENveTROOUxudGpHNlk1Ny1jeTZSLTdINmdlWTJLVm9HWXZ2UU9RbGFaLV90UkFBZl9TLTByblUtMVQ0UTlO": 1795719653.8341727,
