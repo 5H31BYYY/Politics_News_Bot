@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0p1U3RYUERuYkdyd1J6NXdidkh0MDIzLVk4RFJXa1RsZDRqWFhCck1MMzVyYlBlSVNMUF9vQ0t1YnVkcXZlbzU4V1cwNUtFd05zd3NlZGlpSldRcm1HOTUxMl9sdnZCVlpGdFI5U3VmRzU2UHNnUlpRTmVGWmJvSlN4ZWtjVmNNS1U4ZmJFc0RQcWpFZ18xSGlKdXM?oc=5",
-"src": "CNN",
-"title": "Nvidia CEO Faces Capitol Hill Reckoning - Inside Politics with Dana Bash and Manu Raju - Podcast on CNN Podcasts",
-"ts": 1796063625.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNDQUgxS0RFc1kzN19NbWNSYW5ZUFlRcU8zSFEzVjNzY2RHeE1iY1F5Q2tLcm1Gc0E2YUpDVHowdzlBS0tFOWNObm9wZUxZRGppS29xT2RQMm9QUV9NRl9NT0pDTTZubHYtNVhkWGZSMjNfVER1WndVYS1hZXRyQzRYT0stWjlJaThPZGlFQ0I0V0RRME9DTlpRQlJJTDk0UXI3YTl2T2UwSS1Sa3hCRS1IcTJHem11Z3hLODdMeF8zVGlSanYxenZZLUotTVU?oc=5",
-"src": "CNN",
-"title": "The Situation Room with Wolf Blitzer and Pamela Brown",
-"ts": 1796063766.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVNuX3Q3dVpTRFltVTZoMjRidDdReF9PY2lhWjR4d2RNTG5vRTVTVVNvd3VJaUREZnNMM3lNQzJCdG9kekpjZVpUMGVSSG0zTE80bklFb3hMLWlzYzhIbUEwU3RrYk9aRUZCMGJYUy1uNXZqdzVwNmlDcWlMUGZ5UmRaTXhKQmNJNThoSVBWUlNFQm9lRmR2VXM1ejhfb3YxOXJJQ0wxNHVlQQ?oc=5",
-"src": "CNN",
-"title": "Three earthquakes in three days. A seismologist breaks it all down.",
-"ts": 1796063678.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHhLNFVZS0Z3TDhuTUV1NjZVeTgyTHRZMnNFeEZtVVpmczBUcENHQ1gtWUF0WUZmd0JWSkhPTWZLYkhIbXhOeEhySGt6bFFRWUZoeklrNmxnQ2dTMWg0RldqZkI5YUN1ZGJmNWNDYnBCeVM0RDVuUi1fTWJlaV9sU2J0ZDF0N1E?oc=5",
 "src": "CNN",
 "title": "‘This book is how I survived prison’ in Egypt: Abdelrahman ElGendy on his award-winning memoir",
@@ -69,13 +48,6 @@
 "src": "CNN",
 "title": "Why young Spaniards turned their back on the left",
 "ts": 1796067030.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ0hhMlczRkxXc19xOU9YblYyakV2VTFHeHVyT05lVjhMN1ZiNFlqdkxRTEk5LWJvTFZwZEtxTUF0M3RBOG9Td0tiZExQWV9IcDNVcFNVZ1Z4NXRyc2VwaTU1QWp5LXEyTDMwellQMURWdnNjbFBLRGtqOU16dE1VcXBSazdlTGgxYW1HbXRjZHIzNTUxdW1vRnJKNHVpenhCWEg2Ug?oc=5",
-"src": "CNN",
-"title": "Three earthquakes in three days. A seismologist breaks it all down.",
-"ts": 1796063678.0
 },
 {
 "lang": "en",
@@ -3695,6 +3667,13 @@
 "src": "France 24",
 "title": "Politique de détention israélienne des Palestiniens: \"Les gardiens veulent briser votre âme\"",
 "ts": 1796188840.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/asie-pacifique/20261202-afghanistan-france-les-taliban-bientot-ma%C3%AEtres-ambassade-paris-diplomatie-migrants",
+"src": "France 24",
+"title": "Les Taliban bientôt maîtres de l'ambassade afghane à Paris",
+"ts": 1796193602.0
 }
 ],
 "seen": {
@@ -5255,6 +5234,7 @@
 "France 24|58b21e34-eb19-11f1-b70c-5133977fce17": 1795890633.4415402,
 "France 24|58dbc670-eb79-11f1-95e0-3150f1f007f3": 1795915845.995526,
 "France 24|5b27be04-edde-11f1-968e-f3d9b3f4e10f": 1796168726.465735,
+"France 24|5c57902c-ed9f-11f1-b697-53cde7f214eb": 1796193929.3029406,
 "France 24|5d8734f6-ece2-11f1-b0d3-a14d2c0c6661": 1796138128.5850503,
 "France 24|5ed0a01a-ecef-11f1-8701-87484651fe55": 1796073329.2818522,
 "France 24|5f5190f4-e9c9-11f1-92ca-f5b384a18f5f": 1795721436.0730712,
@@ -6469,6 +6449,7 @@
 "Reuters|CBMitAFBVV95cUxPWlNPSnIxb2YwTEVOMjktMmk4V1YtVkU5MWFHQ1BwaWtPc194NllBSmdpRDg3Ykg2RVBFenJCLVF3QVBDS090c1RicHBscV9mQWRWOHdpVUk2ZlVLdWN4ajJJSVR3a1dzRF9walA2NTcwMW1SeFpNdDhFbzVGbVZadUY4QlBXbVpJZEpYMk5QMmFBMjdtWDdTdzh5OTN5ejdDVEdiSHNnQmh4TktwbnFhY3FqSzI": 1795694444.2220929,
 "Reuters|CBMitAFBVV95cUxPZ2hPQWhhdW9HTWxtRndjQkN3aFhQTzhyWV9sQ0NTbHNsRFpINkRjMHhKRGN4QTk1NTJYWU1yVHhmYVJSazJEVGtOdVIzZ2xsNFJFeHF0YXNEbXBqTF94bnBDOEFnMV9JdGRRbWVROFJGRmZISmZWUXhtYTlJTXFFMlBWa2IwdXBfUXY4OENRd2tVeWh0Q1M1OThsMl9kMkVEamJiTjMzdWxwZHRzdlVHYmtwTUI": 1795718728.5446198,
 "Reuters|CBMitAFBVV95cUxPazVtUmdVX21SUkZxUzBrb096M2hMMUFwNk5fV29maElLSENEakZPZ0RNUy16UG1jcVo4QlZqcXA2bDhnZVdBSDNvOUVzUkoyelRiRkpCUFJ4TzMtZTZrRGRMRVJYQ2V2U2swWXVwSDdxYWc5Zkk3MTNSX1lUaFJGZzUyYWFmSlU2c0U2dng0aXAwQW8wcW5WQTd4NXNZbGsxSmYwN1Q3WnczaFFEanpKMklacXI": 1796170526.8477666,
+"Reuters|CBMitAFBVV95cUxPeXo5SVdralJlN3ZQa0JxLVNwY0JySHlMeHFUQ1pOTzI0WWhVQXk0WUFJWlZ1WWJTdlRUZTVRZ1VsQ2VfWHdod0duVmZZLWRhMEtzaFB6VGtXakFRN1pRWFhCZlFuZGx1VDZsSEh6V3p1UFltYjkyNmRnOHo0aUZSNnhic09TUGJQcmtpRXduZjZueVhLQS1kS3R1eU54NG51T0w3YlNBbGQ4S0FrdU4xb2pUWWU": 1796193929.3029406,
 "Reuters|CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY": 1796149849.141838,
 "Reuters|CBMitAFBVV95cUxQTlZ2dnRhOUZHWVVqODNxWWtvUktVam1MWmwtZ3I1R2tuTjlHQmd0QkpRYTRnUEpJOVk4TGdBR2JVQzlpMUFBLU5EUFl0bXdhWmxLN182SENtd3FwY3RYZVZVRDNjemhpM2tZTnBHRURlZVVxay1JVVBhNGhtcDNRRFdBdTJCRG45OVRzRzFOZTAxOUVUcnR2cS1fZW5FUjJ3bjJFWFhHOXhxeWhHVjB1TUFQYmE": 1795632326.5335104,
 "Reuters|CBMitAFBVV95cUxQbjVyNXQwTjNzVDJIcEZYdFQycE9iVlJHeG9jSDcwdEEzM0pGOEhlNXBVcFRnWnlqWjVNUFFsaTNCSml5OEJycHQ5NFMzWm41VnNZYVZXWmhkQzd5dG1DVHZyblFmdjZOSjNsWGljQXNGQ09Ob1gySXNHUTdDVFNaWm9JRHRQRk9DU21temhxNDJpamVaTHdQRFpCZ1VDdUsyNVAyQmV4Vk1oYnVVV3NsQ2NXYms": 1796055329.0242732,
