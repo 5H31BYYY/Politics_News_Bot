@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
-"ts": 1796062559.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0p1U3RYUERuYkdyd1J6NXdidkh0MDIzLVk4RFJXa1RsZDRqWFhCck1MMzVyYlBlSVNMUF9vQ0t1YnVkcXZlbzU4V1cwNUtFd05zd3NlZGlpSldRcm1HOTUxMl9sdnZCVlpGdFI5U3VmRzU2UHNnUlpRTmVGWmJvSlN4ZWtjVmNNS1U4ZmJFc0RQcWpFZ18xSGlKdXM?oc=5",
 "src": "CNN",
 "title": "Nvidia CEO Faces Capitol Hill Reckoning - Inside Politics with Dana Bash and Manu Raju - Podcast on CNN Podcasts",
@@ -27,13 +20,6 @@
 "src": "CNN",
 "title": "The Situation Room with Wolf Blitzer and Pamela Brown",
 "ts": 1796063766.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSm9UZzNpb1JYY0dNRlE0UTQ4NnJ4X09jNUNvOHF1VFZyWGNiZEkzQW1DR1FqaW4xWkdkNm5FN284QW1XUGNqbmJRZjRTdGRHeC1fc2xEbkxaRl9RaEsyUGctdDBKeVNTZjcwZkV4eDV5SENjT1FRSXQtbnFoQlNnLQ?oc=5",
-"src": "CNN",
-"title": "How Spain’s MAGA-aligned party succeeded in the polls",
-"ts": 1796062725.0
 },
 {
 "lang": "en",
@@ -72,13 +58,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZFpUeHlRY18ybWY2aWlGX2RZMEhZYzNPUDZIa1pjVzR0UkxSR2J3SkRWOXZtakZFSUl6SEl5VnVXX1dabW5WaGxidlAzeEM4OEh1QTE1VGRmQTQ3QUVqZUItQ0Y5OXFYYWpWbmRvQnNfdHEzT3FUU0ZtNW5EaHJ1el90Rkt4aUQzblBMLWRfN3hPZXc1LUh1S2NQUFFlQlRkc283aA?oc=5",
-"src": "Reuters",
-"title": "US crude output, oil demand rose in September, EIA says",
-"ts": 1796063222.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObV9WZzBpSFlLVVRLRTBmOERrZENNUGR3VVBlcGRJcVJBWkw5Tjd0ZGM1WkJ6X0l1bGpETzlBV0NyWkMwMjNSTl9ZdDZoS1dKeE9IcU9OT0tidU5OYU9lVVFlWEsxYkNtVkFnWXhkaTBrS0VkMmJHcGNyRVVOZldXMzRRV3VFOXF0UmRlck1SRE90elBQNUU2UERhV0FJNWg1ZTZvNjdkQ1dzdkl2VWxMUXltMThvX0VuemZv?oc=5",
 "src": "CNN",
 "title": "Writing was a “coping mechanism” and “closure” for trauma says author Abdelrahman ElGendy",
@@ -111,13 +90,6 @@
 "src": "CNN",
 "title": "Top Democrat angrily claims Republican excluded key committee from Jensen Huang testimony",
 "ts": 1796068812.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZGd3c0ZkeFROQUgwZmx2ZUZoWGp3UWpQWFE4aDE1dlhiQW44aWJrdUJsUmpieDFPcXpaMU93SFFUeFZMeTlaVlJqS3RkYXF6b09WVHJiTHN0dGJtY2dtaEVFLXVBWFdiREVnZjJzZDFyQi1RZ2ZQWXdVTGhmaHpSd3dUc0lOdw?oc=5",
-"src": "CNN",
-"title": "How Spain’s MAGA-aligned party succeeded in the polls",
-"ts": 1796062725.0
 },
 {
 "lang": "en",
@@ -3709,6 +3681,20 @@
 "src": "Reuters",
 "title": "At Reuters NEXT New York, leading financial execs discuss where they see the smart money going in 2027",
 "ts": 1796179515.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3VPT2c5VFh6YVpONkdScnZzYlgwX29LbnNxeXQzWkN2X3ZfYmFraDJROVh6b3VJbHVxZ1pIMWFzcU80bS1uSk4zbGt1NXQ0bWcwVWo1eklSQlVHdTNHcmZNS1lNVnZObDZFOVlyMFM1b0ZXM0RZekxpT18wM3FZUW1zcmpBRUp3VE5MNQ?oc=5",
+"src": "CNN",
+"title": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
+"ts": 1796187676.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261202-politique-de-d%C3%A9tention-isra%C3%A9lienne-des-palestiniens-les-gardiens-veulent-briser-votre-%C3%A2me",
+"src": "France 24",
+"title": "Politique de détention israélienne des Palestiniens: \"Les gardiens veulent briser votre âme\"",
+"ts": 1796188840.0
 }
 ],
 "seen": {
@@ -4533,6 +4519,7 @@
 "CNN|CBMijAFBVV95cUxNOXN3c1piTS1yOW5yTVpNUmk1eVBOVXp1NFdKMG9iR1VscDRfeFBsTlVCVE9sWnRVMTV6LXdnT2lxSkU0Uk9LTkF3R1V1dEhpazJyaFZSVWptekM5SlVCY08yLWpPeWdET2JvQUxMMEhTN0Y3NGc0bEtWZFB0eTVobEFuV19keEhYM3A2Sg": 1795772728.762984,
 "CNN|CBMijAFBVV95cUxNSFJvYmFza1JfRk9CbGpTSmc5cXg1VnNMeXBCb2JIeVhEc1Bvbkk5ZnV5RmhVMlgwbFd4R0g3YVRRZERfVzJ0Tjh1dDE5N28tVFd4V2tuWndjSVdJMEhKTlhIQkdwdFlKM3FnUGhsbk1oTnZkT3ViVUtBdlRzNXBJWVNvdUJDckx5XzFfVA": 1795705244.6012175,
 "CNN|CBMijAFBVV95cUxNU2lyRWF3MllxM2ZoNUVBNDhDVGFJUkVxUnJ5d2VOZmk3WDVBa2lzV2JtcERodms1MTFBaWhnUTZHMFBueUZEZ3ZFdXNnV0VlNUJrWDNRQ0J3cUhtT3N0cTU4MkhaeVZCUTdnX1dZQkhaVkQxa2JvYjRtb1lMVE9MaFRQM3lmWkpvcV9BRA": 1796138128.5850503,
+"CNN|CBMijAFBVV95cUxNU3VPT2c5VFh6YVpONkdScnZzYlgwX29LbnNxeXQzWkN2X3ZfYmFraDJROVh6b3VJbHVxZ1pIMWFzcU80bS1uSk4zbGt1NXQ0bWcwVWo1eklSQlVHdTNHcmZNS1lNVnZObDZFOVlyMFM1b0ZXM0RZekxpT18wM3FZUW1zcmpBRUp3VE5MNQ": 1796193036.266888,
 "CNN|CBMijAFBVV95cUxNUmt3Q0NCM2NjRHdYdlBVSW1nWGRJYU93eURuU2JCaFFTLUZERjRwVUZtR29fMUU2YVloVURsTHBPa000VW5BT0RxdHZjeTI4aTl4aGtQWjF1Vjl0MXhtdi1ZN3Z4bmg4ODhsaW9uTG9xU1d1TmJhaW13MFBNemFWNG93LWZZeWVLOEZXTQ": 1795788045.424839,
 "CNN|CBMijAFBVV95cUxNVnB6aWpQUDdSUF83SGJGYU9PQ2tpTi1SWVZXMjdteWU0YTJBSllmdnFvdnAtODd6T2k4aE5mZ3hyc3czRE5ka3pXaU9MbkZhT25FdkhlN1M1LUJXWUxVSkszOTZiT3pYeWhLNElEUngydzE3cXdKVHVRdDlWeXVPQ094OWZPYTlEODU4aA": 1796032846.0527623,
 "CNN|CBMijAFBVV95cUxNWHhvQ0kyVUQxdk81NGFCM0szcEU1aS1panBtbU1EU2tIVS1GbWdrNUc5eWxFV1gxbGtCSFRXYXB4bzBUeU9HZEVGQjkxeUxCVi1xNDZHTjQwNWVkTU1DWWtWSG44SHJCWjVqMzdkaHpNWEtueUxEQTdPY3JrVUJHSDJybEV6bU1mcGdlZw": 1795870845.1769335,
@@ -5128,6 +5115,7 @@
 "France 24|06f881d6-ea98-11f1-b446-23caf2bb4eff": 1795810534.8627043,
 "France 24|07fe2702-e9b2-11f1-bed6-9f282ff7b32c": 1795714235.7133036,
 "France 24|091e8b24-ea4b-11f1-a84c-2f5aaf3aceef": 1795796128.231664,
+"France 24|0924092a-edf5-11f1-b6cd-97b15af740b7": 1796193036.266888,
 "France 24|0b5a9c2c-ed32-11f1-94ee-5b8f055ae858": 1796094044.8668344,
 "France 24|0b78b5ba-eda3-11f1-af78-2b1e5a1f42c9": 1796144445.6915333,
 "France 24|0c98afd2-e915-11f1-afee-d9c50b53ea31": 1795642236.7961204,
@@ -5164,6 +5152,7 @@
 "France 24|1ce705a8-e42b-11f1-8759-358ee40aa1a7": 1796062531.7637773,
 "France 24|1dee4e2e-ec56-11f1-b819-35b09f063bd1": 1796001328.1805065,
 "France 24|1dfb60d8-ecc8-11f1-b05d-8f3185421965": 1796053529.295397,
+"France 24|1e0a5572-ee10-11f1-9570-f7c5ec9b1905": 1796193036.266888,
 "France 24|1ee70e42-eb6b-11f1-91fb-192bf6d14f98": 1795898728.3128414,
 "France 24|1f2f8100-edae-11f1-ab46-fb97cef2ef7c": 1796156127.308697,
 "France 24|1f483c2e-ebf9-11f1-bc7f-1d55fe6d7303": 1795964442.2226481,
@@ -6828,7 +6817,6 @@
 "Reuters|CBMixAFBVV95cUxOUGNKOWFPSFotVGNpQ0pSZ3ZUSjFWNnZzNVFRMnFOUmFpaHJsTEJCV24tcEJHNjNBdHVTamZJRURsTUNxWFZDN1dRNlVPRVdwdXl3b3N4RnpOX2M2NzgwMjltLWVHbUx2NXhaRmwtUnJMbUF2UV9qM2pZQVdxcGs3d2I3Z3dBYkI5T21MZ3FiX0lEWlJYQ1h3TU9wYy00UGFSRVZfajEwTWxKS3VVZW82Ny1DNlcyWkozM3EwbWNDT25rWkVD": 1796094929.5883002,
 "Reuters|CBMixAFBVV95cUxOcktmTzR1dU05V25vcEp1N005WEtXbjlWc1RFbkplNV9XMGZNWFZKVkx5SGVUTXlLb041eGY0UlQwNXJna1JPdm1jQXV0T3Bqd0NGMTROSzlBeEhIM3ZJQ3NHYzJsRzZ4WUx5WE5rVTdLS2JPbVJkWklBOXVRa0ppWDNSSlBEbFJaaDJsU2pBcjI3MDFoazhDbG9ZRWZLUk9hQ3Z2S293Q1NTMFdmWm1fR1JNRTdfTHJYNnhCdWV3WV9kMmh4": 1796033737.0218875,
 "Reuters|CBMixAFBVV95cUxPMXpwNGhuSV9ZM3M0Y2piOWVQblA2enVjclVRall3dE5uLV9TbUV0SThZcW9Za3VSaHRBblJ5WXNqU3UxdUZNaVp2UDRyQWNYeGtZNjFnTWxKd2RwYjhTWE50NGp1N2ZhMjhMb0YzVjdHMVZXRmxTdzVYN29KNUZHb1RnTDIwMjRDUUxkeTFkZ2ZPcVh5Rmw4N0ZpZEZ6ZFpVb052NVYwTmdyRzlzcFpZMzUzejhCX3l5STN1ZE1nVjJ4RTg5": 1796120125.9630377,
-"Reuters|CBMixAFBVV95cUxPYXNKWVJFdGJPenhtYnNFM2VnNnJGdUpjaUlfVDMycE9TWlVUOWJwNVNmU0dyMC1OUF90NzQ1TUZwdDlERUc0RENMRU44MVo2eGhsT1V3MTFpLXh0OTM3cW1hWkNZbGFzc3V5WVdFenoxTE5uZkZoaDNXdW41cmFzVThQZnVNYUR2N3hMcE1EeUQ4cGotR3FVYjJKV0FudldtekoyZUQ3b2NlNTUxWmNfODdPd3RHVlNZM2tsYWpwSFVjZGFY": 1795588237.5285292,
 "Reuters|CBMixAFBVV95cUxPbXVaY1ZHOWRzU3RyOWRRU1Vkdk1ndmlVYWtrTFVFeThvUTRSUEcxR01rNDIxYnpVbmNVdDRlQzlHMTQ5UGplM0xZeFpZSTdoazh6b21HNVp1dWliei1LNUg0SWZpaFBPR3RTNGZpdTBFMExuMjZGZGFwU3NqY2RNZm5PaXhIVkxUSHY3dFFxZjN5SGhmUzJjbGxMWUotMFk2ZkFFOXNQXzZoenhleFRTTjZJYmN6dGg5cWlvZ2xRbWVDM0lK": 1796117435.053703,
 "Reuters|CBMixAFBVV95cUxQRjlkX0JTWGVEOG80WjBPTnBfR2paWDluRWFjcWtuYjI3dnFjQlpjRFZEeHM4enZJNEM0a0V6STVLMlpTdV9wUXRPWnlLT1RxYXBLd3VsRXFlU2dVVGR4Z1FXVWdueXdvZUtFbEEtWGlqbFVYdEtVZ0Q1WkUxbjhqUGlrYmVIbmR5b1dDVmtkUXB6M2lZZmtwRGhBZWplcDR0VzJCbDhRdWVQY2dpZ1kzMjM1c04yMllVQzFIRmIzQkFKaGlB": 1795981527.8267798,
 "Reuters|CBMixAFBVV95cUxQcE5way1iQWNCNC1tN18tUGFlMzhUYUxOVjVBMmQwR09UdDZNMnM3Ujd6TUxGdEdjNTlBLTlCLWo3RkZuSTVyZEdaUHNOLWd5RFhqWWVkU21lb2VWbUxxUTlZcFZ5cF9wN0Z3U3pZbE9UM1hQTVByZlNTQ2JDUUZob3dONTRKeDh1QTNNenB2QkdrWWFVTEQ1S2pDdmxCcXBmMU5HOEZzb0I4Y09OTWlCel9WTnQycFN5ZUNiNmE2dUc3UW44": 1796135443.3485963,
