@@ -23,13 +23,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3RNTVZjM2E3WmNKM1I4R29NcDg0UnF2MTJhRVBYWGpVSlFIeEtnUU1wYjVyOUNBclBMbldQY1U1VjBycG9MNVp0VWlBUEEzdkhRUEdOdzM2NklHUmJYaUJuY190MEFRWDRJamNmaDRzQ1dFY3hOZGlJc0hDd2M5aVcwLXZESnpxcG1TdThhRE93WjQtYm1lWFFxenJpaG12b3ZlSDN3?oc=5",
-"src": "Reuters",
-"title": "At least 4 killed, 11 injured in building fire near Spain's Barcelona",
-"ts": 1796194260.0
-},
-{
-"lang": "en",
 "link": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
 "src": "BBC",
 "title": "Judges to be legally required to dispel rape myths under government plans",
@@ -398,13 +391,6 @@
 "src": "Reuters",
 "title": "Indian opposition youth wing protest against parliament expansion bills",
 "ts": 1796212545.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdzhSNVMzUFhKV2NmUm00TGYwMks5WVFhLWtFY0EyVDBpNEdnRzJkbllBR1UyLXpoNnZIcjRDTkQtamFlSlpOSEwweDMyLXNtd1JvWFhEcVQtc1BNRGlkTXdfbXhFdDU0aTVVRjlaM0dLdzNPWWV6ZWh1cVpKcmFOTHhCN0xxcEhYQU12d1VtQlZXQTVjMWptUEpQbktldTRLZ29NRTA4TXJvV1FNM0Y1LVMyVE9WRDFKOTdnVGFBQnR5d2JkTERYSjZVOHVGQUY4WXBoU25ZMkQ?oc=5",
-"src": "Reuters",
-"title": "COMMENTARY: After AI shakeout, Wall Street remains worryingly bullish for 2027",
-"ts": 1796194800.0
 },
 {
 "lang": "en",
@@ -3737,6 +3723,13 @@
 "src": "CNN",
 "title": "‘What was the first clue, Sherlock?’: Sen. Kennedy grills Huang | CNN Politics",
 "ts": 1796323179.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html",
+"src": "Le Monde Politique",
+"title": "Frais de campagnes du RN : Frédéric Chatillon et Axel Loustau, soupçonnés d’avoir gonflé des factures de leurs prestations, placés en garde à vue",
+"ts": 1796324266.0
 }
 ],
 "seen": {
@@ -4337,6 +4330,7 @@
 "CNN|CBMiggFBVV95cUxOVlBZYnJYMEpDUU9XMjZuOXFoSmJBTVV0TE9WUDZCQ2FQZ1NSdHJsVXNLNE1WNVVjamNLS1hqTlVNUTRoNXNqVC15Nm1DLXhrVFBORVBlM21jbGlzdzZNUWJSOU9JU0FxS3pHaFdTNGxIVlB6ODgwbDhBRVhsbTNPdVZ3": 1796058053.9321089,
 "CNN|CBMiggFBVV95cUxOYll2anB4MFRObmxKOEl4Mm9hVG9DLVNCSWdkazFneW9iNkRZTktkeWp5MWRQQXI1Z3hMazBCYW9pOHU1VWlUaWlaQjZZa1lDV0syUXdwYnhRMkVwNktNeHViX093YnhvQ2ZwSzRMdHFRSVR2NlQtdDI5LTVWTFpSMUZn": 1795870845.1769335,
 "CNN|CBMiggFBVV95cUxPMTVpZ2wyeVJ3Z0tzemJGNlhCaWxVT0UtNGNIZUNkaWM4TzlrZWU4YnJjbkwyUl9nSHlpYzJyMlFrYW9IV3ZXRzM3RENMaFdwUlo5Y21HSzJmNUNkcnFmcU9LQktXcXE0TnBaY3pXUTFoUVZRWWxLRTFtMGpZTi1lajR3": 1796310945.2499104,
+"CNN|CBMiggFBVV95cUxPNHl1Y2F0QktzQlVXQlI2M1RkYVJMTjEzd01XZWd4NFhRRDRBcTBGTmJmdmQ4NTNJY2tkcjI4bUczNUdpT0FzdENzM3RmVkdXOVY5bzNFT0NtNHZyTUxCWVJmRTcyTjZZcTdPNU9BY1NCSUE3RjJrT0llRE1fbUhoT0Jn": 1796324449.857178,
 "CNN|CBMiggFBVV95cUxPNVZDa0ZmdFNOVFFzU2tMOTdIaEFKX3BZbUdFbk1LdVg5X1FrRTdURlI5UjhjSmxaQnJZclJJMHQ5QmpQYm8ta3VQMmxwQ2pfLTF0SkNROGtDMGUyS3IyMmhYamxlOG10REZnc2o2c3VST09zZzMyeW96YzF6bURfR2dB": 1796265928.772488,
 "CNN|CBMiggFBVV95cUxPZ2RCd3AxZFhzamVLZVU5cllHeXlpMUpZN3FtcmRyTEVSOFFxQnk5T3IzOThYb240WmNhUFdmMEpMM0x1a3V2VDFpbjRlMXJhQlNVeDVSMEtfSlJFOHowQzc1UUhoSTNhN2IwVzJRYmJJd09UZmZiYVZRY2ZkUUZvVHp3": 1795994126.7933314,
 "CNN|CBMiggFBVV95cUxPaF9EYV9TcTNpVE4zeWhTZmIzenRLYTRVRU1pd2RPNEVfQ2U5MC1WcFROQWpPVlBVdEIwcElPN25pbVd1SzB3WUQtbzBCRXFrYWl4SUFuaU1SRXJhX2VBbHNKS0F4T2pkZGdVZ0JJMmh4ZWFlZUh0S3IzeUMwU3Y1cHFR": 1796294728.7540996,
@@ -5739,6 +5733,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html": 1796175040.0626414,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/attentat-raciste-de-trappes-les-familles-de-victimes-appellent-au-retrait-de-toute-representation-du-rn-lors-de-l-hommage-national_6817893_823448.html": 1796310945.2499104,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/budget-2027-le-senat-se-refuse-a-geler-les-carrieres-dans-la-fonction-publique-notamment-celles-des-hauts-fonctionnaires_6817917_823448.html": 1796316329.1218655,
+"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/frais-de-campagnes-du-rn-frederic-chatillon-et-axel-loustau-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations-places-en-garde-a-vue_6817939_823448.html": 1796324449.857178,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/france-2050-emmanuel-macron-reve-d-un-nouveau-grand-plan-d-investissement_6817877_823448.html": 1796301933.4421597,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/l-accord-entre-lfi-et-les-verts-annonce-une-nouvelle-guerre-a-gauche-aux-legislatives_6817639_823448.html": 1796253345.0008519,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/03/le-deuxieme-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-v-republique-juge-edouard-philippe_6817835_823448.html": 1796282127.8258467,
