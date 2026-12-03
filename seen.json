@@ -9,48 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZlBoT0pDRnpzOXJ2Q3cwY19DVi14ZGJXUHFrNk5nMTVNMkFCeFVEUDhybS1LOFBUaVdGWkRIZGNabUdRYVcxM2hxZWYtcWdCTjFmQlhPZ0tBbFk4YUVMMFlDSVR2cm5fcUhLSnE0VTZ5cVNaY3NPWEE2OFhObUk2b2ktMGtSLWJyUlRvc2U4Q0pYUEdqUGVpb0FJSk9heTAtOGZDYXF6R0tHb3VYeGg4S2lmX0NSQmtUeDRiS091b1ktNVE1OFFkMA?oc=5",
-"src": "CNN",
-"title": "CNN reporter on the ground in Southern California: \"Not an ordinary storm\"",
-"ts": 1796150839.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORXlxRGpWNXduMnMtTVBtOW9waWVBV3BTMVIxaFZqWnRyZ0ZKYmFrNHVmbVdtMkJOdm56SThfRWZaRVJON2ZfTjlOY1FVdDIxaWxMTzNCZ0FpR2pfN2pzR1FtWEUzZnN1X0JDZ1YzNEx2UEttWVZJSFdoU1dwSXpRRzRFa25xUGRyTFVtQXFuakJvUEdqRWEyX1hHd2JZUQ?oc=5",
-"src": "CNN",
-"title": "The Trump family crypto company is struggling. Trump still made almost $1B off it last year.",
-"ts": 1796151314.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html",
-"src": "Le Monde Politique",
-"title": "Grève du 1ᵉʳ décembre : le mouvement s’essouffle",
-"ts": 1796151649.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHplM1pHeFhoT3VvQ01qMGN6UF9qTnhkVEs2WWx0NmN5c2FydzFHZmJqTnVHZ3ZqYmJRMTBoMXFYQVVvTEltcHdxbEVWRXVlcExYZ2IyZnJfaVZVdzdhdUptNkNHYzRyZVdlYzNhTll1anVzWVVod3BYV1pXTF9KdEl4MUc0Q0NDUnZKOVdTT2dTWWJtRVhfZWJWTHBjNDBBNHFoWnB4djNnZw?oc=5",
-"src": "Reuters",
-"title": "UN chief calls for drastic change of course on climate change",
-"ts": 1796150814.0
-},
-{
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/cw808xlmz5e7o?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Welsh government accused of undermining UK-Israel relationship over arms restrictions",
-"ts": 1796150906.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0U1Q0JvQ1JCV05jOWlORzdnMU9HUGZ3N0VFdnZwWFNVcURZLUkydFY1RjZKMzd1bTd6bEVJZ0h3cGcyeHhJOUU0Vk92VVZoMFhJSWtNbm4tUFNwNmlBSGlYM1d3cElHZjBtdFhpMmpzZE1kRmlsU0hJSDc4SFFoazcxYXBjN21GU2JmbFZQMmlQOWt2S1JYdWlCSE5fa2NfQWo3blY3S2owM1p0dlhOSUxkcmtaM2FnSmQzS09KUXh4UU16UWo0NlA1Tk1xc0wxX1NocFdXd0d3dENfRmNOR2EwNA?oc=5",
-"src": "CNN",
-"title": "\"I name, I shame, and I jail\" in my kind of journalism, says inaugural Stringer Prize winner",
-"ts": 1796151393.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPalMycEdDSDlXMjI2VmR0ZE9lS2FmQVdrVl9hR3FjUzVVUW5KRlV0Mm5hbHQ3Um9FR1VDOFVNcVZoRjRDTEpEVk1pckQzY0k2ZnliT0hTSHZCV2ozMGpGTjlGRGtnMnlZV1JHQ3lnRTVzWjNvMWRLbjRKc1ZBQlhQS0x0bWxUeHBYZ29icXRZUXZCcDhxTGJZWnlaSDZkVW1ndnNwMXkyUUVrTUZsVVAyVE80MHR6bktKN21aVkI1RGVfZw?oc=5",
 "src": "Reuters",
 "title": "UK responding to reports of suspicious package at RAF base used by US forces",
@@ -100,20 +58,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWxkVS1DRTNFM21LUHZLdlJlUE9WbjdYcFBaendvNTRoWElMMUJYSUdiT2FIT09yLWJ6ZGlGM3FEMVU2U2lfNXROWnFpU0NWQnFPbUsyMmlSaDd5Nm9WbkczY3BQd3F4bl9zaTJGM3F6MFlvaEV2VEhrT1VpM2lEMzZYb21YYmJzTV9JQmtONmlZcXNVcEZkT0ZHWkpNeWRtRy1KaHV2dXdXY2JZX1NXUXdIRklGQVNQUTVWSHFLN21hRkMxUGM3NHNn?oc=5",
-"src": "Reuters",
-"title": "Paraguay orders arrest of former first lady Leticia Ocampos in money laundering probe",
-"ts": 1796150936.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPal84dXhDRnJpMndkVldUMzl4ck5RS01tSTJKOVFrVWtWbUhUSG1fVFRDSmVKVDdZYTlqQ0FqNlI3MXNMSEFxblNCX1ZKdmVOQWxBV2RWeG5ZOEhkV3V0dnR2V1VDaDdtLWFNbXFubkhxelRUSUxEY211QWZ5eHRVd0lDdEhwWDdkeDVnTVRNUGV4dGRIZ3NqZUZyY19CNUR6RjVUa0tkcWIzY090R2lxaW5Ia0plcno3RnAwMW1hQ0dJaUU?oc=5",
-"src": "Reuters",
-"title": "Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets",
-"ts": 1796151515.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNKOUVXQ0RjMEZWS25JUDFzTVFNTlltVHp1TWJIclNJd3F4MEFZeHBtdVlkT2lsZTNEd2JBYUNnaHh4UWVpSkY5a0J2akp3d0hlT0NMNW1IZHhVRldkc1dadXZvd1YyN1dPOGZsd2FsbkkzLVk3S0Rpd2xHOFJWMlJXLVE3X0dkT1Mtd0lKVFF4WEdrR3YwRFZaZHBBV2pzSUppazdYdUJELW4zRDNRRi0xVGNYT0VOUUgtLWp3SQ?oc=5",
 "src": "Reuters",
 "title": "Trump says Turkey agreed to get rid of Russian S-400 defenses",
@@ -153,20 +97,6 @@
 "src": "CNN",
 "title": "Schumer Wins Another Term as Senate Democratic Leader",
 "ts": 1796155168.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPek5yT0dCMUdySzhJYVdzVXlQZ0o0cWcwT0p3RmFHN3hKaXh1X1lmSlh4cWpjQkFfTTQxbE9mdHB5aC0zUHpqQWtxU28xdnRuVTM0X3Y4TWlZUHVmWnIwMVNGSVo5WjFnazNoVFdrZ3lRSzFjNHZYSEs0dl9yUUJjclUzdTk5bDB6SFJPTjlTMmF1R2pWVW53aWlKWnNSY09YWUJB?oc=5",
-"src": "CNN",
-"title": "The Trump family crypto company is struggling. Trump still made almost $1B off it last year.",
-"ts": 1796151314.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWm5zN3RwNHI0SFRvSnBoSjFJVGdRRzkyMUstX1REbDZQZ291NGVkZzBFU1NnRWNQU1luWXd2Umk1TGlyeHQ5SWQ5S3lwYVYtMXJicFRuLV9BZWFvb0ZWbzhEWjBFMmpEX08xQnFjbHY3OU5KQzVGZndTSXlzbTRpWWR1d2U2QmVkNzRnM1Y0cEVDdV9yV2ZCVzA3UQ?oc=5",
-"src": "CNN",
-"title": "‘The days of parachute journalism are over’, says Ghanaian undercover investigative journalist",
-"ts": 1796151525.0
 },
 {
 "lang": "en",
@@ -342,13 +272,6 @@
 "src": "CNN",
 "title": "Vance: American people ‘smacked us upside the head’ in midterms",
 "ts": 1796161800.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeU80Z3RwYWhTTXYtUkxMX2FFZUZXUzdWS2QtQlNueFQyZkVuLUplcFZ6MEJ1MVlqeDVTVGhucVNDb0x6RHROUWZkZ3l3bDY5WTF1TVkybzh1TXJUZEhjSVNuWENDbjhWWUVTYVNNRE5HYUJiVHdfVWxWTnV6QzN6N3RneXVvT09nUXdocFNtaUFnOVllRHp5U2ZnRHhtRGZyYjdQeFF3akNfeElWSWMzUA?oc=5",
-"src": "Reuters",
-"title": "US Army agrees to delay resumption of Washington-area helicopter flights",
-"ts": 1796151600.0
 },
 {
 "lang": "en",
@@ -4884,6 +4807,7 @@
 "France 24|0aa94b84-ee63-11f1-a1d2-23b2d38bd2f3": 1796232639.3617857,
 "France 24|0b5a9c2c-ed32-11f1-94ee-5b8f055ae858": 1796094044.8668344,
 "France 24|0b78b5ba-eda3-11f1-af78-2b1e5a1f42c9": 1796144445.6915333,
+"France 24|0cd10d04-eec0-11f1-b648-49b557369c94": 1796281248.0164294,
 "France 24|0d2730e8-e99e-11f1-a3b4-2f0f840bc9c7": 1795701644.144846,
 "France 24|0e057e8a-eb69-11f1-81b7-7164d6382f12": 1795897833.598591,
 "France 24|0e8689c6-eb7d-11f1-817e-55c04a5d392c": 1795915845.995526,
@@ -5058,6 +4982,7 @@
 "France 24|72caa8d0-e9bc-11f1-bdf1-d77e72ab08bf": 1795770932.1466296,
 "France 24|783966f4-ed76-11f1-a5fe-336e424ad8b6": 1796124645.7365594,
 "France 24|7867fb14-ea6e-11f1-b10d-a5f7e30cd51e": 1795791642.052758,
+"France 24|79b14370-ee67-11f1-af8d-69bdc3249004": 1796281248.0164294,
 "France 24|7a1250c0-ee30-11f1-9098-472349b8fee3": 1796205640.5561144,
 "France 24|7ac3e608-ee3c-11f1-b9dd-f13c56cc2c71": 1796215530.5559921,
 "France 24|7b03c0cc-ee30-11f1-8826-972d38121974": 1796205640.5561144,
