@@ -16,13 +16,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzFIRVhYMWVMMmJuQVlpd0pNV0duTmNPbzRRSU1melNOeV9CcGNlb05PWEZwX3psMW9FXzBpa193cVVVV08xY2JnbjJ0VWJENFptb1VQbDBFMUpGVi1qYVEyLWFyTTNZalNFeVdDams3dEpqN0xzeXFkRWlKNUg4MGM4TDBLM2YtUEtOWVozQQ?oc=5",
-"src": "CNN",
-"title": "‘It just doesn’t hold water’. GOP lawmakers skeptical of Jensen Huang testimony",
-"ts": 1796233294.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkxwOHMxZXpLcmNkVnl3UGhnd2c4ZjBZUFBXbElWazNBblNPa2Z6aHJyX1I1a19QRDI2RDVYOVBQMTJFRVNZRU1oZERxSDEwazBfTUtRbWVpZEZ4UlBqWUxDN3EtNlZIaFR1V2thZVJkVC02bTNnVm94RS1Ld001V1hIS01aTm96MUpsMVppNlNrQXFDUTBpRnBnWGJtOFU2V3BFajJYRWxkM0FCNHNTNWNOdG5jQQ?oc=5",
 "src": "CNN",
 "title": "GOP Congressman: ‘How many more Megaspeeds are out there?’",
@@ -160,20 +153,6 @@
 "src": "CNN",
 "title": "Rep. Himes speaks about one-on-one meeting with Jensen Huang",
 "ts": 1796240820.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEVVMTFSdWdiTDg5V2RjTDJYbnEtRnBialBCcUhRRFlWLWpDNjMyQVRtQXlmYjh1OEpIZm9pUEZaRUprTU10RWJfY3JGVHJxdDFHQ0JUVlVaN1RWQ1JraThhVEd4eEdtS2FlT2FJamxLd1NnZVhCdm54SVVicFFBNjVUUklyN3RWSDRlS0tNQUNaaG5Na291aEk3OU5KUVVHd3VNcXNRU3RRQk1hTDA5eEVPVFMtWXBHUE8zbzF3RE8?oc=5",
-"src": "Reuters",
-"title": "How Ford's investigation into SUV exhaust defects unfolded",
-"ts": 1796232734.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdm52ODBXZXUxaEs4LXo1ODlHWXVMN1ZwQmdsYWQ3QzNnTDdKWnNyMmo4cVdKdGgzUC0tX2JqSFQ4M1k2M2pjTUdUcWxuQ2o2djN2dE5uWTI3aGNwZjlFbDJjdTFBcXVJU2FTNE8wYjFqVF8xcjFHNTY3OE1UNERVamJZcE9VYlk?oc=5",
-"src": "CNN",
-"title": "How Warren Buffett changed the economy",
-"ts": 1796232932.0
 },
 {
 "lang": "en",
@@ -3464,6 +3443,27 @@
 "src": "CNN",
 "title": "DoorDash says customer data exposed in AI-assisted breach",
 "ts": 1796361403.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlZNd1RmckFGUElNTkV6ZVVvV0hENDhTZVpMR2REMHU0cTRMQXl1cktDY2xUcndPd21HYjJodF9WZ2F3ekcwT2syaUlzeEF4TGhxNVppV2VBeFN1V3VmQkJkU1J1NkZjQ2VXdUNQV1NTLXBKWGZUQ2lMZ0JnTV9Cb2s3OUxWYlk?oc=5",
+"src": "CNN",
+"title": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+"ts": 1796357760.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+"src": "Le Monde Politique",
+"title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
+"ts": 1796362203.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YcEwtSTZuanlscWd5bmZCd0dkZ2ZqOXI5TGNMR21lTndES1JNSWNhNDBkTVRacFJDMTUwaEpwSUh0Tmo5NnZnNnBzVXdCOE9uYmRud09PQ2N6U1Y5SEFFcm5obTBJUllSb1V0emJOcGxFaE9GalVTdzBR?oc=5",
+"src": "Reuters",
+"title": "Former FBI counterintelligence agent weighs in on Nvidia trial",
+"ts": 1796362328.0
 }
 ],
 "seen": {
@@ -4206,6 +4206,7 @@
 "CNN|CBMihwFBVV95cUxPMHlzeU9PRWQyU2xNdGtIVVhSdEZwRFVIcmpKWThVSEYya042Sno5Q1ZQNTZ1QW1EcVlrTTBIUWYyU2RpRUg0al91Tml0Wlk0cmVYYjlNWkMzaDdGbHVSQzdpRkxlMlQwVGdXQWRXTHlrZGJ1R2NaaXRmSEJiUWl0SlZ5VFU5Snc": 1796238048.6533349,
 "CNN|CBMihwFBVV95cUxPMkhCbFlMSUtFSGhfLTJ5YnNpVk9uYXA4WVZqZW1qZ19CNjJBRU5zbF9tR0tDdFU4NlhqQ2R0NjlYaUtHdllVNjZscjhTRnkwbUxjSW9PMTNKUUFWN1dWbE9GWHZicDFVX1R2em5hejh4bHNlQ2FRLXRRRDM0eWpDdzhGR3ZPdXc": 1796028333.631232,
 "CNN|CBMihwFBVV95cUxPNjVYV2ljTVRSMUtqYi0tc0R2NHA3cVZJNFJ0SHFDVktaY25wcFNNN0xUc3lTNmJRazVqeW5Rb3ZSZTRiRjZWMFJPb0ZEM2lIWFRIMDRhcGl2amJYSDVOby1oeDhrZkU1NVlCakpxYzVCU0FaaTh0WlppS2p4enI5amhkSy1ud1E": 1796038237.9575977,
+"CNN|CBMihwFBVV95cUxPNlZNd1RmckFGUElNTkV6ZVVvV0hENDhTZVpMR2REMHU0cTRMQXl1cktDY2xUcndPd21HYjJodF9WZ2F3ekcwT2syaUlzeEF4TGhxNVppV2VBeFN1V3VmQkJkU1J1NkZjQ2VXdUNQV1NTLXBKWGZUQ2lMZ0JnTV9Cb2s3OUxWYlk": 1796363125.6021204,
 "CNN|CBMihwFBVV95cUxPRGRvc2tEOXZVU1dqci1fYUhQNlRxZDZmZlIxVUhkcmNSSXNtaS1VSld5Vkw1SnhBYjN4MGFxYzNsNnkyd1E0Qi0zRUpDNklSbU94VTd5VDJtSjRIOG5pTEpONXl6dWlhWk90M1ZpckpuS05YMTFQVjNYaWpDZFpuYi02SlhSWnM": 1795971642.469104,
 "CNN|CBMihwFBVV95cUxPSlFaMGJ4T2ZkeFFfa0o5QzdiWlphenl3SkJHekV2Zm1TVWw1QVV0Tk1BZjRLc25CU2ZjX0VDeGZSRzNxckt5ZTR4dlQxeXpyWmN1RXU5eUVGQ2J5NVY1eFRBV3lwaXA3WXRfaHRwbk8zalcxWlhqd2ZNXzJxSkdVLUpETUJ3VlU": 1796028333.631232,
 "CNN|CBMihwFBVV95cUxPSlpNNWRWRzVtdGU0UDUtMkppNXN1VmVURkVCRkVzOHBaNDNpTXB4YUpoLXpVdzYtcFJvMUI5WERBYlNfZFI5VU5yd3hkajVObElvbWxxdkNKdEZTSDVRQkdVVGtMcmc3ek9EaXNSQi1USlJ1X09pRzFsVFRSZ1VXaU1TWkFUN0k": 1795769125.2778373,
@@ -4728,6 +4729,7 @@
 "CNN|CBMiqgFBVV95cUxQcWlPZ3l5aVp1ME1GbWVwX0I5cWFTUjlZdlJXYXpXQTgydklGUDRSaEkxdmxvclJyWDhsYWIwR05FZEYwZHBuZ3FkMVl2ZHFOel9mUE9Qb3ZPSm5fdy1SZzZqenhtb1FtenFOanQzU3pmV0pNM1lfRDNrTnFjS3JldnB3dWdfdGs1T0RlSzUxbW5nRG05LWRUUWs4dTg2bE9oSzlhUlU3aWctdw": 1795855529.6441088,
 "CNN|CBMiqgFBVV95cUxQdG1OQVgtaG0xS0p4cEdFVFlJVURkU0taOHN0RU9pZUZpZkdEb29SVzBCc3c2YVlvMVhqd2RaZ2JtNTJ5ZEJXRlRoUVpia2ZZaENua1BUQXl0N3N1cFR4dWhuSWdRUXN3SWJfbmJZaUgyOV92Q1hyZEpWSHowNTJPZEFGYlcyVk1LTzBBSWV1dkg2WXllVzIyaUZnXzlYbFNDYjlxODQ3d0ZDZw": 1796279438.4613397,
 "CNN|CBMiqgFBVV95cUxQelRQRFFOckk0d19iS09PMzk3SmpmSWp3bGdqUUxXR2pMcDF2S3UyQUZfeExyYlBsNXQ5WVJWVXpVcWloMFZNLUg1aGhjSGJZbUp4MnJDUXEyeVVsRGFtaWgzU0h1SkhINXZXQjI3Zl84Wm1qV3E2X1dsX2ljcXZuQlhHcXc5M2Y2RkF1cUs5RXBGcWtSTVpEQlFoM2V5STVJNTkzbjBTdGtHQQ": 1796107530.0101461,
+"CNN|CBMiqwFBVV95cUxOOHZmQ3BCR1R5YTU4ODRtWG1WLU5sTnBKLXp0d3dyNGQxYVZqd3BYNnZCOEdVcHJuU0s5YzFTVk1qMWlLVVIwR1A5RkltTDBzblRJOE5aTnVyeUlOc0xINGVEd3g0aVhqSGxyZUYwQ3dZbGl2MWhqcG5qVWhqYWdiNkJIVGpwME9NQ1htS1hNOW5OZmFCZFlqNnNQVjVHNlFSOGxzSEY1WTFFX1U": 1796363125.6021204,
 "CNN|CBMiqwFBVV95cUxOQW9lX0NsdFdxcElDdFFEM1h0U21tT2U3ckZuMk9XU2FlTXQ0TXZneVpWMUwtSkdiQ3JHTXRfbW9sX1BzUnVvZm1QSmtrZGRuM0ttYUxMS1pmd2ptTndrekwySDg2MEg1TzFzU0Y1b0xBTlZZMjlxWG92MjVIc21JdHZILThxRTVGcXQyeDA3Tnh4XzB1bUVrZmRGNE04SXdMc1NOU1RUUy1sbnc": 1796200234.2480934,
 "CNN|CBMiqwFBVV95cUxOTmFNTzNjeWpIay1kb3o1V05ENzFobUt6dk4xNFpMRmNrU2FhSl9MMGNtWXZfSE41RTcwcnIzV1FQVE5COUhndk1HaGozV2Z5Vzl6RDlmVExPeWxuOGtoZGRDWWFxMmNCams3dFdWRnkyeGV6RVZOTHhaWENaV2lTZ0dwYWpEX24xWG16NGZ5WmNUc2tfRGRpOWdlZ3lUeU43WjMtZzFrYUNxY2c": 1796304644.5301988,
 "CNN|CBMiqwFBVV95cUxPVmFBM0tfcWVWMlRBbExvZlV0a1loY29hLW9DblcwRUtMYmZBek9lLUtDX1pIV25hc1pvZEd2OWo5MTFIQ19rMDlsUlpVSmNuY0ptNkZHRlBUUWszbUU1dVNYSFZWaFk2dDI5WTZpRHc2NnhNVUhrR1RQRUI4ZzdQWlVTZkZyWUFVcUljVUJNa2JlUHJqZEtpVzl4UTU3TktWb2xBQ3JnZURfLUE": 1796292930.802128,
@@ -5370,6 +5372,7 @@
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/03/magali-lafourcade-secretaire-generale-de-la-cncdh-imposer-aux-associations-une-obligation-de-neutralite-politique-revient-a-remettre-en-cause-ce-qu-est-une-democratie-liberale-et-ouverte_6817822_3232.html": 1796274927.7722363,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-ce-serait-un-recul-democratique-que-certains-videastes-par-crainte-des-sanctions-de-l-autorite-de-regulation-des-medias-renoncent-a-parler-de-politique_6817855_3232.html": 1796292930.802128,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-la-dangereuse-trumpisation-de-la-campagne_6817852_3232.html": 1796291129.0528362,
+"Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html": 1796363125.6021204,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html": 1796359528.3815753,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/27/en-espagne-la-gauche-regionaliste-espere-avancer-ses-pions-aux-elections-legislatives-du-29-novembre_6815817_3210.html": 1795767331.6986806,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/11/28/a-berlin-jean-luc-melenchon-se-defend-de-germanophobie-souvent-nous-sommes-jaloux-mais-nous-ne-le-disons-pas_6816060_3210.html": 1795841127.2020931,
@@ -5580,6 +5583,7 @@
 "Reuters|CBMiXEFVX3lxTFBCdUNLTlAwYlpDUkdGSldzTVh4ZlkyeVE1SEs4MHg3N2JRMkVlM1dVRkllNi15Skhwd1p2TFRkaEVUQ2x3Tk1sWmkxQm00dWROUU1GNkpSWVI3cVVJ": 1795843839.446739,
 "Reuters|CBMiXEFVX3lxTFBEblNmcG83MVRDSW1UTjRWWTZ0MnZhakRBNGRlSUx4dnV6MXNSdVB2RjdqR0wwSS1LQjdnUENab0hEdnVzNklVb1VxSTN1M0xDTmlTLU9MME5ybEQ3": 1796192127.1033108,
 "Reuters|CBMiZ0FVX3lxTE00WmFqZUFrWDhJb2ZlUmlZSGh2QjVDdVlWcFFxU2pyVm1rRk1FYVl2N09kRnBZb3h0QUk3UmJLd1dieHZIMEc1aTJ5QVVUUU5yV0Jwa0ttVWhOUnFaWDM1bDEwbFhHWEk": 1795970727.502502,
+"Reuters|CBMiZ0FVX3lxTE01b2dza1ViS09BMHhOYmJuU1NsRXdUTFJxNGxDLTVzWTQzTkZaNEc4b3dKZUpfdU50RXc5RzBzMTJrSnNSN3NPMVJzbHRNMDllOVlSTkFKc0FpVFNEQUVhZ3RtUU0wdHM": 1796363125.6021204,
 "Reuters|CBMiZ0FVX3lxTE01bkFGRnoxNVlaTHAtUS1WNFZJY204c3ZFYWVteXRBMmFZVVl6UHpoVjRiblNKX3U5UmJNQXd2U0k3eUVoTnNRajlBaHE1T0RfX0t0VmZiX2lscTU4RFAyNEx2Q3BkdFk": 1795767331.6986806,
 "Reuters|CBMiZ0FVX3lxTE0xRGRwWjZGTDNXWE1rbmZjdnRxZkRzLVl1N3lqc1A2MzNNV1pyWmdqWGFHSmRIcjNNemxrWldfR2xMdVdDTENoQzNieTI1TzlTUURELWZVaDA3eTE2eUIzOTU5ZUpjQ0E": 1796102134.272155,
 "Reuters|CBMiZ0FVX3lxTE0yR1FjU2Z5VlRDYXVDRU9iQWhWVk53Y3EtbHhIRkc5SWI2MHQzMnR5TUNmVkxfZFluOFlnY0tGZGJGWFJsUHVQTFFlSDZTLWxMR09kb0trZUYzb0U2WmZreGM1cmVNdGc": 1796251530.5393028,
@@ -5786,6 +5790,7 @@
 "Reuters|CBMiekFVX3lxTE84Y2pEcHRqTlBoNV9HbGoyUzFzUzlBeHZKWkFBUTZ5Rm4xQll4YjZGTVhqdXhFeGJPQy1pUUNWaEI5bXRwaWxUTjJpZlplZmlqUEQydy05SHEwaGJJOE5pZVRVVXo4aWNPWFgwelc3Rk1ZU1F3ajUxTlR3": 1796278529.463499,
 "Reuters|CBMiekFVX3lxTE9CeXAyUXk0LXFiSHJxeFpmODIxWHVDWlJWM3UwWkh1M2FnQ1ZKa2k3cVBPSURiZURaZWhDeVdIT1k1LTdZWnB6WlMtOFEtdDFub0QtZDZ1dHJtdjhiNUR2OUtRbDhzZzZwMDNJVTVlS1MxMjlKWFBqQ2pn": 1796092238.7716568,
 "Reuters|CBMiekFVX3lxTE9XQlpGMzdlYUlTWUQ1ZGI0WTU2eERGOTBHdm5RemoyVFhJQkg4ZmhVWGJvQWo0X1pZRTRFTlU3SGd0UzFCYlA1TDBwVVQ1VmJvbmRqa3VwNXNoOHhYQk5PNjY2U1hJS2pRQWtuZXpoajl1UG90X0NQYmdR": 1796090441.9358606,
+"Reuters|CBMiekFVX3lxTE9YcEwtSTZuanlscWd5bmZCd0dkZ2ZqOXI5TGNMR21lTndES1JNSWNhNDBkTVRacFJDMTUwaEpwSUh0Tmo5NnZnNnBzVXdCOE9uYmRud09PQ2N6U1Y5SEFFcm5obTBJUllSb1V0emJOcGxFaE9GalVTdzBR": 1796363125.6021204,
 "Reuters|CBMiekFVX3lxTE9fYWNHeGsxRGpzazZYamRNM0lOemNqRzMzd01CMHA2amthVTJlLUJockxNck93WVRjRm4xSUVKS0ZBSXlvNWF5Vjc0NHpwT0xNWlh0MjdEdGFxaDctUlE3X0dxZEg5RzFINnFLRlBvQU13LUZLZzRNNlF3": 1796258728.5607584,
 "Reuters|CBMiekFVX3lxTE9hTHI2MV9Jc1dBRm1oUjFNdEtUMzBLclNZS1ZGcy14bXZlQTdldFJWTGZMSFdDc1JibW45V3N2THRWaTNoLU9DaG1tWDBST2UzUTA1LWp6Z3I4Zm5zVlJXbkd0SngtZEItSEdEMF9pTXJBQTMyVm1oVXVB": 1796253345.0008519,
 "Reuters|CBMiekFVX3lxTE9oeVgwU19KVExQZ0Vma2Z6ZjAwZVZ4WE5LNnFld1NOWW1FblFiRXNXV0VseEQ4RkJpanlHc2xwd2JzMTVrQVE0bWxlM2NFdTIzcldPelV0WDlWeS1UUHI3enl2V01iTUJmNzZWZVloblRvam1NeUVCYUJB": 1796001328.1805065,
