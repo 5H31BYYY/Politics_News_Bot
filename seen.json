@@ -9,34 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDY3UGZVYWhIdXlWX2ZqZ1BoTGh1d0xldzU0dHM3eHRlSmF4RWVLRFFXLUpCN0ZhMlBTVWNtaFlzLVgzaXp6aklYbVQ4ZC01SmNPT093eG5PYWpHTDNwRkhxMktmS1RoNzhOQThuQy12WnJzSVJtY2NLSTVSeFhTOXBxREJnZ1B0WGIwVVFpaUY1d2NKcDl3SEFnR2I4YXE4LUR6eHluVW9PSW14NkRPMUNoQUdRLVZ2eFNldA?oc=5",
-"src": "Reuters",
-"title": "French election frontrunners make Germany a campaign target",
-"ts": 1796296663.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/international/article/2026/12/03/espagne-droite-et-extreme-droite-ont-entame-des-discussions-pour-la-formation-d-un-gouvernement_6817867_3210.html",
-"src": "Le Monde Politique",
-"title": "Espagne : droite et extrême droite ont entamé des discussions pour la formation d’un gouvernement",
-"ts": 1796296875.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0t5aEp6Skxka1VhOWV6cS1TTjFURm5yR0FEUlhQUzBkRU9nUVI5VTJFbnlpYjdOXzVWTG9jbWRPWkJKc1RSMVlxSi0yWDBod0s5LTJlalRfdXo2SUZxX09fWGRFVlNGYnhFYlpCdEl0ZW4tdVA1NWlZakoyMTkzdGd0X0VpcXZvbXRXYw?oc=5",
-"src": "Reuters",
-"title": "Poland detains teen over alleged bomb plot",
-"ts": 1796296879.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/actualite-medias/article/2026/12/03/jean-philippe-tanguy-compare-a-un-rat-france-inter-rappelee-a-l-ordre-par-l-arcom_6817868_3236.html",
-"src": "Le Monde Politique",
-"title": "Jean-Philippe Tanguy comparé à un rat : France Inter rappelée à l’ordre par l’Arcom",
-"ts": 1796297074.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0V3eC1UV2I0cEM1LXJGdy1LSU1lN0RVWkY4Nk53TnFsbVZBVW9GMHRqV0JXU2NhUG96UUNFdE94cnYwZDl0all2b044MFFiZ0dKeFJyUTJfT0dKSWNGbXlFTExxTF9LcU1IMjluX1FRcGZFVjRfenNKcXBIZ2hkYks3S2QzYmcwOFNYUm9VYzRFVHpJcVVpU2hpRlZOZw?oc=5",
 "src": "CNN",
 "title": "Transportation Secretary Sean Duffy: FAA needs to do a 'better job' of oversight after air traffic system meltdown",
@@ -3821,6 +3793,13 @@
 "src": "CNN",
 "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
 "ts": 1796425555.0
+},
+{
+"lang": "en",
+"link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+"src": "BBC",
+"title": "Mayor Luke Campbell quits Reform UK",
+"ts": 1796426372.0
 }
 ],
 "seen": {
@@ -3878,6 +3857,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/ck8dvyyvneplo#0": 1796206528.3618932,
 "BBC|https://www.bbc.co.uk/news/articles/ck8dvyyvneplo#1": 1796282127.8258467,
 "BBC|https://www.bbc.co.uk/news/articles/ck987p066nllo#0": 1796406327.4708319,
+"BBC|https://www.bbc.co.uk/news/articles/ck987q5vj585o#0": 1796426902.6004775,
 "BBC|https://www.bbc.co.uk/news/articles/ckd71z8xzewpo#0": 1796323527.8638496,
 "BBC|https://www.bbc.co.uk/news/articles/ckd71z8xzewpo#1": 1796406327.4708319,
 "BBC|https://www.bbc.co.uk/news/articles/cke893p1zz86o#0": 1796000441.2604787,
@@ -3885,6 +3865,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/ckg5rmydde2zo#0": 1796148927.7905052,
 "BBC|https://www.bbc.co.uk/news/articles/ckg5rmydde2zo#1": 1796219131.6228142,
 "BBC|https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#0": 1796387448.4165707,
+"BBC|https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#1": 1796426902.6004775,
 "BBC|https://www.bbc.co.uk/news/articles/ckp80j72nry5o#0": 1795959928.952675,
 "BBC|https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo#0": 1796220931.0694726,
 "BBC|https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo#1": 1796320843.6288948,
