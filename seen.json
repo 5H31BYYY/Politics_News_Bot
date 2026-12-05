@@ -9,20 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlM4SkFGQmdTVHFnaE9EUzVYQlRYMTdmSEtXVExJcEU5bk1wbjZkUHc1dzBhYXZnVXE3ZkNGZmtIMmh6LWZQNG82bjFuSWdVNlJsdUVJNU9WR2lYRHpoMDdsZVQwQkdBRHZXdkhSc3V2MFVUNTZlc2ZQRU04MTlsYjc1ZGRWY1NxNlV5SVVHcXg5VlJMX1FXOXFNOUhVMWJhY1F2ZmlBZ1JvV1NkTWJhU0lLMjFucjNVWGF1SWR3?oc=5",
-"src": "Reuters",
-"title": "Philippine Vice President Duterte set to take the stand at impeachment trial",
-"ts": 1796335568.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNVFKLUtLSnJmblRvakR3NEdxc2RvYTNIaDdDaS1wNFZfdUh1ZVk4R29SMmlGekZ1ME9ldlNlQWgtdHloQ0J1M0s3MXowNkF3ekxBSGJSem9BZmRQa3B0djJDRm5pVi1NaFFuVnVlUTJSajJQeV9HZlhQVjFCdXU5UGIwV1IzYi1WN19TMDdKTGZCWVhzeXQzOWNoT1RXWDVBdTFV?oc=5",
-"src": "CNN",
-"title": "Nvidia is not a sex scandal — it’s life or death",
-"ts": 1796335800.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkhPQXRMLVZNYmV4cGRTRXp1NW9vMWNBYVdneU1ERzlwczNxM3hHTlV2U3Y5MUV2NkxUSVdMZGtGakNGNDdwQkpPczYyVGYweXByenpEdTBRUlBQMU5OOUtMRnF4bk84MFlzUERiRXJHaWNRUkFyaS1GLXJHV2VGVTZRWlBtUkNCUlJjTlZQMmlYenc?oc=5",
 "src": "CNN",
 "title": "Longtime NPR Host Diane Rehm Plans Medically Assisted Death",
@@ -251,13 +237,6 @@
 "src": "CNN",
 "title": "GOP Senator: \"I think there's a good chance\" Jensen Huang lied to Congress",
 "ts": 1796351869.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXRtY0JNVmltenBuOUxFdi1zXy1PNUhBcG5LanhDMEJXa0xrZkJRS1pxR0pZc1RzZThlQ0l2MFh2VXVCOVZROVlBMTIyWFVqSWtRYVQ2N2trN2pLcmJ5NzBuZ0NfaGNNZkJPZ0VlYWF5VXZJbEJ6a0cySU11d2pETDdoZGZaanVIUUN3aUhjZDB0alFaakxFQ0F3?oc=5",
-"src": "CNN",
-"title": "Inside the Iranian school turned into a memorial after deadly missile strike",
-"ts": 1796336100.0
 },
 {
 "lang": "en",
@@ -2995,6 +2974,27 @@
 "src": "Le Monde Politique",
 "title": "Face au racisme et aux discriminations, affirmer la fraternité",
 "ts": 1796463904.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/idees/article/2026/12/05/les-municipalites-qui-destabilisent-ou-detruisent-leur-mjc-decident-de-se-passer-d-un-outil-de-cohesion-sociale-pour-leur-population_6818542_3232.html",
+"src": "Le Monde Politique",
+"title": "« Les municipalités qui déstabilisent ou détruisent leur MJC décident de se passer d’un outil de cohésion sociale pour leur population »",
+"ts": 1796464810.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg?oc=5",
+"src": "Reuters",
+"title": "Four killed by Russian attacks on Ukraine, Zelenskiy says",
+"ts": 1796464812.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdzJoMWhVbVZQd2l5b2JVYnN1UWpHRF9ybEV1QXQyNm5mVlNXYjBoSVRtd1l5TEQ0M1k5c3R5SGJITUs2RERfQWhtZFd6UndHdmlxQV9jSEZxUm9IdlJLZXVqdjdFTFBnZ1BhUkZVdG1yVktuS3JZZDZ4MFc5X3pWM2RXQWR3S2tTRXp0bk5hQWZwWVE?oc=5",
+"src": "CNN",
+"title": "Was This Mom in Iceland Responsible for the Uncrustables Shortage?",
+"ts": 1796465061.0
 }
 ],
 "seen": {
@@ -3981,6 +3981,7 @@
 "CNN|CBMikwFBVV95cUxPYkhPQXRMLVZNYmV4cGRTRXp1NW9vMWNBYVdneU1ERzlwczNxM3hHTlV2U3Y5MUV2NkxUSVdMZGtGakNGNDdwQkpPczYyVGYweXByenpEdTBRUlBQMU5OOUtMRnF4bk84MFlzUERiRXJHaWNRUkFyaS1GLXJHV2VGVTZRWlBtUkNCUlJjTlZQMmlYenc": 1796337034.9174461,
 "CNN|CBMikwFBVV95cUxPYnJwMTNNYTVvdnJ1UGh6OXhoQVhya0o0RTVCZ3IxOVYxeDhGMk4tQmxjRnl5VzU4UTMza2F4VkxJOHNhTVhMMEs1b25kOXVhN0tucUcxYUlLZFJ1MkRDWDhTdEx1aXdqb2ZINXJ2WVpDRXFBWHhOdHZ6NmExQy1hQTBaTGpNR3dwYzZiSWlfSk01a1k": 1796301040.061978,
 "CNN|CBMikwFBVV95cUxPblF5d1BLZ3J3c19kLUZJcGpOOXJGQTZmSXJxUVRXQ051SThCaDNKSDhIMDBBN1pmR05oVWdHSm4xWndoRlFwS2JqNHctY2M1VDBjaEI2NFF2akprYm9ReGhVS3VRaGRKWkQxN0lvWHNNbnBTNENUQXd5eFNYd1lYcEs0bHpGd1ltaVFvMEQ5bTA1Mk0": 1796220052.3323019,
+"CNN|CBMikwFBVV95cUxPdzJoMWhVbVZQd2l5b2JVYnN1UWpHRF9ybEV1QXQyNm5mVlNXYjBoSVRtd1l5TEQ0M1k5c3R5SGJITUs2RERfQWhtZFd6UndHdmlxQV9jSEZxUm9IdlJLZXVqdjdFTFBnZ1BhUkZVdG1yVktuS3JZZDZ4MFc5X3pWM2RXQWR3S2tTRXp0bk5hQWZwWVE": 1796465725.986942,
 "CNN|CBMikwFBVV95cUxQMW44WEF6azM4UzdZU0NrX1ZDQ2VWazJ6NTAtOFlEWGt1VkMycnBOaEExYU5aeHUwcjVsRkI4c1lHSjBlNEpqUGczLU5DTkJKS1pnUFd0Qjc4ajRUVUpQNHdQSTBvLXpQenRpMURVdlhadlhuOFZiY0dqSTZTeUYxWHNfdXlFU2tqZ19hV01rbGFXVUk": 1795943734.494329,
 "CNN|CBMikwFBVV95cUxQOTVWbXEyLUUzZkh4WDhuOEs2SDZ6SVV2dmJIa3M5ek5Ba3pnRzhMNGotbUVvVDBKWXdUUGw3MnJpZzlFV3VuUVV5bjB1MVlXbWJEOU1CbmY3V21rb05OM2dsR296TDRCRWRnM0k1amd6UUdDckVMdWYyZEdYOENDV1FiM0FWalRreldRN0cyV25DWVk": 1796076934.6469424,
 "CNN|CBMikwFBVV95cUxQR1VCY1dyeFhDTVlsUWY4bjBRb3REbGtxTUdVNHdmOE1CbjRGelZFazNPZ0tvdWg1dlJFejhJb2xNS1VHX2pBMEs2MjlDbmVSYzg4LTRSRFlPbjFoSERmZDI0bGxEMnFSQUV4WnExVzZ5Nkt4U0lkXzdjTXl0VU12VUZJQkxTZlVJa3U5amhrdkxpNUk": 1795962638.6634617,
@@ -4917,6 +4918,7 @@
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html": 1796407246.5609982,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/04/mobilisations-sociales-monsieur-le-president-un-etat-qui-mutile-ceux-qui-l-interpellent-s-abime-lui-meme_6818194_3232.html": 1796368526.9328508,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/05/face-au-racisme-et-aux-discriminations-affirmer-la-fraternite_6818541_3232.html": 1796464841.9150467,
+"Le Monde Politique|https://www.lemonde.fr/idees/article/2026/12/05/les-municipalites-qui-destabilisent-ou-detruisent-leur-mjc-decident-de-se-passer-d-un-outil-de-cohesion-sociale-pour-leur-population_6818542_3232.html": 1796465725.986942,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/12/01/presidentielle-2027-emmanuel-macron-appelle-donald-trump-de-ne-pas-s-ingerer-dans-l-election_6816748_3210.html": 1796085036.628708,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/12/03/espagne-droite-et-extreme-droite-ont-entame-des-discussions-pour-la-formation-d-un-gouvernement_6817867_3210.html": 1796297436.7564101,
 "Le Monde Politique|https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html": 1796323527.8638496,
@@ -5647,6 +5649,7 @@
 "Reuters|CBMipAFBVV95cUxQMC1fRzgtX0Vyc2M4czI0OGJQNF9IZGUtRlY3REowQThoeHU2ZWZEOWR5TF9MX2dkUVFzbUs0c1M4QzhoSm85ai00MzJGb2xuY1R0alJwZWEwV0hUQ2tLRjQyd0FhWXRIaFhVZWo4VEU0WjMwYk5vWW16RDdlMXE1ZllVOHlnS1AtTVI4SHZHZ1RWc0U0RlBQMkRfcHdVLUJGUG9Jaw": 1796181336.7565854,
 "Reuters|CBMipAFBVV95cUxQQUxOYVUweTR1NFVkWGNqVWhfS0gtOGg1TkVrclVIa3JENHV2SU93aGI0c1JoYkc2RER3X3A3WXJmT1JYUmFZSXl1UmY1VXpCNkZiNUhRUFVrdXZqVDZSSXRNUDlOYk1ocTlDTklIX3NLeUg4SXhBSTVLMl9fSUN3c2xTbUFzNWphbFVPX09OVkJDOWRZbmVtZDNOOGlHdkJzem4wcA": 1796155257.4836876,
 "Reuters|CBMipAFBVV95cUxQSWNMdGxiZ0FXLTRsdmo3V1doZm1ueHZNZWwyc2RUNXdBV3hWWXJZSHdxWlhqbEktM2cyVnRrU3pTVG1rSXBYeE9MV2lCV2dnektYc19pTThIOURSVGMyTGVIQklsTUlIT2UzNmJwT0NsN3pQSXNQeHdyMmp6REVPMktDVXpLNm1NT3VaTV9BY0ZBSXF6SW9LeG1KRUNlcDVxb01xag": 1796154329.1132107,
+"Reuters|CBMipAFBVV95cUxQWXdvQWtWVDBYRXlSNzZJclZJYkdKblhfWEtQcW5KNjl0VGdDUUpYb1NjTVZVclR5QUNGM1BHZTFwMzdKUU5rRGlyVjNLSjVZR29LZU1FS2NPcTIxRE81QW9KN0dpYzhhNjFuakFPeWRDdmtYY2xkWEJLVGhTRjMzcUpQVUQxRmROSTdzUTZ4QUlkYXlXMmFJekVMeE1RZWlPM3h6Wg": 1796465725.986942,
 "Reuters|CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ": 1796212847.3017478,
 "Reuters|CBMipAFBVV95cUxQcnNrNlQ4anlqNUJuZGpPNE4tQlFEb18yT3BVTk56VllfMWJEZDJHMXBPWmpfUnRlbV9mQlNHNzk2WHV0LW83endnSS1xclF0aEtDVGk5MnI0dFJHUEd1VjJadERkQ0wwV3ktTnExcDR2UzhFX29FTkllTExJTFJtY1RaWk5fYnlmcmNsRzAwaG5kQmk0UkVraVZEVG9Mb2xNMEw3dw": 1796127331.2590408,
 "Reuters|CBMipgFBVV95cUxNN3RNTVZjM2E3WmNKM1I4R29NcDg0UnF2MTJhRVBYWGpVSlFIeEtnUU1wYjVyOUNBclBMbldQY1U1VjBycG9MNVp0VWlBUEEzdkhRUEdOdzM2NklHUmJYaUJuY190MEFRWDRJamNmaDRzQ1dFY3hOZGlJc0hDd2M5aVcwLXZESnpxcG1TdThhRE93WjQtYm1lWFFxenJpaG12b3ZlSDN3": 1796198441.341878,
