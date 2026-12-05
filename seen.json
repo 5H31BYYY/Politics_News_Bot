@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "fr",
-"link": "https://www.lemonde.fr/idees/article/2026/12/04/andre-malraux-un-ministre-de-la-culture-mediocre-mais-d-une-brulante-actualite-a-cinq-mois-de-la-presidentielle_6818177_3232.html",
-"src": "Le Monde Politique",
-"title": "« André Malraux, un ministre de la culture médiocre mais d’une brûlante actualité à cinq mois de la présidentielle »",
-"ts": 1796359204.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
-"src": "Le Monde Politique",
-"title": "Guadeloupe : des manifestants tentent d’empêcher Jordan Bardella de se rendre sur un plateau de télévision",
-"ts": 1796359282.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnJQWm0wZk9INDhwQXJuWUJlOVVYTGhnUXFFdWZTYzNvYXgtX3o0bmdkeVVYb0Y3c00yRWU0UDFNcmllbS1yWDE4QkxZNW02Wld2bzQzU3JkZnUyV1A0NEZCLU42TDl4T2tqR0pUdGlrWHdGekhtYndlelptNlhIQnVPa1Zrb2JEWjhwbGRndndYNGFuNU1VTW53aEk3RGhkNHlJaHZycFhOMjRhNllQN1ZuYW1XbjhnM2syQ3Y0Y1VjZTBxdHc?oc=5",
-"src": "CNN",
-"title": "‘There’s nothing partisan about this’: Congress demands answers in Nvidia scandal",
-"ts": 1796359222.0
-},
-{
-"lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/12/04/au-gouvernement-le-bilan-tres-critique-d-aurore-berge-en-matiere-de-lutte-contre-le-racisme_6818187_823448.html",
 "src": "Le Monde Politique",
 "title": "Au gouvernement, le bilan très critiqué d’Aurore Bergé en matière de lutte contre le racisme",
@@ -2953,6 +2932,27 @@
 "src": "CNN",
 "title": "Elon Musk’s father Errol hospitalized in Rome after suspected mini-stroke",
 "ts": 1796485088.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lN21qajJwd1FhalF5ZWswMC1TSGF0cTB3cWNQeU1xQ3ZhaUo1dlc3alNjYmd4Y2JMdlVrOUhRVmRfd3hpRFRYcmZVeTlKVlRnVHljOHdlNHJrSEhKcUVJMl9IZWwyN3RSd1R6YmZlR0FnbUc2UnJ4d3dn?oc=5",
+"src": "CNN",
+"title": "Mangione apologizes, says he’s not a hero in letter asking judge for no more than 25-year sentence for CEO killing",
+"ts": 1796482657.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261205-isra%C3%ABl-va-t-il-tourner-la-page-netanyahu",
+"src": "France 24",
+"title": "Israël va-t-il tourner la page Netanyahu ?",
+"ts": 1796487246.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261205-un-pilote-am%C3%A9ricain-de-f-16-secouru-apr%C3%A8s-un-crash-pr%C3%A8s-de-l-iran",
+"src": "France 24",
+"title": "Un pilote américain de F-16 secouru après un crash près de l'Iran",
+"ts": 1796488374.0
 }
 ],
 "seen": {
@@ -2962,6 +2962,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo#1": 1796291129.0528362,
 "BBC|https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o#1": 1796285735.4441912,
 "BBC|https://www.bbc.co.uk/news/articles/c50md8x9gdgro#3": 1796210142.372519,
+"BBC|https://www.bbc.co.uk/news/articles/c6074pyreg2eo#4": 1796489127.3405964,
 "BBC|https://www.bbc.co.uk/news/articles/c60mdl2y2w3do#1": 1796013040.985456,
 "BBC|https://www.bbc.co.uk/news/articles/c61wrz3njvlgo#0": 1796320843.6288948,
 "BBC|https://www.bbc.co.uk/news/articles/c61wrz3njvlgo#1": 1796368526.9328508,
@@ -3453,6 +3454,7 @@
 "CNN|CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093": 1795974327.1393914,
 "CNN|CBMiekFVX3lxTE1aZlVQdmt2ZklLYm5kWTJEQVAxc21TNWlfMElaUjloNVVja0JZTTU0S2tiYlpPeHoyV2h0ekhGV3d6MGhET1JpZVhyZWN1T01QSUdFdG1MYkNST2lXb3JPQ201aHdMSDJPdm5WbGR6aFdkYTdndzdNSTF3": 1796225441.0424232,
 "CNN|CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn": 1796327144.2769978,
+"CNN|CBMiekFVX3lxTE5lN21qajJwd1FhalF5ZWswMC1TSGF0cTB3cWNQeU1xQ3ZhaUo1dlc3alNjYmd4Y2JMdlVrOUhRVmRfd3hpRFRYcmZVeTlKVlRnVHljOHdlNHJrSEhKcUVJMl9IZWwyN3RSd1R6YmZlR0FnbUc2UnJ4d3dn": 1796489127.3405964,
 "CNN|CBMiekFVX3lxTE5sczNobnVPM2xlcFJfam1uQjh2OWNOd0VyUUNyX2JldHZYb0pHY3c4UlRCcEo4bjNQZE5XUTluTlQyaUFaT2tXWE9PRjdzcVpiNHUxV1pxZnYya1ZjbjVrMTNaeklhN2tVSjBuV0dBQXFYR21uczdubmJ3": 1795937442.34029,
 "CNN|CBMiekFVX3lxTFBSU203SGZIVFZGX3ZXeGV1QnpvS1NRbGVLallHY2ZwVUllbWVQelR4UWRNS2tBOTB6M21WUHNwWUFIRFBTMzZzSW5ORy02UURHcGVmLTRCSEtOcFdYdWxCaS1Da1lNXzJ2d3dWV3BvQlpzeHd0Tm1CWWt3": 1796382044.4818716,
 "CNN|CBMiekFVX3lxTFBXaTU4T3Z4VUU1M3RxNlV1Z2d6UldQSUhMdjYtSjZvbDNsS2VwN25zOG95aHR6NnVzcjdrdWJKYWN6MTR1emJGeE5fdi1hU3FhQzdXeGdiSlhYZG5rTkNEbEtzaDlRcThrYTN0TU5sMG9FVS0wNmpCYTBR": 1796119240.4479487,
@@ -4022,7 +4024,6 @@
 "CNN|CBMimAFBVV95cUxQQ1VMc0pXcjRFczRkZ0NMS2pjWFFQS0tiLVZ3QnpNMG16aHpqUDY0eUJENlJLZWxodEp1cFpGWjd2a1NsUjh6UV9wQWlTRFRvNlVYRGdCZ015ZzB6RHltR05tSlhYazk4OFI4OXVjak9Za1g2Qjh4Xzh4Z3lYd2hSbjA4STF0dnl1VzdyU2RTWExfMHN5T1k4Tw": 1796080541.6444006,
 "CNN|CBMimAFBVV95cUxQRXp1U3BWVmhWRDA2V19EMHV6eUZzd0IxR21EdURBX1NZM2RvVk9XNk5MRjZUaWRnanF4akFyMEplN1hlaVNPTHlHUHFjLXg5OG5ZXzlXUzRweXBydzN3UFNtVDFyTk1WRmh5aWpwQWtHOElnd01hT3ZPM0xaUjJYR0RnZ2NvdmFFSE9Vcmkxc3FrbkhibDcwdA": 1796045438.725468,
 "CNN|CBMimAFBVV95cUxQRkNjTlhMenA5RW9iRlJPWnE4cGxlaU9VRXZ4TnRreURCYnJXZ0E4OWNzZnpJZTFDcURRVlhmYmFyY1VpV2dCdGd1UGpxYmMxd3R4TVZoeUhGSjZCVFI3eUlyY0lDNGRkQTBXclRQb091MUFINlBqQmpCREVGQUVrNi1SSktMMk9TLXNHbXpES3h2NHZwcngxZg": 1796064330.9275115,
-"CNN|CBMimAFBVV95cUxQTUtyNFVGZFJvMWtvQllqOEIwc1dyTWh2UTlzcENuX01YRnRJcjd3c2FwT1lmNnNwdFZvME1YWmdOM3R2dTJyeThjeGNfUlR4RDB0eGRseVkxcF9lZms0Nms2SUJPNzNjMmplZXRiWWR6eGdIS0sxVzRIdDBCcnhUR1AzcmNzdEpyZzNqU3M5ODRPOXZIYXI5dQ": 1795884326.5809352,
 "CNN|CBMimAFBVV95cUxQV0E1ZGY1aVk1dlkzWDBPeDFVU2FfMFpzelVLMVlDeFNSU29tLU1QNHhyWXQzcWNXbEtyTmRWTGJtZ29CS2VWdVJKbzBjR29yWnFyMHplT1JjV2xfY3lZaTg3X21IRktYbGxfTkJYRVdwRnZRNFBKb2FFSi01UENwdFZpdTZ4MWFrRmVwWjBKRTZjVWpKZGYtaw": 1796040051.4022965,
 "CNN|CBMimAFBVV95cUxQVnJKM2RKaDQ1Vi1hMWJSYmFJb245X256WWZvQnlGWjc2S1IwbnZ5dFdPSG4wS3ctWG44dlAtM3lwZlVBTXJQUEl1cHk1VEhXLW5OdmRyNk1QNkdqQkxTOEdFY1dKbXZ1N0FVbzFocXFhV3ZjNGtEaDNOdFdvdllHeDluby1FeTlaRjNYWllvakM1UVRXWUtSQg": 1796076934.6469424,
 "CNN|CBMimAFBVV95cUxQYzRpOUFfZUpJclB6SEZFSmJTWmNNaU51dFJBQWNZcGdWZkJuMTE5ZW9tbi1CcjAtbEpNVU0xOG1MS25rMU5DYlRMNFJOci10VWozaVc3MnV6U0tvWnFzUFd3aUNNRFNHaklCX0lNQlJZZHRSOEZuQlF3QVduT29nVWlWRXVXMTkzUjdEaWwyUW9wM0k1U3pSZw": 1796417127.3614585,
@@ -4433,6 +4434,7 @@
 "France 24|173237d4-ec57-11f1-8bb6-1d726c7ac1c1": 1796012127.7756276,
 "France 24|1740c4f4-ebf1-11f1-afbd-a99d0b52e787": 1795956328.499247,
 "France 24|18ea0fe6-ed26-11f1-96fc-b1d16bcf21cb": 1796106638.910083,
+"France 24|191d81d2-f0be-11f1-93f8-51b041f69b5b": 1796489127.3405964,
 "France 24|199f406c-ef3f-11f1-a433-1558c1e9706a": 1796337928.16125,
 "France 24|1a13fcf6-ebf0-11f1-80a4-c9eeccaa1210": 1795956328.499247,
 "France 24|1a57a1de-ecec-11f1-a1dd-0162a998f090": 1796120125.9630377,
@@ -4462,6 +4464,7 @@
 "France 24|28e24fb0-ec4c-11f1-99eb-a50ddefcde9c": 1796020241.1555147,
 "France 24|29ab10c8-ee2f-11f1-98ba-053151d8c596": 1796202930.3224967,
 "France 24|2a388b62-ee2d-11f1-a2b2-ebea64276f88": 1796202930.3224967,
+"France 24|2c0c8b2c-f0c7-11f1-93d9-018af3b24dc3": 1796489127.3405964,
 "France 24|2c1b3ae0-f091-11f1-8160-2be2312a938c": 1796468443.9242074,
 "France 24|2c1e73ac-eda5-11f1-860b-1d7b672fa1dc": 1796145331.0922399,
 "France 24|2c5ddb6e-f06b-11f1-ad85-8749c1de8763": 1796453126.3261087,
@@ -4476,6 +4479,7 @@
 "France 24|2f8b45a8-ecb3-11f1-bd1d-6f79e0315803": 1796041847.5768542,
 "France 24|301ffc88-ec19-11f1-92fa-c37910671b1d": 1795974327.1393914,
 "France 24|307ba95e-edd4-11f1-b37f-eb8ebccda6af": 1796166929.0780063,
+"France 24|31057688-f0c8-11f1-97ad-eb80b499aa69": 1796489127.3405964,
 "France 24|31db3524-ef25-11f1-be25-372b3a79992b": 1796312728.599036,
 "France 24|330c4bfa-ef92-11f1-8890-15fd00fda87a": 1796355036.7342932,
 "France 24|33f3fe56-ed66-11f1-aec8-dbf4e313ff75": 1796120125.9630377,
@@ -4607,6 +4611,7 @@
 "France 24|8135f0f0-ef3e-11f1-a0a2-51727a8019f8": 1796321727.0300798,
 "France 24|81cbd4bc-ed04-11f1-b847-2f11971821a1": 1796078726.920313,
 "France 24|820c8158-eca8-11f1-a8e1-f76c0052ec93": 1796038237.9575977,
+"France 24|8211a83e-f097-11f1-b827-c959ee10cd45": 1796489127.3405964,
 "France 24|82f7497e-ec29-11f1-bafa-a75ffb50aaff": 1795980635.1031597,
 "France 24|833b407a-ef12-11f1-b08c-29478cfe15cf": 1796305529.108455,
 "France 24|8437015c-eb85-11f1-9838-d76895ec50d7": 1795932944.3562658,
@@ -4646,6 +4651,7 @@
 "France 24|9840e434-ee72-11f1-b169-95f1ce06b37a": 1796232639.3617857,
 "France 24|98ea5e04-ee6a-11f1-a739-8b49691d9223": 1796231729.7063482,
 "France 24|98fe6f0e-efc1-11f1-a564-45b7123de191": 1796377530.3931127,
+"France 24|99ef89ce-f0bc-11f1-bb6f-39bf1784af59": 1796489127.3405964,
 "France 24|9a5bba82-ecf6-11f1-93ac-93422cb47464": 1796073329.2818522,
 "France 24|9aef4718-ed8a-11f1-ab32-957d32a302ee": 1796132728.9311714,
 "France 24|9b060964-ef09-11f1-9bdc-73b762b4458e": 1796302848.251799,
@@ -4750,6 +4756,7 @@
 "France 24|d5ec1aa6-ec47-11f1-8d4b-a986cf9adda3": 1795995928.5280845,
 "France 24|d6deb866-ecb9-11f1-89c2-9d3d6a67c94a": 1796144445.6915333,
 "France 24|d6f57a84-ee02-11f1-9706-33d2ebb3edf2": 1796184040.5377147,
+"France 24|d7263082-f0bb-11f1-b495-adf34bd4fa7b": 1796489127.3405964,
 "France 24|d7d8b23e-eda5-11f1-ab44-455e81b2c97d": 1796145331.0922399,
 "France 24|d8633d32-ec38-11f1-909a-813743f74e7c": 1795986927.8098059,
 "France 24|d8791236-effa-11f1-9a6b-57d3cadbace1": 1796407246.5609982,
@@ -4802,6 +4809,7 @@
 "France 24|f6063ade-f015-11f1-83ac-5707dec536da": 1796416236.1854906,
 "France 24|f6473994-ea7a-11f1-a800-69982f8c0f26": 1795931127.3967795,
 "France 24|f65eac2e-ee66-11f1-aa9d-63a65a9c71b6": 1796229039.2795043,
+"France 24|f67f41a4-f0ba-11f1-a5bc-1da7a62b8821": 1796489127.3405964,
 "France 24|f8fb08c8-ecc8-11f1-8cac-4d055555d05f": 1796049928.224135,
 "France 24|f94ecc1c-ecf8-11f1-9215-6173a0d46348": 1796075127.1862087,
 "France 24|f983942e-eb18-11f1-8f11-d956d319f486": 1795890633.4415402,
