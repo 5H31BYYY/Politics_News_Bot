@@ -8,20 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn?oc=5",
-"src": "CNN",
-"title": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
-"ts": 1796326461.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/societe/article/2026/12/03/refus-de-mariage-fronde-a-l-association-des-maires-de-france-apres-le-soutien-de-son-president-david-lisnard-a-robert-menard_6817943_3224.html",
-"src": "Le Monde Politique",
-"title": "Refus de mariage : fronde à l’Association des maires de France après le soutien de son président, David Lisnard, à Robert Ménard",
-"ts": 1796326617.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-quatre-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-le-pouvoir-d-achat-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823449.html",
 "src": "Le Monde Politique",
@@ -69,13 +55,6 @@
 "src": "CNN",
 "title": "Warren: ‘Who’s telling the truth? You or Donald Trump?’",
 "ts": 1796330100.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkT0Q1alBQNzViZmxMNTlBWkJWRVc0LWx4THE4LVFoN1VYZFpXTWExS3g3cS1KRWRMVFplV1hKZGcyUWtZZ2VRSjBFem9zNFJWNHlLRVUzQ1NXQVlTNHdvQjhnbW1GeFJSMV9KaDVoRElQVEVrNGN2dUhpMjloY28?oc=5",
-"src": "CNN",
-"title": "Huang details his affairs, gets a rare bipartisan pile-on and other takeaways from high-stakes hearing",
-"ts": 1796326461.0
 },
 {
 "lang": "fr",
@@ -195,13 +174,6 @@
 "src": "CNN",
 "title": "A kill switch might be too unrealistic. But these tools could help avoid an AI catastrophe",
 "ts": 1796334598.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObk1uM2NEZm9JYzR2cVVPVEt0YkxOLXdqc2ZmdzRoZ1RHOHRabHhDSTJQS29UdllkeWdhcGllLVNhbkRQd0lYNHFmLWd1Q01zakZNekZmcDgxaU81bURhSDJacFBDYUlDcFUtRzNyaU01Snp4NXItVU9yQlNzdTliOTVJdHU3MUJ6QjZsSEw3ZWstQjl6a1JjY0wzU3M1NTdYY0FuTVpnMEhLUnE4U2xESw?oc=5",
-"src": "Reuters",
-"title": "Britain urges firms to take action on AI encryption threat",
-"ts": 1796326967.0
 },
 {
 "lang": "en",
@@ -3191,6 +3163,13 @@
 "src": "France 24",
 "title": "Présidentielle en Gambie : 1,1 million d'électeurs appelés aux urnes, Barrow brigue un 3e mandat",
 "ts": 1796454875.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
+"src": "France 24",
+"title": "En direct : Trump annonce le sauvetage d'un pilote américain après le crash d'un F-16 près du détroit d'Ormuz",
+"ts": 1796456037.0
 }
 ],
 "seen": {
@@ -3503,6 +3482,7 @@
 "CNN|CBMib0FVX3lxTE0yM0lXX0x1dXlLRWZSd3lFZlh3cGpRX3hhTDhuMEtKWm9SVVJJcEJtNldNcVUxYjBmUWFKM01TUjFULVZvNzFsU0F1S0pSd0hvMUZ2al84Y0lNb3dqVWxlbVVuYi1PQlE4RmFpR1hLSQ": 1796080541.6444006,
 "CNN|CBMib0FVX3lxTE1IYjU1WmFIUmNlMTZzS2FxdUFXeURDNFF6cjk4cFpYcjZFcWwybnlKQWJDcEhIWVQ0eWZRdTJ3NzZtT2RvV21rYkFmSTAySmNTZXRKSVJmRUFTRm5ScnpWQU1JbElKOW9XVzA1aDBzbw": 1796391930.6166143,
 "CNN|CBMib0FVX3lxTE1lVGJmX3BZZW5OTkQwZHptLTNISWJRNk11NzRjOHl3eWoxYklVTjhQQzE0d3FqZzFDRXhBUDNNVS0zVXFUN3MwajJHME4tU0Q2aGVtMXY0dWdPc2dsaUV6VXJyNzVlQ2pQUFo5SXM4cw": 1796079647.867826,
+"CNN|CBMib0FVX3lxTE1oVWJYQVA2RzJSeXFTalprQjdWUGxFY2ZGblotRk9YYnI0M1I5U1hRYm16c05NcEk4c2xfanMwbEN1YTBJdVpubUdkUnFaMzNsMlJWSkQ3WkVqSnJ4MERzWF9GaU92QVY5WVNudExrWQ": 1796456725.5950968,
 "CNN|CBMib0FVX3lxTE1uajNkdVMxekxIVzU0VnU1d2V6Yjhqc015eW9fV1h4QWs3Wmd0WFpyOGJzTVN3aF9FaXNWTnJLc2h2VHhfV1hsRnE2dkdNWi1YQUtIUEZKcjUySk5vV2FhQ09sM2NVSXJYVWZHTV9Vdw": 1796110235.2748413,
 "CNN|CBMib0FVX3lxTE40akEwdmZ3c2pTMVhtZlprd1NjNnhNQXNuWmxLc2tZODlLTWNZV1o3VmIyY3FLNGlIOHBrTkFsQldhYnNJU2wtek5ZYXBvdERhWGZNTWxwbVd4SllzRXZadkZ1TEpTdVJLYnczYTF6VQ": 1796150728.8237762,
 "CNN|CBMib0FVX3lxTE5IaXR2cjBmcTNIUXVhczVsZ3ZrOGRJbXZZTm84LXFPdTBnMHhYRFRsOFBIWkx5RzZQZUlCS0JsSG9NYzhYNjBjTUdvbTBybEF3OGtIdWhfLTFVR1B4QjFDWWY5YUpJcHMzZ0E3RGVUTQ": 1796255129.4214842,
@@ -4712,6 +4692,7 @@
 "France 24|3a65ad9a-ee63-11f1-87b9-05ae69259171": 1796267740.3891723,
 "France 24|3b4db77e-ec2a-11f1-a64f-59837dfb9e54": 1795981527.8267798,
 "France 24|3b5d2598-ecd8-11f1-94f2-094396986930": 1796058053.9321089,
+"France 24|3b812bf6-f07e-11f1-ab1a-336c0c3ab725": 1796456725.5950968,
 "France 24|3d2e58e6-eb3a-11f1-b0e1-f70cb1fe62c2": 1795962638.6634617,
 "France 24|3e5d1c86-eff7-11f1-bf34-f733f2fe65ef": 1796399134.0714314,
 "France 24|3e835f9a-edcc-11f1-86d5-f7351b02bf6f": 1796166929.0780063,
@@ -4795,6 +4776,7 @@
 "France 24|67adbcfe-ee7a-11f1-867d-935198ba56c1": 1796290237.2803998,
 "France 24|6837284e-efed-11f1-b81c-8514e8fa7019": 1796397330.3730104,
 "France 24|69a0f8d8-eefb-11f1-98df-9f6f90c8589c": 1796296538.73798,
+"France 24|6ae04c28-ed78-11f1-b86d-1f9d420604eb": 1796456725.5950968,
 "France 24|6b0fe472-ec08-11f1-8624-19bddade967b": 1795968931.2968564,
 "France 24|6b5543a0-e9e7-11f1-bc95-07a93dd3c609": 1795872634.693894,
 "France 24|6c0788ae-ee73-11f1-8b9e-0dc9911625cc": 1796232639.3617857,
@@ -4946,6 +4928,7 @@
 "France 24|c72ced08-eb19-11f1-bafc-df42214ce519": 1795890633.4415402,
 "France 24|c7742be6-ecbd-11f1-a336-23b3ea1ad9c7": 1796044528.6086624,
 "France 24|c7a72cfe-ec17-11f1-ae71-312be161458a": 1795972530.2668228,
+"France 24|c822ef72-f07e-11f1-890b-7b29755eb0df": 1796456725.5950968,
 "France 24|c86b04b0-eb38-11f1-bd86-8f80e5058276": 1795879834.72447,
 "France 24|c9964c14-ee7b-11f1-88ad-79a436817da5": 1796237133.994994,
 "France 24|ca64b9ee-efd1-11f1-b5ea-457a5c583ff8": 1796382932.2221894,
