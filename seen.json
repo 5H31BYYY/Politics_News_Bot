@@ -9,20 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5",
-"src": "CNN",
-"title": "DoorDash says customer data exposed in AI-assisted breach",
-"ts": 1796361403.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
-"src": "Le Monde Politique",
-"title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
-"ts": 1796362203.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9YcEwtSTZuanlscWd5bmZCd0dkZ2ZqOXI5TGNMR21lTndES1JNSWNhNDBkTVRacFJDMTUwaEpwSUh0Tmo5NnZnNnBzVXdCOE9uYmRud09PQ2N6U1Y5SEFFcm5obTBJUllSb1V0emJOcGxFaE9GalVTdzBR?oc=5",
 "src": "Reuters",
 "title": "Former FBI counterintelligence agent weighs in on Nvidia trial",
@@ -153,13 +139,6 @@
 "src": "France 24",
 "title": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides",
 "ts": 1796370835.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclloaHZ5MGl2a1dOUVVWbVZpSjR1NzJTUHZ4SHd6R3JzdnQwa1lEaTZVOVlTcy1TNmxHb1dla0UwaVdvVjVON242UVhWVWphdXVTRWRUSkVUZm5LajhKcjhMWlJjNWZUQTF0VE53Z1lESFhvaWljQm5iSW9wMkNsQ2ZXQzV6U3lsMzBnODk2elhWZm9MWEJwbmFfLXpiZkU?oc=5",
-"src": "CNN",
-"title": "Huang Faces Brutal Questions as Past Words & Affairs Haunt Him",
-"ts": 1796362124.0
 },
 {
 "lang": "en",
@@ -2925,6 +2904,13 @@
 "src": "Le Monde Politique",
 "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
 "ts": 1796490642.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+"src": "France 24",
+"title": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+"ts": 1796491733.0
 }
 ],
 "seen": {
@@ -4404,6 +4390,7 @@
 "France 24|16e6d994-ebf1-11f1-8bd3-79b4d0e9d118": 1795956328.499247,
 "France 24|173237d4-ec57-11f1-8bb6-1d726c7ac1c1": 1796012127.7756276,
 "France 24|1740c4f4-ebf1-11f1-afbd-a99d0b52e787": 1795956328.499247,
+"France 24|17f6f5d8-f0d0-11f1-be60-1fdfa45c1934": 1796491838.903218,
 "France 24|18ea0fe6-ed26-11f1-96fc-b1d16bcf21cb": 1796106638.910083,
 "France 24|191d81d2-f0be-11f1-93f8-51b041f69b5b": 1796489127.3405964,
 "France 24|199f406c-ef3f-11f1-a433-1558c1e9706a": 1796337928.16125,
@@ -4548,6 +4535,7 @@
 "France 24|67adbcfe-ee7a-11f1-867d-935198ba56c1": 1796290237.2803998,
 "France 24|6837284e-efed-11f1-b81c-8514e8fa7019": 1796397330.3730104,
 "France 24|69a0f8d8-eefb-11f1-98df-9f6f90c8589c": 1796296538.73798,
+"France 24|6abf47a2-f0b2-11f1-82e9-bbea67675d11": 1796491838.903218,
 "France 24|6ae04c28-ed78-11f1-b86d-1f9d420604eb": 1796456725.5950968,
 "France 24|6b0fe472-ec08-11f1-8624-19bddade967b": 1795968931.2968564,
 "France 24|6c0788ae-ee73-11f1-8b9e-0dc9911625cc": 1796232639.3617857,
@@ -5057,7 +5045,9 @@
 "Reuters|CBMiXEFVX3lxTE01T0VLcmxmQmlTa09mVmNoZHoySDRwS29nY2VrcDhVSkc3WHNRR1VKQlNQdnNIRWd2eThqOS1EQmVCNWh6OUxsTUs1SWRCZFRvajFrMllYUDFEZVZM": 1796435126.3715057,
 "Reuters|CBMiXEFVX3lxTE02SnR3ZHc4Mjc2TFFhRFFvcVlfbjE1ZmNvVTJkWWRYZ2d2RmJIbkQxM1pXSjZnSkZXeXoyeDFHdGZhS25qbFk3OS1qcVpIYVZlVXl1bkhEd0hPWDdW": 1796424328.267431,
 "Reuters|CBMiXEFVX3lxTE13MFZFcmprS2xOcnJkall6OGhHM05ac28zWlBCNXFZYkh0VUJaUERFeXduZ0xOeE5xc2JoTHRLYUp5X1lyLWhRTjN4bmZoY19JREk1Y2o0WVVqZm1O": 1796229943.1476827,
+"Reuters|CBMiXEFVX3lxTE14VldXVVFuRnUxbXd0MGdkWm1lZGdUekkyYk9neWszUDJHaTAwaTVYR2kzeXZlOEg3cWN6b0dRd1g0YWNpb2ZnZHZxYUhEN1k4Z3U4TmRqNnFFTF8z": 1796491838.903218,
 "Reuters|CBMiXEFVX3lxTE14aTV1VXc0RFJaZk45cHk0dzc3UWFGQS05SE9Vb2l4MzJmNHNYNVRkcjloRE1sSWZtdTgtOGdJX2JtNy1wRWlfNUhLYkhLc1JGdmlBNl8yZW00X01x": 1796468443.9242074,
+"Reuters|CBMiXEFVX3lxTE15OGdBaTUtYzFfTzlGRjV6bWZOQzhzZVJ6bXZRYVYxWWJvS1lsRi1TdU16ZGtQSlhZbmpkWFo4Vm0weGhfWHA2dDhYeXNqY1paV3RDcVhERXZwMERs": 1796491838.903218,
 "Reuters|CBMiXEFVX3lxTE1GcmxpOU95U2RuUDZiLUdFNGRnZElYeDBIQy10bUxmSlZzcVV3OUtvbl9fZG9MeE9rZGkyMlJpQzZQRVNtSjVkeVBwMlR6UkRLUFBIM3N5SU1qRTI4": 1796394638.8518014,
 "Reuters|CBMiXEFVX3lxTE1INHZtbTQyMnZEY1V3QTdJV0VmQk14NFRlb0dpclotOWh2Q0loY0N5Z0JPSUlrMEhUMWtxY2hlV3MxZDZUYjg4OWRGT094MC1WUC1OVVY0azVVMjB0": 1796251530.5393028,
 "Reuters|CBMiXEFVX3lxTE1LVk10aGxHTkdFbjRPV1FtX2dRTWI5YjZnME4wdTVWWHFzWG1TRzZqVDh2YUY4OE96YjZfeTdPNnVHNHdGWU1HMGxqUHhyQ3owVzVBMUZvb0w3Q0dv": 1796445925.849018,
