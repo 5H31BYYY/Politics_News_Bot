@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "fr",
-"link": "https://www.lemonde.fr/politique/video/2026/12/04/les-images-de-jordan-bardella-pris-a-partie-par-des-manifestants-a-la-guadeloupe_6818224_823448.html",
-"src": "Le Monde Politique",
-"title": "Les images de Jordan Bardella, pris à partie par des manifestants en Guadeloupe",
-"ts": 1796382939.0
-},
-{
 "lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVlhaFZtYUpTbUtUSUIxUXJIX0VGTHlIY3dtaVNIbEFMak5mNkstSjkwYW40UklaREg0R19fME4zR0VMMHZSajVKR0JEcXJxUXdXcGFWVFJhZU5xa3o3UnozeUZvS0xiX2hISHNBZmRHUzFnNFpFcnQ3Ni1GVmVtUmh1RGdHQnBnamdoYUxIRkdrRE1DSUU3ZmlOcm15aU9hV0RYNUFIRnk?oc=5",
 "src": "Reuters",
@@ -41,13 +34,6 @@
 "src": "BBC",
 "title": "Council leader quits after 'hostile' behaviour row",
 "ts": 1796384495.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjBKNkYxTU9ReU9xUWplTFJRZGtCbjBQY2h2TzJxZHhCNUljQjE1N3Z1cm1WcjJMWVBvVGJPYUpOVUgyM0tkdTFhSnpaRllSMDNBaTlnMExTZ3luQlM0dkRrQTNpVUJKRHU2UVI5Z0hoZ0RIMzd4ZkJYdmlRQmV0eFVaOE1sVHVqSmVoUnlHeGtLV0JBdVNrM3VCYThpRnU5NFh2MTZHOTB5UUxoSW5WSVh1bWxsN3BOcXFj?oc=5",
-"src": "Reuters",
-"title": "Reformist Iraqi leader gains support of followers of influential cleric",
-"ts": 1796383708.0
 },
 {
 "lang": "fr",
@@ -104,13 +90,6 @@
 "src": "BBC",
 "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
 "ts": 1796386641.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-"src": "Reuters",
-"title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
-"ts": 1796383438.0
 },
 {
 "lang": "en",
@@ -2498,6 +2477,20 @@
 "src": "Reuters",
 "title": "Chris Hemsworth rushed at during ‘Avengers: Doomsday’ event in Australia",
 "ts": 1796507100.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HekFOa3duVkJzWk1OUTFsMzBIWWIxWVVsTjBDVjhuYmRwckxGTXR0aXJiSHRQNUU2TS14cERoR1N0VGpxVEdoRDVaMUozQ1B3VHZtWHNZcDg0S0NZNWc5SlVBLXBHNWM?oc=5",
+"src": "Reuters",
+"title": "'I don't know how to go on living:' 80-year-old in Kyiv after Russian strike",
+"ts": 1796509125.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html",
+"src": "Le Monde Politique",
+"title": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
+"ts": 1796513101.0
 }
 ],
 "seen": {
@@ -3587,7 +3580,6 @@
 "CNN|CBMimAFBVV95cUxNVzZBZl9tQmpuNk1IeURPRlp0djRuYTN5SVpjVUVqSVZ0T2lBc1dkb2JUZ0dBY2tlUUdIaVhSMkZGdjBFak0zRTlxNzVaTUd2UkxLcWJKWHNvNF9Db3ZGZnp3cUN2S0ZHcG0zRXJqZTdmMEZMYVRMbHEtZWhqT0p3cEN3RmpaSm9EbS1nWkE0d0pkc0ZpQ3BYTQ": 1796247942.1341114,
 "CNN|CBMimAFBVV95cUxNZ1hIUUpnbndWTzRRUUxqNlljel9sUkRFMmZZOVc2S01YZFNiRDJfUzg5b0szdkpnUWV2SEJEUy1VOG82TXNLSUQ4al80RlhwQkRzcjRSRmhUZUh6Qi01MmlRZUsyWExhSENhUlN0bDQwYUJJOW1sVFRGSVFFNERaSTd2YkJzY0p3VEtfbldvcnhTdmlwZkFoOQ": 1796299116.0262961,
 "CNN|CBMimAFBVV95cUxNb0ZGbHpuMUE0bmFGT3JfbTNySmQtWUh1VFoxQ3pqY0p3UE9YOWs0bWdNb2dnVmppWGU3Ti1obmhLWE9aQlluam9XVkpxeTdhTU9GaVNRdlpyNUJiV29IOEd6NzNNM2tnZlJqMENIdUxNeEtwZjRZYlJCaE1qVTN5RTBPY2d3V0dpcVNiZjUxd0xCYzgxSERrVQ": 1795917640.8140967,
-"CNN|CBMimAFBVV95cUxNdWlDZHNqRU4zdDN0aW1EMGhNR1ZrZ2tPSVFfalFhRkwxaS1lLVVyUDgwTUY3NVVkMkNDTlNuZksta1FjRGRHZTk2WlFPSFVSZmhjcmJaTzQ0RzlwMERyeDJqNVVFYXpCN1ZXbEdDanRpYVEzdTBYdE9ra2NMUWsyUWF3RW8wbE9SbDJzY3k3SlFNTzZuNWFTQQ": 1795908634.4952443,
 "CNN|CBMimAFBVV95cUxNenIySzNwTURDY2xaY21RUVN6UlIyMmJSS01lTHYzTVl0Sk5Tdkl0VndRZnphVzBrTE1PbEV2eTlLRVU2MUFxRXRpVndlRnhFcGJVaDV3ZGk0bzlCN05WS3hrOUNtN05TSmtGMmN0Nk9XaWlRQ3BJUHJMMUYyMlhNcG80cXY1bjNtSGhkSU9aZVhmeWZIVUl1QQ": 1796080541.6444006,
 "CNN|CBMimAFBVV95cUxOWVRRNks1MDNSSkt6ajJ5RzdIaGt4R0ZMNFlLNkxMakZWOE9BdTJpSmNzTDRQTzAyck1iRmZzYURwQkt3SG1LT3dDLUZJWnFKV3NJOVV4a1BxYV9nNFJ6OVlpQnEtSDVFN2xYNVMya1VwT3NTOGkwcVZrN2Q2TUhKeXFqZFRSdlp1SnBWZFI1WWxESnR5cmppdQ": 1796161527.2113767,
 "CNN|CBMimAFBVV95cUxOZUN6QzAzcWhSQldYM2VkbF9lcFFPZkFtVzdWdTVoeGhiUUVSdUhLR0ZsVTkxUXkwX1JUXzJHNUlyc01HbTJ3cW1CUU9KSFpqdVVVNE5IcVd5OFB5TW5LcE5vd3p4TnFYZVdjbDVsbHJad0JIblVZMTZEUTNETU1GMFJVZ2RILWVTSXZ4NkZ2M1ZZUDFwWkl3QQ": 1796275835.5568671,
@@ -4556,6 +4548,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html": 1796495437.23456,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html": 1796483727.2416964,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html": 1796469328.187898,
+"Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html": 1796513435.058772,
 "Le Monde Politique|https://www.lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html": 1796058053.9321089,
 "Le Monde Politique|https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html": 1796152529.2070026,
 "Le Monde Politique|https://www.lemonde.fr/politique/video/2026/12/04/les-images-de-jordan-bardella-pris-a-partie-par-des-manifestants-a-la-guadeloupe_6818224_823448.html": 1796383839.8248863,
@@ -4697,6 +4690,7 @@
 "Reuters|CBMiXEFVX3lxTE9MSnFpR2hCMzA5dEZONGRVM0g3OTRoaldWdndRQ1pSTU11SGpLdGlqc0FMOFRVb25ES3JYMEJrT3lNekNSZXFielZvSl9EOVJ1LXFkajY1T2dwQzNj": 1796477439.7100134,
 "Reuters|CBMiXEFVX3lxTE9PcmtrZHZLTGRrWWxVNVlBYlVRTExLNEhoR0R4d2x3OGwwbVI2NWM4eXpuaE5wV0dDTXJxaVJ0dFRDMFBSVFQwWWNyb1Q1c0FPTGhEQzk0S0M3Y0tT": 1796453126.3261087,
 "Reuters|CBMiXEFVX3lxTE9QYTl1OExfTDEzRDN3NHVmWmtTb3kyc1U5R21lb2g2SW1qWjRRSkJYMHNHa0xIdFROTkJ1ZzBWU1h5d3FxSm5NZU91cTVFZW92T3FsNEZPcTYtTW1I": 1796493643.1706004,
+"Reuters|CBMiXEFVX3lxTE9SZVRLWFU1Uld3V3U0cnhHSHhUTW4yem9McDA2cW02ZG9wRjhpZWtpb0dpdDVyVnRraGxQVW5tZUw4QjY1R25GcW9LOGs1VmN2eDBha2N5V0F0NFdH": 1796513435.058772,
 "Reuters|CBMiXEFVX3lxTE9UMUd4TVA4LUhCajBtMGNxUDlJX1hFbHYxQk1Ld3FBdHdZVkhXbXktYXV6Z1ZVTG4yQ0lXbmxJNTVEWWRFSzdHeWd2RFhZTnlBLXFObWR0Q1B1ZENI": 1796487332.957011,
 "Reuters|CBMiXEFVX3lxTE9XaEdqSW9yVWtmbXNtSW5pU1V3dGMxZ3pCcGVxRkxBT2xYYndTSGZiWGdwdndzU1ZYanFseFVvYVhPRU45dzFfYlM0Q2xVMFhTclI4RHJfRVdydVhi": 1796197527.5142555,
 "Reuters|CBMiXEFVX3lxTE9YVlV1RWE2Y0lrN09pdkIxdUo1VDQyX3Q2Unl0S2EyVDdVcE5idjNLQzN4VFl5eERlWjR5U3BBWURadXZ0T3QzbmM5U1VkSDRmT2ExQXZGZTlBdEdR": 1796429727.534432,
@@ -4796,6 +4790,7 @@
 "Reuters|CBMiZ0FVX3lxTE96TzVFMUpOci1xY2hEcURXanoyTTFFR2oxZTNFT3Vjemt3NUt0SWh6VzJZUzRLVVBKRU9DTkQxZWkwSGVhblUxV1hIZEhRRC1udXBKdjJEbF9ScXJKUmo2NkxiV2hMSnc": 1796355943.6583986,
 "Reuters|CBMiZ0FVX3lxTE9CaVFHUGl6dUZpVTlZeWhRTjl5c00xNmh2MExkUXl4NDg3Smx0UjFuTkF4UF91a0pMVG1vT0FCMm1yd09weWVmUkJfRTREZFc0b1lGUlZ3VENuSG41dzRlWFBkT0hyTHc": 1796258728.5607584,
 "Reuters|CBMiZ0FVX3lxTE9HWVVUdWx6aDZLRlRseEpQTTJjWGF2cnJMMkdqZll4cE8zYS1ZOHdoRTlSZWxSZTVwNVhPbjZ5Uzd6VGZSeWdwWmlGVTVEaFBaN3U0V1UxMFFSNkZuVHJVbTB6U1ROSFk": 1796424328.267431,
+"Reuters|CBMiZ0FVX3lxTE9HekFOa3duVkJzWk1OUTFsMzBIWWIxWVVsTjBDVjhuYmRwckxGTXR0aXJiSHRQNUU2TS14cERoR1N0VGpxVEdoRDVaMUozQ1B3VHZtWHNZcDg0S0NZNWc5SlVBLXBHNWM": 1796513435.058772,
 "Reuters|CBMiZ0FVX3lxTE9LNF84bDJ4TmVoeW9aSGRaVWNnY05hdk5lZGU2SzFQYnJuVUpmbk82UjRTTE9aU3MteFUweFgtMjVEQTZhQVFQdnNQQWYwMnJiNEJycWkzRUJmQzRhSHFrZWJ2NFhMUkE": 1796423436.725205,
 "Reuters|CBMiZ0FVX3lxTE9OLVlublVCUGRkSlB3Y0ZyNlJCd0dXYVZGdjdvNzluOWxCUG9nemtvcXdyLW1DcVFfRDA5LTRuUXF2bHFHQm1rRmozaENBd2hjVWZIYWtVVGRCb0NxR2pXNks4aFBpUGM": 1796346929.7473958,
 "Reuters|CBMiZ0FVX3lxTE9PVjA3SmJVRTF1TXlPbmNuTjc0cExwNUt1cDVJWWJfV1JQS1ZwLUNId0l0LUg1cjRuS2NhWkx3eWJQY1dmM3RzTkpZVnctNXYwbFhVSG9nU2FzeWZ0Uy1iaTR5Tm9nRjA": 1796351441.8062747,
