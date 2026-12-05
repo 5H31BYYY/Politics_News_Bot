@@ -9,27 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MLWxGd0g1dnBhVmFaNDEwM010VGNzV29SVElDdE1Oc1hSejlyZ3pnOWhwZVdfbUd2S2tUYkI5cS1MX3RwcGFjRWJrYk1NV05kb1FvQmVtYzNVZXBfMkloa0tUVWRxWEE2RlVwNU9WNDI2dzA?oc=5",
-"src": "CNN",
-"title": "Should you drink raw milk? Here’s what the debate is about",
-"ts": 1796332635.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iaV9rYzBnZW8xcGZTdVE2djdJVzREem5GcTRKX1JrSXQ5ZGduZDBtOVBveXhCaW1YUElPQjl6LU5SeUlrZXp1NTNodzNwQU13N2J5RE1scWNHdXVCSXNCX1Y1VVA?oc=5",
-"src": "CNN",
-"title": "LSU and SEC avoid a messy divorce after months of bickering",
-"ts": 1796333099.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1Nb1JSdGZlZnJCai1JM2hFOFFzaXp1WXlaQU5UcGlWcHdLeXlRR3VXa1BwZTZpNGhyRnJXMHNoYzdwb0Rvdm1BWC1oZEUyZHlRcUd0RkJzanEwWWtWU2d6YnhvaTluV3poRUxUc1h4VlJhclhlaHNDM2ZfQjdqWHQteUZFOEEwUzVMa2c5ZWlwR1M2bjd5bWpvYWFrclg1OWFyWld2d1N5SWZqTjUyNUFiWXBEMFJ6WmFYaGpEcEpzR2RNNEE?oc=5",
-"src": "Reuters",
-"title": "US FERC grants Delfin LNG extension until 2030 for Louisiana onshore facilities",
-"ts": 1796333143.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
 "src": "Reuters",
 "title": "NSA and Big Tech sound alarm over AI threat to encryption",
@@ -97,13 +76,6 @@
 "src": "Reuters",
 "title": "US hopes to move soon on defense licensing mechanism for partners",
 "ts": 1796338502.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45NUlRTWdUOTBoX2NfTGtOWC0tbUs1cldDcUtKcWw2bmdGWVhLTTNGV09mS2YwR1FYbjBIX1FMREVneFlkLXQ3S084Smx2SW8zY1ZiTmw2dzVSUEVvTlVlRUNPeWFxTUx5NVRZTl85ZkV3bHRqRDQ4TA?oc=5",
-"src": "CNN",
-"title": "Should you drink raw milk? Here’s what the debate is about",
-"ts": 1796332635.0
 },
 {
 "lang": "fr",
@@ -3037,6 +3009,20 @@
 "src": "Le Monde Politique",
 "title": "Le maire de Paris, Emmanuel Grégoire, change de directeur de cabinet et consolide sa garde rapprochée",
 "ts": 1796461506.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWdyeWoxdGZTb2dQbEJ3TEtWU1dhTEVwOFluS3lMNURzVjFsTDl4cEkyZGJ3OHNxVE5EbkNDeGZtd3paOFBtdjZabFEzWWllajd1NXJBZ2RqVFd2aklNZlVKc1JYejEyYnIzZUwwYllaQ2N0TG1FRS1YaG9kSTRmUmpkRjB3blcweC1hd0MtLWhpZw?oc=5",
+"src": "Reuters",
+"title": "How does the vote for Saxony-Anhalt state premier work?",
+"ts": 1796458543.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil Constitutionnel pour contester les dates de l’élection, par crainte d’« expressions politiques » lors du 1er-Mai",
+"ts": 1796462392.0
 }
 ],
 "seen": {
@@ -4923,6 +4909,7 @@
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html": 1796289328.605682,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html": 1796307329.6821816,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html": 1796379329.471777,
+"Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-contester-les-dates-de-l-election-par-crainte-d-expressions-politiques-lors-du-1er-mai_6818538_6205049.html": 1796463035.8916368,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html": 1796460328.87031,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html": 1795864527.0371144,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/philippe-brun-le-budget-2027-ne-sera-pas-adopte-cette-annee-plutot-que-d-entretenir-une-fiction-il-faut-nommer-le-blocage-et-organiser-la-sortie-de-crise_6816133_3232.html": 1795887927.332662,
@@ -5228,10 +5215,12 @@
 "Reuters|CBMiZ0FVX3lxTE43R1ZPSnFwWV9CY2ZtRTdYZ0VlNF9hOFBNOG03WTJKaHkwdFhqRGt4U1pjcFR3cmh6d0JTbDM4WXRVZkJGUjJ5NDFRQjVrcmd1SGVFSDJkeVk4aVlhV1VTaE9OR21UVXc": 1796212847.3017478,
 "Reuters|CBMiZ0FVX3lxTE43TGYyeGFBMk0taXJBaGU3VmlZc2NHTTlOSHoxSlVKeW9MMDlBSnROVzRRUlMtbkxEWmFfb3NXclE0TWI0RHlHSjdNcWlBTEtwMTJ2dW5wWDBReTA1aWRJRTV1eHVPdGs": 1796370329.3455975,
 "Reuters|CBMiZ0FVX3lxTE44UHBld2ZFQXhmT2Jrel9ORVdxLTRXSkRLWUU4a0poc2dRZm5jVl9SNXQ1cHBUNzFDYVZRaDhHVW11NUNPd2tmaGZuekVfOEVJOW5pM2tDQ2VENVZKaW9Ec3pHakduTTQ": 1796461245.553921,
+"Reuters|CBMiZ0FVX3lxTE45RWtYYmVsQTdvamtkOExia3prUUswaE10eHE2a0pJbERsdThQQ3BtdUFETEg0MFlfYzhvNU5UekVkM19hWGk5d2FJaDZjMVgzQ3l1U3JLMzY5eGIyTVJ6LTU3ME9ZNWM": 1796463035.8916368,
 "Reuters|CBMiZ0FVX3lxTE45VzVXa3dBdXpFV3gzOEZXN3c4NllxQ1ZEbzZONTB0Wm9pdnJaR0NpQlVDQUh1QUpPVkxVUTkyR1VfY21TNHB2S0hxLUs0S1o5OWtvTjlXZmNGMmhQQXZEZlE2bmlvT1k": 1796226330.0830088,
 "Reuters|CBMiZ0FVX3lxTE45bm9yRmotQmtrN0w1SlFyU3lWcGZycDJvdDA3dll6aDdJS01FZ21tS3ZsdE9mRmJ1TUZmRUJZQzA0YUlHcjdjenVocUc2UmQtcVBaSzNjVndIZ2RJZlphb2M5bmU2QTQ": 1796031048.2735212,
 "Reuters|CBMiZ0FVX3lxTE4wSWVmVW05WWR5ODFraUEtNkZzZGVtSmdpTHNoVFhvZmU1NUVrWC14TnlZeWFNelZmRG5IS2s1cURVckVxOTA2UHZKUGw0bU5mTUI0blFMdzlGZ1JMenYzRFk4YXh0SFU": 1796067038.0011132,
 "Reuters|CBMiZ0FVX3lxTE50TUF1Zl9kZmU4R3RpLVhSbkx5bWRmTklWVU13RFpjaHY2RXEtNmtZWjlldS03bmhYVDcwU0UzNkdhb0VaTWhGcVp4T1U3X0psaUhnb1plZEg0cUktWnpRNE1ZZDdzT3M": 1796254242.1249337,
+"Reuters|CBMiZ0FVX3lxTE51VG13SVJFcWY2eC1lYjBsMW9BLUl2MjZFRkZyTjNRcDZSNGNUTllCX053V1g1bVVvempRRlZKQzRoaC1QdC1VbVR1U05MUG9JVDFyV29TakVBQ0kzdkpmbFVud2xMTTQ": 1796463035.8916368,
 "Reuters|CBMiZ0FVX3lxTE52WVpCUll5UWlxMkNlNHVoTUFfMkFCTzhXY00xVlAzdTZQMG15MXJXMUh2ODBRTkw1WlBHbzNNZDNkX1dZWjRYYWVVUWh3Q0RFTU55LV9CMEMxaDZvUmdzblVFZkN3QzQ": 1796090441.9358606,
 "Reuters|CBMiZ0FVX3lxTE55VzJCeGc5VFlwUk5EY21DczhDQ25KRzdLUjBhbWFyQUhiUlNmLTR6ZUQyMWZERFp4SV9LMkdZTFBGdGVfTzVUd2pxVUJCdkF3QWtsUlpGb0JMWVNjaHlfVktxZVdVM3c": 1796258728.5607584,
 "Reuters|CBMiZ0FVX3lxTE55X3BlSUZaWTlEMkZfbDNCRDZwNTEzdzM2OUdrbW1HcUhnNjJwLXdnM0dhb1hIU0Y5cGVaY2YtazZhSzRJU21Ld1AzWGpkOG1ZTVMwNE4xX1FZMkRqOEtzelJCZy11OUE": 1796421642.047004,
@@ -5524,6 +5513,7 @@
 "Reuters|CBMikAFBVV95cUxNMTFNZDVoTmV3d1BCOVZtb3MzY2xUMkdmM09NajdOMXNWdXpEUTJEUnRESXRFY0l6clN2VktQTTFBUEc3aFA5ZGRyLWE0SlUyaHRlUk82LVN3a3pHMFdpemZ2WW0xdF9SSHo0MGVHZkZYQ2RBUUdyNkJOaHBOQXJEdmJuV1BnTmlncGRDMnRqNm4": 1796247036.7139144,
 "Reuters|CBMikAFBVV95cUxPUWxYVjU2bmJ1WldmRDdFRWRiemtyV1JybVo5Z0l4OG9SdXBuLWFjbFJ6czFna21FdGlXYVdnRnVmS0hEdENWcXN1UklhbXppRG1ScHpTMTNKb3paV0EwMms4bVNTQkpKZEdUQTJ0VE1iOGl4QjBBTElpM3ZnTlFGdGN6Mk42TG9OU1d6enJsU0s": 1796231729.7063482,
 "Reuters|CBMikgFBVV95cUxNNFRhby1QaE1sb3gxa25xMVN6ek85N0lJTFNSSVR0V2pZejUwdGFQQ085ZVFlX2t0NWpaUHN6Tms5VXZwaWFNdmE2Ync2UFdCYlpHSy1vLUtEbXFoZ3FxMHN6VEdRZW5USW5zRjlxbWc0V1pudFF6TmdBZ1ZwQzlGNmNaczZVam9LUVpnQTh2OE1VZw": 1796208327.7498999,
+"Reuters|CBMikgFBVV95cUxNbWdyeWoxdGZTb2dQbEJ3TEtWU1dhTEVwOFluS3lMNURzVjFsTDl4cEkyZGJ3OHNxVE5EbkNDeGZtd3paOFBtdjZabFEzWWllajd1NXJBZ2RqVFd2aklNZlVKc1JYejEyYnIzZUwwYllaQ2N0TG1FRS1YaG9kSTRmUmpkRjB3blcweC1hd0MtLWhpZw": 1796463035.8916368,
 "Reuters|CBMikgFBVV95cUxPOFdwRzczbWtncmRVc3hFZVJuenJ2VTJMV25jTWI3M0loekVfSF85OHE4bTc5Z2tkUklIaXRaZ2dyV1lqeXM1YVRPYmlDZmJQM0lRdXh3UXlzT1lHb0U3dWhNaTZQQzBJWU9GU2dFZGROWmtadVFqVkwzTXY3XzZlVUxnZUpqQmV4RHlVeC11MGJVdw": 1796268638.080875,
 "Reuters|CBMikgFBVV95cUxPbHdReHcwVjNwQm4wcFo1MjdFMlVGMUZSYzNSdG1xOVRENjFWUVNSMGVUbl9CanhHcTAxOHVEYUluTldPSlpnNERTSzJnLTNlVWd2YnF0eHp3dUEyS3Y0U3FtbWMxdGYyX0paVEFlckhyM3pBQTl0ZlBFRF9xZFdsTTJ5YmJWb1dobjIxVXRFRUU3dw": 1796126442.1226594,
 "Reuters|CBMikgFBVV95cUxQMldfYVgxbWtOT2ktYTdsaVpjY1RFeXQ3eUdnVXVxWkhRZkFhVkd0bjNmcV9sQUV3ckhDc015cGhpRl9Dbm1jdFZMeVE2ZGJCNEp2dDJTeUx3b0dRZ1EtS3pOQWdRRWhwbDNiLUdBRnZzNFh0bU9zN1VFZGRPZ1E2Y2I2LUxKRU5yZkpmdzBIc3JyZw": 1796333441.145936,
