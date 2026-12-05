@@ -8,25 +8,11 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDloUjZiZmVXaWhEMG5ZbjlZM3R6ajJvRFo3LVVURkhUaFdLSUJOMUI0S0tMVkppbS04UnJDd29Xd1BNSktyX1FIYmFSNG8zcmpudjI1X3BYZHB0Y3ExZVh1djFTVlNWVFJJQVNsN3dyOWdTZFlkNGRKVHFYb0R3OFA1dWFnQ2RKejNvSkR2VEU2NGtRTVRJSUk2SQ?oc=5",
-"src": "CNN",
-"title": "Warren: ‘Who’s telling the truth? You or Donald Trump?’",
-"ts": 1796330100.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-phenomene-lisnard-siphonne-la-droite-du-sud-est_6817948_823448.html",
 "src": "Le Monde Politique",
 "title": "Présidentielle 2027 : le phénomène Lisnard siphonne la droite du Sud-est",
 "ts": 1796331896.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFRyVTBlaGtDYmhxZVJrY3RYc1h5bFU2RVppNm9WNGs2MVQ1Y2owYUxZTW1jQUlrUjdnVVBJMXNUQWZiY00yMUUzMS1qNmVPR3RSa0t6bVlKS29QLXJ1Ql8teURad242WU9nTU5SVTRJcWxoaG41UVNkQl9sWEtZVlRZX3U0Uy11MTQ5X0wxMENNcEFEOU5BdjkzRHYwbnMtR0VuY0hBVlVWNWhybS1V?oc=5",
-"src": "CNN",
-"title": "Inside the Iranian school turned into a memorial after deadly missile strike",
-"ts": 1796330411.0
 },
 {
 "lang": "en",
@@ -111,13 +97,6 @@
 "src": "CNN",
 "title": "Nvidia is not a sex scandal — it’s life or death",
 "ts": 1796335800.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnNqUEhjWkFxQm5ieUhGenhnM2VfcUE4cjBBSFBidWI5bzlKWXBnVUUxeEI1YkZWU0FiLWlIUTFzNEhxdm1RRTI0eGFFY05hLXFlcTRjR0c5X2R2ZGNCV3hlYml1TFNWT3ljVGY0VF9aLTZWMXJWdkZOMEFSSndMbmlkYlBSWUVuc29xQzVsZE44UWhMbWlQZ2sxdXdtVlhY?oc=5",
-"src": "CNN",
-"title": "Warren: ‘Who’s telling the truth? You or Donald Trump?’ | CNN Politics",
-"ts": 1796330266.0
 },
 {
 "lang": "en",
@@ -3086,6 +3065,13 @@
 "src": "Reuters",
 "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt",
 "ts": 1796458183.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html",
+"src": "Le Monde Politique",
+"title": "Présidentielle 2027 : Jordan Bardella aux Antilles, entre opération de communication et contestation populaire",
+"ts": 1796460232.0
 }
 ],
 "seen": {
@@ -4328,7 +4314,6 @@
 "CNN|CBMiqgFBVV95cUxQUnNNUW91bFZaTkN3VzVtRVQyVktRQjQ4SHB1dG5jRXJJTjlwcWNWc0hHdVp3MjdwSGtzdVMya3VQbmhYcGcyTzc4aE9BaUtfVG1QdUZfZTZ6cGs1eGtfSTFrQ3B5TnU2WmZUaGFYTnRoNnA0cElYX1NmNHlUWEtFZWtSSjIweFQ0QVQ3clBxc3BaSl9MWDlhSlVhQVZaX2JKdFRyV2l5Q2RRZw": 1795893327.1744592,
 "CNN|CBMiqgFBVV95cUxQYVNuX3Q3dVpTRFltVTZoMjRidDdReF9PY2lhWjR4d2RNTG5vRTVTVVNvd3VJaUREZnNMM3lNQzJCdG9kekpjZVpUMGVSSG0zTE80bklFb3hMLWlzYzhIbUEwU3RrYk9aRUZCMGJYUy1uNXZqdzVwNmlDcWlMUGZ5UmRaTXhKQmNJNThoSVBWUlNFQm9lRmR2VXM1ejhfb3YxOXJJQ0wxNHVlQQ": 1796065243.9305348,
 "CNN|CBMiqgFBVV95cUxQZFlBQVZqZGRrT2xVeUViNy1Wb1g4ZzVKdV9vSW5LYndvQUdDN1NmZ3BjaXpmUk04dHdJRnFkY2swNHVENXJHc19IdFZxU1FSOVQzMFNZbXlKTFNiR2d4SndqUU4xQzZUQlJDbEtXWnl4YkI1TFBmWjJSWnhsSnhQeER2UUxxU3k2N3hkdzU5RzVLM2UtSHJGb0szMzA4SmVQNmpGakJiTE9ZQQ": 1796275835.5568671,
-"CNN|CBMiqgFBVV95cUxQcWlPZ3l5aVp1ME1GbWVwX0I5cWFTUjlZdlJXYXpXQTgydklGUDRSaEkxdmxvclJyWDhsYWIwR05FZEYwZHBuZ3FkMVl2ZHFOel9mUE9Qb3ZPSm5fdy1SZzZqenhtb1FtenFOanQzU3pmV0pNM1lfRDNrTnFjS3JldnB3dWdfdGs1T0RlSzUxbW5nRG05LWRUUWs4dTg2bE9oSzlhUlU3aWctdw": 1795855529.6441088,
 "CNN|CBMiqgFBVV95cUxQdG1OQVgtaG0xS0p4cEdFVFlJVURkU0taOHN0RU9pZUZpZkdEb29SVzBCc3c2YVlvMVhqd2RaZ2JtNTJ5ZEJXRlRoUVpia2ZZaENua1BUQXl0N3N1cFR4dWhuSWdRUXN3SWJfbmJZaUgyOV92Q1hyZEpWSHowNTJPZEFGYlcyVk1LTzBBSWV1dkg2WXllVzIyaUZnXzlYbFNDYjlxODQ3d0ZDZw": 1796279438.4613397,
 "CNN|CBMiqgFBVV95cUxQelRQRFFOckk0d19iS09PMzk3SmpmSWp3bGdqUUxXR2pMcDF2S3UyQUZfeExyYlBsNXQ5WVJWVXpVcWloMFZNLUg1aGhjSGJZbUp4MnJDUXEyeVVsRGFtaWgzU0h1SkhINXZXQjI3Zl84Wm1qV3E2X1dsX2ljcXZuQlhHcXc5M2Y2RkF1cUs5RXBGcWtSTVpEQlFoM2V5STVJNTkzbjBTdGtHQQ": 1796107530.0101461,
 "CNN|CBMiqwFBVV95cUxOOHZmQ3BCR1R5YTU4ODRtWG1WLU5sTnBKLXp0d3dyNGQxYVZqd3BYNnZCOEdVcHJuU0s5YzFTVk1qMWlLVVIwR1A5RkltTDBzblRJOE5aTnVyeUlOc0xINGVEd3g0aVhqSGxyZUYwQ3dZbGl2MWhqcG5qVWhqYWdiNkJIVGpwME9NQ1htS1hNOW5OZmFCZFlqNnNQVjVHNlFSOGxzSEY1WTFFX1U": 1796363125.6021204,
@@ -4671,6 +4656,7 @@
 "France 24|5b2986f2-f073-11f1-bd41-87b99d4a62df": 1796452235.43268,
 "France 24|5b4f98c8-efe8-11f1-a982-eb6a257e9799": 1796394638.8518014,
 "France 24|5c046678-ef42-11f1-9899-4306bc91b152": 1796379329.471777,
+"France 24|5c2842ae-e98a-11f1-b0f5-b751ea21c80f": 1796460328.87031,
 "France 24|5c57902c-ed9f-11f1-b697-53cde7f214eb": 1796193929.3029406,
 "France 24|5d8734f6-ece2-11f1-b0d3-a14d2c0c6661": 1796138128.5850503,
 "France 24|5dd6d0ec-efd5-11f1-8049-1ba2b74b4c96": 1796387448.4165707,
@@ -4927,7 +4913,6 @@
 "France 24|fa069a12-eb0f-11f1-abdb-4bd56b55bb28": 1795890633.4415402,
 "France 24|fa5f6ca8-ee95-11f1-95e9-7dd966dbc468": 1796248842.4418225,
 "France 24|faaf8682-ed70-11f1-828c-77f38fadc132": 1796132728.9311714,
-"France 24|fabdb8c8-eb05-11f1-8633-3799870bc338": 1795855529.6441088,
 "France 24|fad5858a-ebef-11f1-a5e7-d532b70b01e4": 1795956328.499247,
 "France 24|fbf53548-ed78-11f1-a525-9d1e0043bf0e": 1796127331.2590408,
 "France 24|fcf1cd08-efe4-11f1-b51a-2bd76232482e": 1796391930.6166143,
@@ -4969,6 +4954,7 @@
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/presidentielle-2027-patrick-martin-president-du-medef-salue-la-philosophie-liberale-de-david-lisnard_6817851_6205049.html": 1796289328.605682,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/03/rumeur-d-ingerences-etrangeres-favorables-a-david-lisnard-le-poison-du-soupcon_6817886_6205049.html": 1796307329.6821816,
 "Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/04/presidentielle-2027-la-candidature-de-david-lisnard-seme-le-trouble-dans-la-campagne-d-edouard-philippe_6818211_6205049.html": 1796379329.471777,
+"Le Monde Politique|https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/05/presidentielle-2027-jordan-bardella-aux-antilles-entre-operation-de-communication-et-contestation-populaire_6818530_6205049.html": 1796460328.87031,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html": 1795864527.0371144,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/28/philippe-brun-le-budget-2027-ne-sera-pas-adopte-cette-annee-plutot-que-d-entretenir-une-fiction-il-faut-nommer-le-blocage-et-organiser-la-sortie-de-crise_6816133_3232.html": 1795887927.332662,
 "Le Monde Politique|https://www.lemonde.fr/idees/article/2026/11/29/oksana-mitrofanova-politiste-l-ukraine-represente-deja-un-des-enjeux-majeurs-de-l-election-presidentielle-francaise_6816332_3232.html": 1795950939.036451,
@@ -5228,6 +5214,7 @@
 "Reuters|CBMiXEFVX3lxTFBEblNmcG83MVRDSW1UTjRWWTZ0MnZhakRBNGRlSUx4dnV6MXNSdVB2RjdqR0wwSS1LQjdnUENab0hEdnVzNklVb1VxSTN1M0xDTmlTLU9MME5ybEQ3": 1796192127.1033108,
 "Reuters|CBMiXEFVX3lxTFBNa3dhSXFTMDlmMzljdzVEbXBDeG8xdzJjNmpVUkhiOC1kX3JSUmhhSmotbUtxdjJNTzZmMkdjd0ZrbV91NkFBcVBoczRJR3hsSUdsNGJiTGhUd0Fo": 1796431527.594612,
 "Reuters|CBMiXEFVX3lxTFBWN2hGYVEtcGFTSXc5NWFsMEl0VmNuV2ZDa3RBYTFOR21ER2lPTDBFcXVsT2EzNnh2bG9hcUJLWUluS05SZjF0YjRuUEdmVVB4U29NQzM5Uk12QW9l": 1796422528.388572,
+"Reuters|CBMiXEFVX3lxTFBZVlhpSVkwa1REelM5MXJfZjZDeFdVVzJMRG0xQUVCS25uSkRna3pjcjFfTGFhTnctQnZJZWdyNjhrQ254ZVVwMklKSFZaWExDUDB1N3ZYWkp4WnJ3": 1796460328.87031,
 "Reuters|CBMiXEFVX3lxTFBiUlQ0SzlRUVR0cnNrTHJFdnEwNnpXelVJVkMwM2swUlVVTE9waHlXenh1cXQ5bzdEZmRvY0w1WjdVcVpiWVpKR2Npb3JiOEFKM01zak9FLXNEaWNt": 1796421642.047004,
 "Reuters|CBMiXEFVX3lxTFBtQmV6aEUzTjhVRkpScXVna0VIVlpPU210WUdlRU1jZkd1RjJ3VHJCY205cG1xTWhFbk13SXhGTF9xa0swOXY0VENoRHF0SG04bERWT0NuNlZMTFFn": 1796404528.0940948,
 "Reuters|CBMiXEFVX3lxTFBuYkdNU01sS1V3ellsblJGT2p3RjhicW9abDZVZnpwM294Y2FEZUFDeVJOaUpLa1lHYm83UTZMQThXYlE4MnR6ZTlHSUY4U1JZdzg0bWppQUdjTnpR": 1796429727.534432,
