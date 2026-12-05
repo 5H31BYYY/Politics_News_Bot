@@ -8,41 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVlhaFZtYUpTbUtUSUIxUXJIX0VGTHlIY3dtaVNIbEFMak5mNkstSjkwYW40UklaREg0R19fME4zR0VMMHZSajVKR0JEcXJxUXdXcGFWVFJhZU5xa3o3UnozeUZvS0xiX2hISHNBZmRHUzFnNFpFcnQ3Ni1GVmVtUmh1RGdHQnBnamdoYUxIRkdrRE1DSUU3ZmlOcm15aU9hV0RYNUFIRnk?oc=5",
-"src": "Reuters",
-"title": "TSX futures little changed as markets await key jobs data",
-"ts": 1796383948.0
-},
-{
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Gilruth denies Scottish Budget 'creative accounting' claims",
-"ts": 1796384274.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-cinq-candidats-a-l-election-debattent-vendredi-sur-l-ia_6818228_823448.html",
-"src": "Le Monde Politique",
-"title": "Présidentielle 2027 : cinq candidats à l’élection débattront vendredi des usages de l’IA",
-"ts": 1796384473.0
-},
-{
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Council leader quits after 'hostile' behaviour row",
-"ts": 1796384495.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/vid%C3%A9o/20261204-pr%C3%A9sidentielle-en-gambie-le-bilan-mitig%C3%A9-d-adama-barrow",
-"src": "France 24",
-"title": "Présidentielle en Gambie : le bilan mitigé d’Adama Barrow",
-"ts": 1796383996.0
-},
-{
 "lang": "fr",
 "link": "https://www.france24.com/fr/asie-pacifique/20261204-turquie-villes-conteneurs-hatay-pr%C3%A9carit%C3%A9-logement",
 "src": "France 24",
@@ -160,13 +125,6 @@
 "src": "Le Monde Politique",
 "title": "Aux Invalides, l’hommage du gouvernement aux victimes de l’attentat raciste de Trappes : « Aimer la France oblige à regarder en face le racisme qui tue »",
 "ts": 1796388318.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUy1zN19EeE5DTy1GNU1IZEpIaVJ4V013dW4zUmpLZ0U0Q29yWUNleGF2WjFkUGEzRkloRU8ydkJTZVhTY1BmY0IwcTRNRE5sYlZ2UDFQR1pBdHlka3VSRUZudzk3VDJSY25Bc3hVd05FWGU2YTZ4eGdudWpXMVFkYmFjbXd6Sk4zU0xMeUt5N3RuWnQ2ZFVB?oc=5",
-"src": "CNN",
-"title": "'Do not ignore this': Key government agencies, & tech firms issue urgent warning over encryption security",
-"ts": 1796384328.0
 },
 {
 "lang": "en",
@@ -622,13 +580,6 @@
 "src": "Le Monde Politique",
 "title": "Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations",
 "ts": 1796404096.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEQzNHY0NkY1lNaUUyVkp0UzRQUEwwT0FPQUoyelI2M3kxRDl2SEI2cU90LUhyUmRELUdPUDZOV1hUeXhBS2t0YUVYWjFYcWtBdENvOTkxb2Y2b2hFVEFWeGZqUVNYT1E?oc=5",
-"src": "Reuters",
-"title": "'Ratatouille' director's new film 'Ray Gunn' offers dystopian future",
-"ts": 1796384652.0
 },
 {
 "lang": "en",
@@ -2491,6 +2442,13 @@
 "src": "Le Monde Politique",
 "title": "EN DIRECT, présidentielle 2027 : Marine Le Pen assure qu’elle ne se représentera plus en cas de défaite",
 "ts": 1796513101.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPODMwTGdON0xJSmk0bVd1ZzZXaDJTWEMyZlZtWFV2bkk3T2pfVjhCdVR5UEhfMXg1QVZwNV9mbmN5TUY0QXFSN0NIb0JkOWFNOWdCV3VLNWtwcnZzTnY2VGpJZU9XWHkzU0ZCOGQwaDVxYjRidWdNcmEzWkNnSW1LbHFDM2RzY1pXMnRNcEZ2UjVXYktPVkRCeHZhbEgzbU9FU0xjRVo0OE83Y2tUdHZ1cURjemVkZ1loNGZv?oc=5",
+"src": "CNN",
+"title": "One-on-One With Newly-Elected Chair of the Congressional Black Caucus",
+"ts": 1796495298.0
 }
 ],
 "seen": {
@@ -2970,6 +2928,7 @@
 "CNN|CBMidkFVX3lxTFA1MzRRS29YMldua0tGalktaHVYV3M1SkI2NWo4b1lRdHhsbkZJYWYyMWpRN29KODVzUmhfVm43NUl6d01TZC1udXZmTWV3MHppakpoOUFna0wyV240enJ3TFQtNkFaOTFzU2dFbGkwYWFqNy1jaXc": 1796042737.979254,
 "CNN|CBMidkFVX3lxTFA5Q3N4bmRJQ0ltampmYVBNYmRVTUU5VnpqNW5nS3F3dDd1NThPZl9jVlJZaGJsNHNyZ29RX3pvRHJxaWphLTlUMFN4aEhFZUQ1ZE00N3JWX3NRaWNZUFFzcDJ5d1NmbExyM1BRQ0t5ZFFSellOTFE": 1796382044.4818716,
 "CNN|CBMidkFVX3lxTFB1S0Nfbnh0bTJaSUF5V3lMUWxMR0lWOWFYb0djaXhZUGhvUnp5dklpUFQwTXo5QjNHTVFRUmgyTVpWTTNWd0R5NUlyaDIwU0RoZDZzaWUzNXhMQmx0RGxqWUhnSVZCSTZnNncwZk12bmZiM3BVMlE": 1796401616.573537,
+"CNN|CBMidkFVX3lxTFBqR1pfQ0JQY19Pc0l6UXV1SkNHc3J0eVVMT3liN2wzVDJibGNxWjhjZUU4RUFjWlFjbUpkMzB0NHVoRU9WcDZqZUFLeGRIMU9jYVVXS09vNTMyZEVxel92UWVPR1BYWVR4amFNSEhXUmpzdkRXZ3c": 1796514328.7739005,
 "CNN|CBMidkFVX3lxTFBrcDZqMGJpeG5DcS1jOHhoMG1pbDJUdzN1dDltbUJncDBoM0Z1Ui1GVjRTZzZ4ZG1idmQwWXMyUTB1UzlaN0cwY2lKZGt1LXVYWUQwYzJ1TEtlRWpkSzN3SGNIaXQ1N0VuSHh5NGlWZlBNZmZ4dGc": 1796181336.7565854,
 "CNN|CBMie0FVX3lxTE02U09EUHR0WDlkMzBUck1MMFRRbFdDTnVqZEg5YjFENDBONWF6aTZIWEVqdldzcGYwQldDaTJ1YmxnWmZ5cmxQMHJ1OFR1WlpEb082TlhUYWxCMkRBUGxZVjFDRlBHUUZaY3BEXzJUaFFtdnc0OTVuNkxrbw": 1796377530.3931127,
 "CNN|CBMie0FVX3lxTE05UFRUZXhsT2R6UUJIcFZCa3VmMkFIU0VUM0d3NE1OLUt5RFlvY1JKc3FBTzYzcl8zWHZETFJUbjI5QU5oSllIcGhQXzc0azc2V3dCNW5QM21iVzI3QTc0QVQ3QzFneFhhTXpfSEpUTEkteW1ha0hVLUVDQQ": 1796161527.2113767,
@@ -3887,6 +3846,7 @@
 "CNN|CBMiuwFBVV95cUxObV9WZzBpSFlLVVRLRTBmOERrZENNUGR3VVBlcGRJcVJBWkw5Tjd0ZGM1WkJ6X0l1bGpETzlBV0NyWkMwMjNSTl9ZdDZoS1dKeE9IcU9OT0tidU5OYU9lVVFlWEsxYkNtVkFnWXhkaTBrS0VkMmJHcGNyRVVOZldXMzRRV3VFOXF0UmRlck1SRE90elBQNUU2UERhV0FJNWg1ZTZvNjdkQ1dzdkl2VWxMUXltMThvX0VuemZv": 1796067928.9282575,
 "CNN|CBMiuwFBVV95cUxOdFE4UkVPQnNObVF1YWJ0eHRJTmZzQmtZMFNPT3BMQXUzZzNiLXZIdXVPX0NnaEpxYXp1RWdmVFNjWEtNWXhjeENrQmFUNzRrc1h2ZjdRVkRzYTBaZzRXR2wzUjFwdURrMUlQNDFNOHVDZThHa1o2ZEpHSDlQVFRDTjhERkEzVHRCNlVKSU85V05ka3hOSjlna1NNZ3V6dm1mQ1hDeHpaVVFLNVdHVE9mQ05EZ1M1REx1RFp3": 1796085926.1254697,
 "CNN|CBMiuwFBVV95cUxPM3doMHlWOW80YnJuYnpZZzJOa1lzNDRTNjVWUW92N0Zlb0ZxcEExTUNEVENjUWc2Zjg3a1Q5OWdxV3lPUmhwZnFxbWhETmpFMjB6TTMzLWt1YUxvMmtXdFZNZlBzYVN4ajc2blloUy04S2gxZUduRlFxNnJJWl9wLVp5NzlCaHgxNmdkY3NOQ0M4Qi00ZnE1M3dHMnItZXdfQWxEZHVtR0k3QkJ4SHdxdk03S2lBNU0wQV9Z": 1796212847.3017478,
+"CNN|CBMiuwFBVV95cUxPODMwTGdON0xJSmk0bVd1ZzZXaDJTWEMyZlZtWFV2bkk3T2pfVjhCdVR5UEhfMXg1QVZwNV9mbmN5TUY0QXFSN0NIb0JkOWFNOWdCV3VLNWtwcnZzTnY2VGpJZU9XWHkzU0ZCOGQwaDVxYjRidWdNcmEzWkNnSW1LbHFDM2RzY1pXMnRNcEZ2UjVXYktPVkRCeHZhbEgzbU9FU0xjRVo0OE83Y2tUdHZ1cURjemVkZ1loNGZv": 1796514328.7739005,
 "CNN|CBMiuwFBVV95cUxPQllocnJ0czhEQk90Q0U0RGlqVG5URXkzYWVCN0JyWWstQ3l1dVAwN1ZJUXA3dUFhRko3YW13ZmlCRG5SSllQdkNsYWtBWTdPRVhJTGRGbU1EWklyLU5KVWdTMzJVRVpFbi1JZjIwX3VBV2lESEdicGcwckVJdnpJcnYzRm9XVG1XVkk3clRIRHV3WEtXNmJIZzAyNGVkdDk0bXEzTVAtN3lua0tWU0pVdHNTM3N6cXRXc2dR": 1796344268.2927048,
 "CNN|CBMiuwFBVV95cUxQNGlTTVlFMi1qRzVYM2ZkVFc0ZjJXMUpMR3VOMGY5OXJwci11Ukx1RFBGVGZQV0h6SUFWOXQtR2JLbUkzeEtzZTMwUTB4bjhuUGxpa0xybkVzcWQxa3BHcnViTlczZ01ES3piM1U0aXpWWVowRjFRTHlOYmwtVEUtb0swM3B2Ty1pcjM5MlBYMGhEb1VzOFBzYUZYTjhGODduX0hRTkRIV2ZPWHJ2QkR6Y1JYMDl1NXNfSm5j": 1796256927.6146934,
 "CNN|CBMiuwFBVV95cUxQUUpOOGFlVjN6YnM5ejc2d3dlZVVvcjFCXzRTb0JORGh3OWhtUTJtc0JDWTh4Ujk2dWdraFZxQ2pRRmV6Ulh4ZDNSZ0NzMXdPZFZndGJtOXkwZHIxUnhUYy1QMUl3dFJXdUs1ZHNYbnZjeFJVdzRybW5jdm1POXRtNVo5bWI4bzVMYW0zeDJNdXZ0ZE5IVWd5VFpRYjJrRU14UUZYVzVlMjZYQUFsWGEzckhGVXhaMzl1bGlZ": 1796214636.7847598,
