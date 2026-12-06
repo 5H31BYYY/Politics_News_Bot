@@ -8,13 +8,6 @@
 ],
 "recent": [
 {
-"lang": "fr",
-"link": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-edouard-philippe-doit-sortir-ses-tripes-dans-sa-campagne-exhorte-gerald-darmanin_6818299_823448.html",
-"src": "Le Monde Politique",
-"title": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
-"ts": 1796411425.0
-},
-{
 "lang": "en",
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
 "src": "CNN",
@@ -139,13 +132,6 @@
 "src": "CNN",
 "title": "Why John Bolton’s decades of public service couldn’t keep him out of prison",
 "ts": 1796419980.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1la1JwWUpBR3J0ZVRmSUlTNXBGZ3FJbjVfYlpGb0lUbUIxbFBCYTlzUFVWUHZEbFF4OGN4djQ3Tmo2SjV5N3FLUmhxQ1VnUEIyWnBQa1FVQkNjb0p5RDRrVDB6Sk1ETExrSU5SODln?oc=5",
-"src": "CNN",
-"title": "27 gifts for your boss that won’t make Monday morning awkward",
-"ts": 1796410860.0
 },
 {
 "lang": "en",
@@ -1637,6 +1623,20 @@
 "src": "CNN",
 "title": "‘Serious mistake’: Photo shows Jensen Huang’s handwritten notes during testimony",
 "ts": 1796539560.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/france/20261206-%C3%A0-rome-marine-le-pen-cherche-de-nouvelles-alliances-europ%C3%A9ennes",
+"src": "France 24",
+"title": "À Rome, Marine Le Pen cherche de nouvelles alliances européennes",
+"ts": 1796531739.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html",
+"src": "Le Monde Politique",
+"title": "Mort de Quentin Deranque : Bruno Retailleau et David Lisnard réclament la démission du député LFI Raphaël Arnault",
+"ts": 1796540587.0
 }
 ],
 "seen": {
@@ -3311,6 +3311,7 @@
 "France 24|7add5014-ef3d-11f1-8048-21b98fc38eca": 1796321727.0300798,
 "France 24|7b03c0cc-ee30-11f1-8826-972d38121974": 1796205640.5561144,
 "France 24|7ba7fb88-ef2a-11f1-b9f4-87f030313e2c": 1796409039.3642995,
+"France 24|7d2f9cf8-f12e-11f1-97fc-fbd4d4e65858": 1796541327.2484503,
 "France 24|7db01b40-ef16-11f1-8d54-234810e6ae84": 1796320843.6288948,
 "France 24|7df1f3fc-ed91-11f1-b10f-7ff515b6faec": 1796138128.5850503,
 "France 24|80628e04-ef02-11f1-be67-ad8fd8ff343f": 1796382932.2221894,
@@ -3688,6 +3689,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html": 1796510727.0704403,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/05/sur-les-reseaux-sociaux-la-multiplication-des-medias-independants-geres-par-ia-et-pas-tout-a-fait-neutres_6818565_823448.html": 1796479251.1726415,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html": 1796532329.4426982,
+"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-bruno-retailleau-et-david-lisnard-reclament-la-demission-du-depute-lfi-raphael-arnault_6818788_823448.html": 1796541327.2484503,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html": 1796495437.23456,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html": 1796483727.2416964,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html": 1796469328.187898,
