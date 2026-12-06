@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWEIzRTRocUxaUHFXM3V2ZFhlV3RmQk1vbF9MQ29tUE1SM2k0a2ZkaUZTNE13V3cxTlN3clNVck8weWlVcl9MallnanVHQ3IzamQ0XzhBVTYyUEdxYkt3MzVpcFFXX2MtdGI2ZU9LUVJYTF9DaUc4TEczOWExdUp2RG1MUlNyRER5YVd2N1VmUlNPeXNKUXRr?oc=5",
-"src": "Reuters",
-"title": "Trump touts US industrial revival at defense forum",
-"ts": 1796437183.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb0RNd1JrTEtiaWs0aTBTTXUyZVBlLXFQT21Wb3kzSFo4R2JBeUlQSW1LNG9FY2w2Zmxyb0cwMGJYdUZ5VG1kZDdid3JfeFJfQkJNM3hoa1RoVmFObk9xazVqdTlpZnRONVJVTnRZUDNRX3JHTjdyWG0zVXkyX1RqalpGRnJCRVpiR1d2OFRrWWVqOUZOdnNBX0xOQzE3NXU3d1BLV19SZzlNbVc4cEVuRDFWLU0tVkdnSGNEVw?oc=5",
 "src": "CNN",
 "title": "GOP Rep. Mike Turner On Trump's Claim Jensen Huang Was Exonerated: \"Absolutely Not\"",
@@ -1413,6 +1406,27 @@
 "src": "CNN",
 "title": "Netanyahu rival faces looming deadline to announce new government",
 "ts": 1796565859.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONTRhQjhLZzBBa1hGNU9SRkhmeG5XZFFmeFFkY1JfZWdvOWl0MTB5emU4UFc3S3RJY1FEaWhpNVJJaGo2b0pkNUg3aVVkTWlONV83NUpIMFdHOWs2ZDlaNHlNU0hHT0NqU3JVRDU4X21PVUZnLVpIVHJfQ3dpRllVdENqSWZaaE9BWDU2OVEzZWFMTGdXdnFlcjFwcklVQzVYN0pDXzJmcWQwQUdZN3M3c1Vhd1BlSHdCVndXc25KM1hJX2V3R3BJOWkzUDJNS2tJNGcySVQ2NnpRNGJFZFdvWnRvdEZWRVFPQlNjM3RzdGhPWnZyRUhJMDJ6VFFnVWc2X1FiX0FQMGh0SUEyUjVDdw?oc=5",
+"src": "CNN",
+"title": "Sen. Chuck Schumer to retire in 2028",
+"ts": 1796560782.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tY0duMndEa21nU1owODV3dWd3NXhMY3BHdElFLTlVQlA4Qmk1Zi0tdVQxSEltN0Nac0plSzhVVEFpSE52eHR6RFpxdnJDN3JVa2tJNmx0eHhyU3dVOWNjazh4ZFhmbk0?oc=5",
+"src": "Reuters",
+"title": "In Gambia, marbles cast by voters counted as Barrow seeks third term",
+"ts": 1796563800.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
+"src": "Le Monde Politique",
+"title": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+"ts": 1796566780.0
 }
 ],
 "seen": {
@@ -2384,6 +2398,7 @@
 "CNN|CBMikAFBVV95cUxQMWxoNGVUVkRxM3pZdHRjbFhwam9vRTU1T0laMGF3YUtSd1NiMG9iUmIxQzN2aWY2MGFXM0FkbVgtRDFUamp1NWVjUlVaSUtqNnpteUtxQklya2UyOWdPa0FZc1NrXzlSSzh3V0I2Ul9HYzBfaURnWU15WGZWSk81bHgyZ2ZZM1pUdDluSFpsQW8": 1796067928.9282575,
 "CNN|CBMikAFBVV95cUxQOWRIRGxzZW04Sko3NmtHSjZvZkdGRUt5UHVYQ1dfbnJKNE5NN1NDQ3BiZTJOQnNCWmx1RWpyZzhOYWhVb3BfUzkxN2xQaXpCVEVqQmJHNDZGOVhTNFJiaWhxZGRGVFRKZHdJdE1ieWE3TWl2d0tuMmZteG5qN1lzX2dqbDFRdGRqVDltXzFta3k": 1796042737.979254,
 "CNN|CBMikAFBVV95cUxQWXdvZ1VoV056ZTVLbXQ5Z19QRjl6RGh1R1lDbG0zZmFMSkUtd2JUUXVTRVA1X0VvNkstSVpIQlpVeE9yVHhvUnpsWjg3dFdCODY3QnNXRXZfdFVDU0dyM0tQU1Ftdnh3V0Q4c1NiTWRLa0NJdzBzbGMtSHJvYkcwSUVteGI5X3ZqaERnV3BTalU": 1796124645.7365594,
+"CNN|CBMikAJBVV95cUxONTRhQjhLZzBBa1hGNU9SRkhmeG5XZFFmeFFkY1JfZWdvOWl0MTB5emU4UFc3S3RJY1FEaWhpNVJJaGo2b0pkNUg3aVVkTWlONV83NUpIMFdHOWs2ZDlaNHlNU0hHT0NqU3JVRDU4X21PVUZnLVpIVHJfQ3dpRllVdENqSWZaaE9BWDU2OVEzZWFMTGdXdnFlcjFwcklVQzVYN0pDXzJmcWQwQUdZN3M3c1Vhd1BlSHdCVndXc25KM1hJX2V3R3BJOWkzUDJNS2tJNGcySVQ2NnpRNGJFZFdvWnRvdEZWRVFPQlNjM3RzdGhPWnZyRUhJMDJ6VFFnVWc2X1FiX0FQMGh0SUEyUjVDdw": 1796567432.6005578,
 "CNN|CBMikgFBVV95cUxNMUJFUlRMNnY4R1lobTFYZ2xOZlE5VFFSVXhDWTVzbHVOYVE0Q3BCbkpnNnNrUE8temxyMGEtc0xwUUZRemdtSTR5Y1FhUTlEbzh2bFZkRHl0cFN1ZjRTdHllMzE5YWptQnoxYXJpN3dMdU4wSDZWOUZYOV9jcy0teXNZQVp0cGx6SHd1UTdkTWZ4UQ": 1796317247.4628808,
 "CNN|CBMikgFBVV95cUxNRjV5TGdQRU51em9XM25POWJ1LXRLZUc0SkZYbkMwR00zd2VjNi1TUzRLQURsUlZib1AzTmkwZmlsTmpuZGQyOVF2NmxYenRhYmZUMTY0S3gzSnJHUDZmRms4TFo1WUZmTUdtVVd1SkZ0N1FoTlgySWRJckh3MUthUjdjUjgweEZuSzl5V2RBQmFVdw": 1796430636.4847126,
 "CNN|CBMikgFBVV95cUxNUFAxellya3dMU09zM2kyM0I1bVY4UFpxZ01FbWVqVjZqN3A4cUZ5WnJEQi10NElnclJJSncwODE2b21zVnBrVkN0a01kZjRURm5STGhrRzExQkkyOERPNmNnczFJZjJ6Q1RVNVZtTUNUb3VrVmNXZndCdkV2bFRSUHAzRDZBUWt2RWpBSjJQQi15Zw": 1796310945.2499104,
@@ -3008,6 +3023,7 @@
 "France 24|525437e0-ecc0-11f1-a42c-435553adf0c7": 1796046329.9577358,
 "France 24|52eb1c08-ecea-11f1-a08f-9bf9a22ac6f3": 1796116526.220294,
 "France 24|531edca4-eb3d-11f1-beb7-714b1e16d73a": 1795968931.2968564,
+"France 24|534c14fa-f17b-11f1-bafe-a1800c72fdd3": 1796567432.6005578,
 "France 24|53530506-ef0c-11f1-ac99-750f2e1d3e24": 1796303729.2769294,
 "France 24|53ae64dc-ecb4-11f1-8a2a-abb3eb6e90dd": 1796041847.5768542,
 "France 24|53d68d48-ed6a-11f1-b175-0d8ee8ffa24e": 1796124645.7365594,
@@ -3470,6 +3486,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html": 1796469328.187898,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html": 1796553040.1484776,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-marine-le-pen-assure-qu-elle-ne-se-representera-plus-en-cas-de-defaite_6818550_823448.html": 1796513435.058772,
+"Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html": 1796567432.6005578,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-suivez-cette-nouvelle-journee-de-meetings-avec-raphael-glucksmann-a-paris-et-fabien-roussel-dans-le-pas-de-calais-marine-le-pen-attendue-en-italie-aux-cotes-de-giorgia-meloni_6818550_823448.html": 1796535925.435652,
 "Le Monde Politique|https://www.lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html": 1796058053.9321089,
 "Le Monde Politique|https://www.lemonde.fr/politique/video/2026/12/01/greve-du-1-decembre-le-mouvement-s-essouffle_6817278_823448.html": 1796152529.2070026,
@@ -3668,6 +3685,7 @@
 "Reuters|CBMiZ0FVX3lxTE1ZcjBVUlFweVc1M1phU1pSWWpfX0tkb3VOa21QWUVmTEQzSnV1SmpKUE1ic2h0cjRwN1FNc2tqcjBOT3l1UV9KYWlUaUFkd25hREpScE5pVUt5RWtFOHhUcGoyQTV6d2M": 1796254242.1249337,
 "Reuters|CBMiZ0FVX3lxTE1fenpabXkyUXRWdWwwdWFyMVJhaXh4UXNFOUJRR2dhVmhaQV9mOEswbExxZ01rNU16WnMxUkdQdnhoTldrNExzRWFsM3JqN0FRY08ydXQxaFpKQlRmbzJ0SDAwNXhQZ0U": 1796391930.6166143,
 "Reuters|CBMiZ0FVX3lxTE1mTWlRWTA5V2ZaOFplcTE5Ty1VTTFhZ21wVkZBZ2N3NDJaNjZEdTNfSlowODRPZVZwWHI3QS1HTnFXUFplNjJNQjd5OEItSXZKVnR1eWxYTVpkUlgtQkdrdmlLYlMtREU": 1796287528.6343002,
+"Reuters|CBMiZ0FVX3lxTE1tY0duMndEa21nU1owODV3dWd3NXhMY3BHdElFLTlVQlA4Qmk1Zi0tdVQxSEltN0Nac0plSzhVVEFpSE52eHR6RFpxdnJDN3JVa2tJNmx0eHhyU3dVOWNjazh4ZFhmbk0": 1796567432.6005578,
 "Reuters|CBMiZ0FVX3lxTE1yX1ZNeUpYLTVzNjdKSnpJRjlIVzcxR0hYMHBZdWZjUGM2eW1QQ25WTENhS1pSSHR6Q2Y5NGY3aFpaUlFhOGFDWWRQX0tBUEloMFhBSmloekRveE9jMlJjVUFfVHphdjg": 1796280327.5773213,
 "Reuters|CBMiZ0FVX3lxTE1yaHRlQ0dwTEgtNkt3SzV0QmlMN2xoSmxaenM0ZzdsYXFtU3cyeFBrMGE3V0ItRkt1S0Nwc2tpRlRlTFI3X0ltOTB2ZmFoUm9xYUJOcDdrNG81Mnl2Vzh0NUFLbl80VWc": 1796424328.267431,
 "Reuters|CBMiZ0FVX3lxTE40S3BLd3ZrTzBTeWRDa0NuZlVWS0tpc1YtWFptQUd4bkRYblRTcHE1c3JpUkZ2Tl9qTVR3MXRnZlFaTkllMHBqbjBUNTJDOWN3NmhJRHlGNEtXYnJNdlFMZk9zblZQc28": 1796431527.594612,
