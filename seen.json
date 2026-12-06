@@ -8,34 +8,6 @@
 ],
 "recent": [
 {
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Man, 28, denies killing politician Ann Widdecombe",
-"ts": 1796397391.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHZ5T0xaZTlVTE9UTlNUcXpueGZJR25aTDRKSWIxcmRCTk5ydGhjXzEtbVQxbHd6MlNvelBVUzhLSEFTdnRONjBlVmJDY1FGbXZLN05HaUJHTHNPb21DVktQNXN4OHAwSFBfWWlCQno1dmF6M0tpaU44V1NqMFMzWExuTG1oay1MNnRkQnhqdE1zaHVzZlVDbVZoclVFbHB2S1JyNzl5YkprckI2cmNCZlJxQ21EV0lKSnQ4?oc=5",
-"src": "Reuters",
-"title": "German interior ministers say safeguards in place if AfD enters state government",
-"ts": 1796398082.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOTNJSERuQkgxVUF1YzUwWTRvbmswWTcxUUVibWM5MGEyM0cyc2VZb01VRWR3T1dqWXpHcFRiQ0lGamRiYXlsNmZwUjZvSzJsc05ITGItWGZROC00RkJFYkxFUE5Mc2pya2JCQTd0dFRZeXEtRElxOTAzMXJFa09TTEcteWcyOGRVcW5IcFVJcG4yTUVpS2paSVNfaG5RMWNLVlVES3l2aDRCeWlzXzJ2SnJadHlDUkdtaTZB?oc=5",
-"src": "Reuters",
-"title": "UK man pleads not guilty to murder of ex-minister Widdecombe, plot against Farage",
-"ts": 1796398125.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHpwck9zY2QxWTdtVGlONkNZd0pZbjNVcnJPa2duU0M2T2lxM2g0RHE4dEVCQk1tM0RHWkZzZElzVGM1blRRQzdxRFMxN1BBTGZwUHBnV2plXy1UOUZzQWJDZjgzYnlDeDQwbE1QdHNuVU9nSWo5X2YwNy1CYm1Uc3hOT1BxZXNBc2lZWVp3bXZhVndXUjZrdFNid3BNUkFSV1hiZ29MMEZIb0l5MGVEQmhzY2RMRC0wSGVzbkQwcnhYbE01UGZOLTNKdUtYRzRp?oc=5",
-"src": "CNN",
-"title": "Game On: ‘Doomsday GO!’",
-"ts": 1796398200.0
-},
-{
 "lang": "fr",
 "link": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
 "src": "Le Monde Politique",
@@ -111,13 +83,6 @@
 "src": "BBC",
 "title": "Number of places for each country under UK-EU youth travel scheme revealed",
 "ts": 1796401383.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HR056Mk5XOUtSNnh5NHoyOUFCZkdPZmJPVWQ2MTUtZW5PWWh1RmJzUkM4eDUta0dRaWlrYUFCRFZyd1A2MVBDV05SdzY4MHVzMzc0ZkxZNlN1R0I0U2VqbVloa25rb0k?oc=5",
-"src": "Reuters",
-"title": "Trump says Congress going into 'tricky territory' with Epstein bill",
-"ts": 1796397910.0
 },
 {
 "lang": "en",
@@ -3273,7 +3238,6 @@
 "CNN|CBMinwFBVV95cUxQa1luZVBTc2EyckxiSzZHUnFsOUU2VkhESTZUYzgwQmJjaGc2R01mV3BYcUxtVW4yU3g4RFdOVHZ3Q1d6c1RBbHlaZWM2REJuUFE2OS1fMWJ6SmpjaVFlZHdGbjNfQWJVZUdST1FuTTJNbmwtSmd5VXV3emxNQTh2dmJsVV9tYkpSNjlzMkZSeDFGS2tJR2FWUmNxaV85bUE": 1796468443.9242074,
 "CNN|CBMinwFBVV95cUxQclloaHZ5MGl2a1dOUVVWbVZpSjR1NzJTUHZ4SHd6R3JzdnQwa1lEaTZVOVlTcy1TNmxHb1dla0UwaVdvVjVON242UVhWVWphdXVTRWRUSkVUZm5LajhKcjhMWlJjNWZUQTF0VE53Z1lESFhvaWljQm5iSW9wMkNsQ2ZXQzV6U3lsMzBnODk2elhWZm9MWEJwbmFfLXpiZkU": 1796373036.8583786,
 "CNN|CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy": 1796328929.590005,
-"CNN|CBMioAFBVV95cUxNb1FFXzF4aXQ4emN4dTJCVkdDVlItYWpDTVg4WWNsejhodWRyZjlDaWVJYWRPeFJoUHRkRmlVVnJKY0JuX2JOMzJmVUwtbnlUbllZM3VFNkg5UGdUcExqV3A5Tm53UjZyam14U2c5YlNTbTFiUEduWW82TEcyN3otNVhKVjBTWG5pQ1duYXp5aU8wUU4walBmZjdJOWhBd3Bz": 1795923036.8914392,
 "CNN|CBMioAFBVV95cUxOM1Q0eEY2VzFGRGhyNTJPb2dUdE1naUVLLWMyVVFRbVphZ3drRDRwZWtubWZxMVRMWFloMWtUMXRvdnQwcmtCcW5CdXhhYXhnVTBGNlRHUjFTcnVWNGdZNkh5aGl5U0ZRQmgzV2JsZHU5cnVTMk9DdmhnXzV6S3YyNjJzTlp4NC12REtfYXpKZ25nTHltV05GRENXUXNJeFFj": 1796376635.9272482,
 "CNN|CBMioAFBVV95cUxOMWJHQWxSem5NWV9nTF9pa21hdTZ2SXIwVlMtckpoanFwWVNzYUtMQk9mWFp4WF80QWc5OHNRbm5vMWR1X3dlUEE1MTEySTExWnVwSGNUa0NZQmNHY245OWV6cDVGQ0VUQ05nMmJhemJhS3lTSU1ITkdhY1JuZmhTQ0tMcjNFcklvQzQySHFLTWZmX2tTNzhrUXZNUHkzX19O": 1796326245.1615038,
 "CNN|CBMioAFBVV95cUxOWWJIOVNnak14dFFJSU9LVGpyblVYcU0xQmUwREx3YzAyQUJZSkVraFFaWFhvQUhoSlYyYkhUbWxMa3NGeHpOUFRYTXpTbnA4VHRmOVR3dy1xVENSdzFCeWZqMTNJNlEzMlh1bVIwYkJMUUxNM2NSZTBfRENjbmMwTVRmNFo4VEVIT0UyajYyQXVQN1RBWEhuZVZ2bUFSbTB6": 1796430636.4847126,
