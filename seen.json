@@ -121,13 +121,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiUlQ0SzlRUVR0cnNrTHJFdnEwNnpXelVJVkMwM2swUlVVTE9waHlXenh1cXQ5bzdEZmRvY0w1WjdVcVpiWVpKR2Npb3JiOEFKM01zak9FLXNEaWNt?oc=5",
-"src": "Reuters",
-"title": "Disappointing factory activity threatens global growth",
-"ts": 1796412681.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
 "src": "Reuters",
 "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
@@ -1623,6 +1616,13 @@
 "src": "Le Monde Politique",
 "title": "Mort de Quentin Deranque : Bruno Retailleau et David Lisnard réclament la démission du député LFI Raphaël Arnault",
 "ts": 1796540587.0
+},
+{
+"lang": "fr",
+"link": "https://www.france24.com/fr/moyen-orient/20261206-taraneh-sevda-najmeh-plus-plus-iraniennes-condamn%C3%A9es-mort-pour-motifs-politiques",
+"src": "France 24",
+"title": "Taraneh, Sevda, Najmeh… de plus en plus d'Iraniennes condamnées à mort pour motifs politiques",
+"ts": 1796542895.0
 }
 ],
 "seen": {
@@ -2158,7 +2158,6 @@
 "CNN|CBMiekFVX3lxTE1tVFQ3d3pJMUhpd3lzQi1sVEdvLWV4VGQyOUJBSWRVNENFcDM4QmdvT3otbXNueGc1cTlPZHhXU0lPZVBaWkVvQmlNbXpDMjRNRWdwOUdCQllwa000dTVWR3lybVVmYXYwb2p6b1FYcVdSbUpWT3ZzSk93": 1796494527.0703247,
 "CNN|CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn": 1796327144.2769978,
 "CNN|CBMiekFVX3lxTE5lN21qajJwd1FhalF5ZWswMC1TSGF0cTB3cWNQeU1xQ3ZhaUo1dlc3alNjYmd4Y2JMdlVrOUhRVmRfd3hpRFRYcmZVeTlKVlRnVHljOHdlNHJrSEhKcUVJMl9IZWwyN3RSd1R6YmZlR0FnbUc2UnJ4d3dn": 1796489127.3405964,
-"CNN|CBMiekFVX3lxTE5sczNobnVPM2xlcFJfam1uQjh2OWNOd0VyUUNyX2JldHZYb0pHY3c4UlRCcEo4bjNQZE5XUTluTlQyaUFaT2tXWE9PRjdzcVpiNHUxV1pxZnYya1ZjbjVrMTNaeklhN2tVSjBuV0dBQXFYR21uczdubmJ3": 1795937442.34029,
 "CNN|CBMiekFVX3lxTFBSU203SGZIVFZGX3ZXeGV1QnpvS1NRbGVLallHY2ZwVUllbWVQelR4UWRNS2tBOTB6M21WUHNwWUFIRFBTMzZzSW5ORy02UURHcGVmLTRCSEtOcFdYdWxCaS1Da1lNXzJ2d3dWV3BvQlpzeHd0Tm1CWWt3": 1796382044.4818716,
 "CNN|CBMiekFVX3lxTFBXaTU4T3Z4VUU1M3RxNlV1Z2d6UldQSUhMdjYtSjZvbDNsS2VwN25zOG95aHR6NnVzcjdrdWJKYWN6MTR1emJGeE5fdi1hU3FhQzdXeGdiSlhYZG5rTkNEbEtzaDlRcThrYTN0TU5sMG9FVS0wNmpCYTBR": 1796119240.4479487,
 "CNN|CBMiekFVX3lxTFBiS1hzckN0aEJ2N18wOTJDZ1Rac0NNWll0WUR6YTAtcWRLTWp6Qm1kV0VxbG1VRWZGRkx6amRfRE0wRVhzazJzVGRlZjFBbTJFdlV4RDlMVU9NTm16OXgwMjlBQk4zN1YzQXpROWtpaHRnaFRTYnBkQ0Fn": 1795958127.0953562,
@@ -3206,6 +3205,7 @@
 "France 24|475030d8-ef27-11f1-8a78-6d1cd9300565": 1796310945.2499104,
 "France 24|479b281e-ed96-11f1-ac22-e7b447e5350d": 1796138128.5850503,
 "France 24|491ea7fa-f094-11f1-a8d0-f71cb14d6fd0": 1796470243.0317779,
+"France 24|49379e72-effe-11f1-bc01-9984f6fb16ca": 1796543126.707882,
 "France 24|498d6846-ecd1-11f1-8b70-f3733cfd36ff": 1796058931.0742705,
 "France 24|4995291e-ed85-11f1-a9cb-9f875f16c8aa": 1796132728.9311714,
 "France 24|4afd43ce-ef40-11f1-a44a-eda40c653eb4": 1796321727.0300798,
@@ -3312,7 +3312,6 @@
 "France 24|8508df7e-f08f-11f1-862c-757ad297e30f": 1796468443.9242074,
 "France 24|8521b87e-ef30-11f1-94f6-35f25f418386": 1796317247.4628808,
 "France 24|87879566-ec06-11f1-91ff-7b8f82820de0": 1795968931.2968564,
-"France 24|892c5574-ebc4-11f1-989b-cd08ca096df2": 1795937442.34029,
 "France 24|8a16ef7e-ea4a-11f1-9ab5-a77168cc0744": 1796023836.167074,
 "France 24|8b9fd410-edaf-11f1-838a-f9fbb889f851": 1796156127.308697,
 "France 24|8bcdccac-ee4b-11f1-b6eb-79f873bbab51": 1796221836.2965446,
