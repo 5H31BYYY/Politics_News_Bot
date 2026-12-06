@@ -9,13 +9,6 @@
 "recent": [
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHFER2l5bVl0R3YwVC1kVm93OF90YTA1X0NrbU5pZ1EzR3FSQWVjSlp1Q2tyU01nY3Z2OV9FOUlNLVhOMXZ4X0FkazRwMUt0VUJCRGg1aFNENGJ1bkFvY1RteEViOEpKVnFTRTV1S3AtYzZ3VjJKdnhwLWktLWdjeHFGZU54eXIz?oc=5",
-"src": "CNN",
-"title": "Anti-government protesters gather across Lebanon in ‘day of rage’ called by Hezbollah",
-"ts": 1796394423.0
-},
-{
-"lang": "en",
 "link": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss",
 "src": "BBC",
 "title": "Edinburgh's tourist tax raises £14.3m in first three months",
@@ -48,13 +41,6 @@
 "src": "Le Monde Politique",
 "title": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : une marche contre le racisme et en hommage à Pengo Bossio Wangi se déroule à Paris, après la cérémonie aux Invalides",
 "ts": 1796395689.0
-},
-{
-"lang": "fr",
-"link": "https://www.france24.com/fr/france/20261204-presidentielle-2027-%C3%A9cologistes-lfi-presque-allies-droite-dans-impasse-recap-hebdo",
-"src": "France 24",
-"title": "Présidentielle 2027 : Écologistes et LFI presque alliés, la droite dans l'impasse, le récap hebdo",
-"ts": 1796394457.0
 },
 {
 "lang": "en",
@@ -2176,6 +2162,13 @@
 "src": "CNN",
 "title": "Jaina Spagis, who offers a lifeline to San Bernardino’s cats suffering on the streets, is the 2026 CNN Hero of the Year",
 "ts": 1796522400.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnVyYkxBNXpBUVM3ZFlMS2Z3QVRwVk42S2RRZnVpd2lWSHVfNk9GMUd3Ti1fZFdkVGtaQUVsUEpQU2xZSnJUN19ya3F2ZWZpeDFZMWpoQUlVQVZuWGtyRmZVYXZKbld2dHRCU0gwZzIwNEN6SVR5MXlwQzRvZUlzUm12aWkxUXJRanZnVjN3WjR0VUpBajRpc2xSMA?oc=5",
+"src": "CNN",
+"title": "Miley Cyrus tearfully accepts CNN Hero Legacy Award for Dolly Parton",
+"ts": 1796523871.0
 }
 ],
 "seen": {
@@ -3303,6 +3296,7 @@
 "CNN|CBMimwFBVV95cUxNLUotVjEyaUJ4YXh2b3QwMGU2QUNoemZQQVB4b1pDbkU4NEJfSXRNRzZoaGtXZThadzJrSlh3RGVMMXlSR1hfSkR1S0tHZnZHYjNXZGJVcGxUM2FPSGtSb2xJUkhtYWRNaF9SWHNKQU5rT0ZMeUl0UzJtWld0eUdQTjlhU211SksxVk5Pcks0LV9Cb0g2eWE5a29LOA": 1796375729.9783905,
 "CNN|CBMimwFBVV95cUxNV0piNDNVMWVFV3Z6SmttQWhXYjEzUjhRYzRnTEJjbGNwMWtidkh2TmZfR3lWWnVwcmt0QnZFbzQzTjRsUnRYSl9VSG0yMC11ZFBHa0NKQnk1TGpzNF9KVDU0dU5VT09lRWMxcVZlTkxXNEptQ1V6QVVfZjBrd0loTU80WFI3dFljbW9ZWkdFVUhWMmV3YWhPWTg3bw": 1796312728.599036,
 "CNN|CBMimwFBVV95cUxNZDloUjZiZmVXaWhEMG5ZbjlZM3R6ajJvRFo3LVVURkhUaFdLSUJOMUI0S0tMVkppbS04UnJDd29Xd1BNSktyX1FIYmFSNG8zcmpudjI1X3BYZHB0Y3ExZVh1djFTVlNWVFJJQVNsN3dyOWdTZFlkNGRKVHFYb0R3OFA1dWFnQ2RKejNvSkR2VEU2NGtRTVRJSUk2SQ": 1796331656.6435854,
+"CNN|CBMimwFBVV95cUxNcnVyYkxBNXpBUVM3ZFlMS2Z3QVRwVk42S2RRZnVpd2lWSHVfNk9GMUd3Ti1fZFdkVGtaQUVsUEpQU2xZSnJUN19ya3F2ZWZpeDFZMWpoQUlVQVZuWGtyRmZVYXZKbld2dHRCU0gwZzIwNEN6SVR5MXlwQzRvZUlzUm12aWkxUXJRanZnVjN3WjR0VUpBajRpc2xSMA": 1796524236.2952027,
 "CNN|CBMimwFBVV95cUxOWm5zN3RwNHI0SFRvSnBoSjFJVGdRRzkyMUstX1REbDZQZ291NGVkZzBFU1NnRWNQU1luWXd2Umk1TGlyeHQ5SWQ5S3lwYVYtMXJicFRuLV9BZWFvb0ZWbzhEWjBFMmpEX08xQnFjbHY3OU5KQzVGZndTSXlzbTRpWWR1d2U2QmVkNzRnM1Y0cEVDdV9yV2ZCVzA3UQ": 1796156127.308697,
 "CNN|CBMimwFBVV95cUxOZXhHYVRYMS1MRlNnalJFQWdWRFk5RVdWX2U3Yk1QTFMtTlFsMXBOUFNwRE9Lb042M2g5ZUlmblE0SElBSERkamhuT1ZuQWdhcW5uYTJuZ05tY0JqbVR4cGp1VU9raWJSY1dSY0VZaXZSXzdsZnE0N3NQVjA3VDdLYWV0NFB3YV9LaTI5bWU2NWhSdkdtbW5FdG82Zw": 1796310945.2499104,
 "CNN|CBMimwFBVV95cUxOaDNzYWF6NDlMblg1d252UnRpbjNNX04tNE1YMlU0R1hCamZQRWlkbWdDUmpnd3dVQkZlSlJGOUgxLWk4RDA2THZwRHFSakVNdG5qaGpZcFBqWkx5OGZfcTdQaXNyM0JTN2ctNUd5M1Q5ckhaek56TXpGbXhCLXhjSUxGRXp6eXdaY2syNVJtcmY3aGpBdVNCN2t5Yw": 1796099435.5677164,
