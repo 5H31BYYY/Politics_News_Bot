@@ -37,13 +37,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d010ZkYxdGlrd2F0cVVuYmpSU2ZSV0ItbTVNeENRaUdRdDhIZEtUcVNUOTZNNVl2Tll3WW1JSnpITlp2bkk3ZWhTQ0FMeVlCVHVVeXc5Q0ZLT08yd1o1aDFyRUtfa2UybHhYMEV2c1UtWEtia29ZMzlKb3E?oc=5",
-"src": "CNN",
-"title": "Brooklyn chef dies after brutal subway attack",
-"ts": 1796423514.0
-},
-{
-"lang": "en",
 "link": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
 "src": "BBC",
 "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
@@ -160,13 +153,6 @@
 "src": "CNN",
 "title": "Behind the scenes with Kaitlan Collins: Trump voices support for Jensen Huang amid Nvidia scandal",
 "ts": 1796432826.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmdZUWx4cmlXX0lKa05ybHRnaHJPSWpEX245V3gwSDlGY0NSTFF2b2IzeG80MVdvQ1VHeHdIR2tMbk9wdlBUQ1FBdDdBZENqaWdwNTl1TTdYQU9UQUJLZWNUQ1o1OVEtYkkta241YjZiYXVLMzVFSWs0SThEdVYxci13?oc=5",
-"src": "CNN",
-"title": "Brooklyn chef dies after brutal subway attack",
-"ts": 1796423514.0
 },
 {
 "lang": "en",
@@ -2973,6 +2959,7 @@
 "France 24|2579639a-ee36-11f1-8cde-6790f713e0e6": 1796221836.2965446,
 "France 24|275f5d6e-ecff-11f1-941b-639be4608576": 1796073329.2818522,
 "France 24|2874d38a-f08f-11f1-9624-593443193eac": 1796468443.9242074,
+"France 24|288cfea4-f118-11f1-b699-0f0adafd616d": 1796553924.8367255,
 "France 24|28bf4892-efe1-11f1-9a3d-338171dc9514": 1796390129.1447244,
 "France 24|28e24fb0-ec4c-11f1-99eb-a50ddefcde9c": 1796020241.1555147,
 "France 24|29ab10c8-ee2f-11f1-98ba-053151d8c596": 1796202930.3224967,
