@@ -8,27 +8,6 @@
 ],
 "recent": [
 {
-"lang": "fr",
-"link": "https://www.france24.com/fr/moyen-orient/20261204-le-hezbollah-manifeste-%C3%A0-beyrouth-pour-protester-contre-la-pression-des-autorit%C3%A9s-libanaises",
-"src": "France 24",
-"title": "Le Hezbollah manifeste à Beyrouth pour protester contre la pression des autorités libanaises",
-"ts": 1796401928.0
-},
-{
-"lang": "en",
-"link": "https://www.bbc.co.uk/news/articles/c6evrnmpmdm0o?at_medium=RSS&at_campaign=rss",
-"src": "BBC",
-"title": "Row as sacked officer becomes deputy council leader",
-"ts": 1796402017.0
-},
-{
-"lang": "fr",
-"link": "https://www.lemonde.fr/societe/article/2026/12/04/affaire-du-financement-libyen-nicolas-sarkozy-clame-son-innoncence-apres-sa-condamnation-en-appel_6818275_3224.html",
-"src": "Le Monde Politique",
-"title": "Affaire du financement libyen : Nicolas Sarkozy clame son innocence, après sa condamnation en appel",
-"ts": 1796402346.0
-},
-{
 "lang": "en",
 "link": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
 "src": "BBC",
@@ -76,13 +55,6 @@
 "src": "CNN",
 "title": "The US Lost 6,000 Jobs in November. What Happened?",
 "ts": 1796404534.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd0x0dEt2UGJ0WHQyWXFldGYyc1NfMTZSZUpkREx1aU9JY1RvZGdaOTV0TzRvdVlOdkZYdFREUVZ1X3NiN0dVMlZyZkY1dU54ZlVZVm52N2RIOVV1My1ZbXh4YWhjMHlIQ3NqTHNMV1NLSGU3TVdZRVlZRElvNTNGVVFqUU9HZw?oc=5",
-"src": "CNN",
-"title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
-"ts": 1796402676.0
 },
 {
 "lang": "en",
@@ -191,13 +163,6 @@
 },
 {
 "lang": "en",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTFfektONkhHS0wzX3pDejBBRDFfSC1heG1ITXo0TURZZFRaOE5IQ0xITVVFVHJwVkwwVHZiYjc2Qy0zcWgzMjhmSDNCTzVFaXkxTGtDZm1pU1BQcUlCSXhmVXdsVHlHb18zc0hmTjBxMmgtaldlU2dURGNUVG00VjV5WnNzdm9Ccm9fV0R4RGlvaXdOcnczZlFXQXFpWnBYMy1CM05lVGhsTEFQREtodUxQa05kblg0dnZtNXZDdw?oc=5",
-"src": "Reuters",
-"title": "Volkswagen deal unrealistic this year, union says, as strikes near",
-"ts": 1796402389.0
-},
-{
-"lang": "en",
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVzNoSll3a210RlN1Sm1CUnp0aVptbE5xaWZYNTBhYnpxLTNRSjAybzVuVkRzazhCcmxwd3JpX2JIWWIwaTFBeWtERDU1d1QxVUNsajhIaE4xcHJGUzlHeXVpSUtiOE5wS2pVaTQta1Z1Z3ZCeEUyNGJHZ0lGVzhyWkt2b0pYb3QyRG9TdG1tOEh4RjQ1LTg1TmdrRFBVRWlmVWtKakszUzEzSWJEaDR4QnFQNG5hRkphd29xRm4ycm1zcC1sb1RyLW9rTUNvU3JCOHVN?oc=5",
 "src": "Reuters",
 "title": "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West",
@@ -209,13 +174,6 @@
 "src": "CNN",
 "title": "The things that still don’t make sense after Jensen Huang’s testimony",
 "ts": 1796407753.0
-},
-{
-"lang": "en",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWmtkNFhoU3Q0YXJNSTN2RkFfT0RkWTlQZHU5MVJwd2k2ZzRTaEJicDZwLUNTcFRmQnVjWVBQakhCMloxNTE5bWdFd0RncnB2a1dud0hrZi1hZDE3Y0tLTUozd2JuenJlYnFUTWdlMXEzZjk1VVFNcV9nVTVQakdTeHhsQXo0eG8?oc=5",
-"src": "CNN",
-"title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
-"ts": 1796402676.0
 },
 {
 "lang": "en",
@@ -1945,6 +1903,13 @@
 "src": "CNN",
 "title": "The 2026 CNN Hero of the Year is …",
 "ts": 1796524448.0
+},
+{
+"lang": "fr",
+"link": "https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html",
+"src": "Le Monde Politique",
+"title": "Canon français : à Vannes, une journée sous tension mais sans incident grave pour 3 000 convives, un millier de manifestants et 650 policiers",
+"ts": 1796531503.0
 }
 ],
 "seen": {
@@ -3918,8 +3883,6 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html": 1795970727.502502,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html": 1795952727.962039,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/en-occitanie-la-contestation-des-opposants-s-organise-dans-les-villes-dirigees-par-l-extreme-droite_6816352_823448.html": 1795965327.3973103,
-"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html": 1795927530.1731231,
-"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html": 1795927530.1731231,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html": 1795964442.2226481,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/pourquoi-on-ne-pourrait-pas-etre-de-droite-et-aimer-le-punk-comment-david-lisnard-a-fait-de-la-culture-un-outil-de-promotion-politique_6816239_823448.html": 1795929325.5619476,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html": 1795986041.439598,
@@ -3993,6 +3956,7 @@
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html": 1796479251.1726415,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html": 1796510727.0704403,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/05/sur-les-reseaux-sociaux-la-multiplication-des-medias-independants-geres-par-ia-et-pas-tout-a-fait-neutres_6818565_823448.html": 1796479251.1726415,
+"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html": 1796532329.4426982,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html": 1796495437.23456,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html": 1796483727.2416964,
 "Le Monde Politique|https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html": 1796469328.187898,
