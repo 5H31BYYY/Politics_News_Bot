@@ -1413,6 +1413,20 @@
 "src": "France 24",
 "title": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
 "ts": 1796555623.0
+},
+{
+"lang": "en",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWnZ5SHdWdmMyVzFqQnZQN1hyMDFCSkNRRXBhandkRWJxR2NlbFJ2MnRIa3o5Sm1zVUZyTTFneDdYYmdBRXBVVi1xYlJWSG1oRU9wZkhwOXlQY3o0RGtIazc1Rl9VWDZpNGpHYkREMjMxUkZJZFoxNDhkdw?oc=5",
+"src": "CNN",
+"title": "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case",
+"ts": 1796556615.0
+},
+{
+"lang": "en",
+"link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+"src": "BBC",
+"title": "Business secretary warns against laws to slow AI development",
+"ts": 1796557014.0
 }
 ],
 "seen": {
@@ -1551,6 +1565,7 @@
 "BBC|https://www.bbc.co.uk/news/articles/cw808xlmz5e7o#0": 1796153436.0539377,
 "BBC|https://www.bbc.co.uk/news/articles/cw808xlmz5e7o#1": 1796206528.3618932,
 "BBC|https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o#0": 1796535925.435652,
+"BBC|https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#0": 1796557527.9929569,
 "BBC|https://www.bbc.co.uk/news/articles/cwp802q57zj9o#1": 1796407246.5609982,
 "BBC|https://www.bbc.co.uk/news/articles/cwq6n09qpy90o#4": 1796548528.310096,
 "BBC|https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o#2": 1796416236.1854906,
@@ -1691,7 +1706,6 @@
 "CNN|CBMiXkFVX3lxTE40NEY4LWRzaWZHY3p3aDhNLTVmV1JjNFhwc1hmNXQweHVXcmo1X096dHZfRVQ4cldMYUQ3MFpLVm42bDlfakU4Zy1ERGtMQk1nMFZPV1FxVlFKRUN5YVE": 1796117435.053703,
 "CNN|CBMiXkFVX3lxTE5HdHlSWmE2N0ppMHppY3p6TU00dkdGZUR6Wk5GWDExWlBKeTU4TVNNT3ROZjBCUTAyRC12cGpuT1htUEhkNjJrOXU0aTk1aEwzVHVDRi1rS1RkdW5nOUE": 1796433327.4051566,
 "CNN|CBMiXkFVX3lxTE9FVnAwdEhEOXFsT0NNdm1wY2ZESG85bmt3MXUyR3JhNUt5N0V3NzI0QmdwWloweFdSUmY1VHhHTnN5MDBCcTlvbGMtdWlyQjhCVWhtcUpYYWI5VURGQXc": 1796031876.720112,
-"CNN|CBMiY0FVX3lxTE12YTdhRzNSTC1qWWd4eUdOYjF4S2J3NklRT25pZWpfSnBTSFBLb2pxdjRzdVRaV2NOQlRVazJhMVVXYnRkbzJfSzIyTWpzbGR1ejRtQTU0MEl5S2xrUElUdENrcw": 1795952727.962039,
 "CNN|CBMiY0FVX3lxTE1xaV9XWG1xTjZ2VmFidU1DNUtwZXFtdGlNcS1xSkhhRjFCRkpCUDRzRklFTzVvTm1SdkdQVC1FTjhTZTZzMENkR01FTmlVb2RIWmZyNEJfMXBPM2plbVJMa0pXQQ": 1796260526.990949,
 "CNN|CBMiY0FVX3lxTE92b1hRYUhHM0ZSM3FJZTRudEwtWXhFb0NGLWd3NUFZYlV1UmdTOC1yT0lyS0lqYW9RTTlrbXR2WVp3X1hSeEdESzYtbkFqQWljV3BRMU14OGItQXNQRVE2WTJXWQ": 1796117435.053703,
 "CNN|CBMiY0FVX3lxTE95eFFObVZQczZ0eVB4M1pjRTdNMlRIN015MmNQdTFlRk4xamhfRkdsZlNxNklBMEtlRTJxRmNHT3g4MVFBZG01Ujg2Wkl6TWxVRGRybHVDNmgxQm1LZVNtX29GMA": 1796341539.6565778,
@@ -1906,6 +1920,7 @@
 "CNN|CBMie0FVX3lxTE5Kc1F0YXd0NFZmMTJTWGRjYUVsU0VsT3NCVWdrZjl2VGgzT0VWQ3JJbDY4SjFOY3hkWHk2VWlJYm5hQV9VNXRsS29HWG1TNW1SWExQVHIwVElwWWRVNnlxZXBEeHVqU1U2VC1CSWNNemdaeVVkYkhFTWlSSQ": 1796086844.9871974,
 "CNN|CBMie0FVX3lxTE5MMUpsZC14d05JWDlUMmhjMjlaR3U5eUJ2V2tYNHJIeTJiMEl2VU45U1pJa1NLcndWNUNyYzBjS09rUDYyYTFxa2FoaDRsUUJGNjlDQklQc3Z3QTJQdUR3S2hlYVZJUmFwd0p3Ylh4bmNBQ1ZUa0NkZFA5TQ": 1796297436.7564101,
 "CNN|CBMie0FVX3lxTE5TaC1fT3NDUEd5ZU55QWNNLWJOOU1Zc3IycVZncGJVM2pvWmxSU1NmcktHQ2IyN2R3THVyTzF2R0kzNjM5ajZ0YkpCUGE0ZmNVcEJRRUhuT05XTFhaZEp6WE96VjM5RlZfUXdwdFFaMXkyUVpTOF9NaUpnYw": 1796481929.2453613,
+"CNN|CBMie0FVX3lxTE5iWnZ5SHdWdmMyVzFqQnZQN1hyMDFCSkNRRXBhandkRWJxR2NlbFJ2MnRIa3o5Sm1zVUZyTTFneDdYYmdBRXBVVi1xYlJWSG1oRU9wZkhwOXlQY3o0RGtIazc1Rl9VWDZpNGpHYkREMjMxUkZJZFoxNDhkdw": 1796557527.9929569,
 "CNN|CBMie0FVX3lxTE5sMDRQSzRqT1FrZ1V4WE1udEhfd1JQdmtlYkE0eVZ3YkdHekFaMFl2cEZvcTdjOHBjOVdqS0g5Wm8xOUQ1WWpnajl5RGNWbG9ENXA5MmZQM2s4c1ZoZy1pbFJyUEtkSG5HRHUxd2tTWWl0UVZMOU9qVnlXTQ": 1796497237.5786753,
 "CNN|CBMie0FVX3lxTE81a1l6U19KRFlVZFVFcE9sWjRHeU0tOEFSYnd6RmJUdFBXRjVhNjZmNWNZc0dXZGRaTF9hLWtCaFM3X2QzMERLRl9FYWV1TmlvUFA3WHUyWUhYRURzZGNGU1g1UnYweFBXRllqc0Q2WkY1a1AyZUJFT1Y4MA": 1796364047.7440944,
 "CNN|CBMie0FVX3lxTE82QkRnVFJNMmpFc3VXQTZJSnROVU5JNWNHbzlsTEtlVGJNNVZoNExsVkN3NDZyd2o4S3JUakZwOXNKQjVMSDJtMXl4ZG1ucElmNlV4RjU5U2Q3aFl3eE5YZWo2ZUZFXzRfVGcxa2RuVE1DdXNhLWdRRDhpVQ": 1796512526.3149693,
@@ -3394,7 +3409,6 @@
 "Le Monde Politique|https://www.lemonde.fr/podcasts/article/2026/12/03/presidentielle-a-quoi-jouent-les-ecolos_6817807_5463015.html": 1796271330.5379024,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html": 1795975238.888082,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html": 1795970727.502502,
-"Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/douze-interpellations-apres-des-heurts-aux-abords-de-la-convention-des-jeunes-du-rn-a-paris_6816335_823448.html": 1795952727.962039,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/en-occitanie-la-contestation-des-opposants-s-organise-dans-les-villes-dirigees-par-l-extreme-droite_6816352_823448.html": 1795965327.3973103,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html": 1795964442.2226481,
 "Le Monde Politique|https://www.lemonde.fr/politique/article/2026/11/29/teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-je-n-ai-jamais-commence-un-combat-pour-ne-pas-le-finir_6816388_823448.html": 1795986041.439598,
